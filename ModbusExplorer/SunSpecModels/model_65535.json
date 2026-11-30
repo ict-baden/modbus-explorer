@@ -1,0 +1,30 @@
+{
+    "group": {
+        "desc": "No more models following",
+        "label": "End",
+        "name": "end",
+        "points": [
+            {
+                "desc": "Model identifier",
+                "label": "Model ID",
+                "mandatory": "M",
+                "name": "ID",
+                "size": 1,
+                "static": "S",
+                "type": "uint16",
+                "value": 65535
+            },
+            {
+                "desc": "Model length",
+                "label": "Model Length",
+                "mandatory": "M",
+                "name": "L",
+                "size": 0,
+                "static": "S",
+                "type": "uint16"
+            }
+        ],
+        "type": "group"
+    },
+    "id": 65535
+}

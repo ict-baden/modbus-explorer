@@ -1,0 +1,838 @@
+Name: SENTRON PAC2200
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: ""
+        Name: Datum / Zeit (UTC)
+        Address: 799
+        Function: 3
+        DataType: EPOCH
+        DataFormat: DATE_TIME
+        Access: RO
+      - Group: Messgrößen
+        Name: Spannung UL1-N
+        Address: 1
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL2-N
+        Address: 3
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL3-N
+        Address: 5
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL1-L2
+        Address: 7
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL2-L3
+        Address: 9
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL3-L1
+        Address: 11
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Strom L1
+        Address: 13
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Strom L2
+        Address: 15
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Strom L3
+        Address: 17
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Scheinleistung L1
+        Address: 19
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Scheinleistung L2
+        Address: 21
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Scheinleistung L3
+        Address: 23
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Wirkleistung L1
+        Address: 25
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Wirkleistung L2
+        Address: 27
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Wirkleistung L3
+        Address: 29
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Blindleistung L1
+        Address: 31
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Blindleistung L2
+        Address: 33
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Blindleistung L3
+        Address: 35
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Leistungsfaktor L1
+        Address: 37
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Leistungsfaktor L2
+        Address: 39
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Leistungsfaktor L3
+        Address: 41
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Frequenz
+        Address: 55
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Messgrößen
+        Name: Mittelwert Spannung UL-N
+        Address: 57
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Mittelwert Spannung UL-L
+        Address: 59
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Mittelwert Strom
+        Address: 61
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Summe der Scheinleistung
+        Address: 63
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Summe der Wirkleistung
+        Address: 65
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Summe der Blindleistung
+        Address: 67
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Gesamt-Leistungsfaktor
+        Address: 69
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Gerätediagnose und Gerätestatus
+        Address: 205
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Kein Synchronisierimpuls: 24
+          Geräte-Konfigurationsmenü aktiv: 25
+          Spannung zu hoch: 26
+          Strom zu hoch: 27
+          Update Status aktiv: 29
+          Hardware-Schreibschutz aktiv: 30
+          Modbus-Kommunikation passwortgeschützt: 31
+          Impulsfrequenz zu hoch: 17
+          Warte auf Benutzerinteraktion: 15
+          Relevante Parameteränderungen (quittieren): 8
+          Impulsfrequenz zu hoch (quittieren): 10
+          Neustart des Geräts (quittieren): 11
+          Zurücksetzen der Energiezähler durch den Anwender (quittieren): 12
+      - Group: Messgrößen
+        Name: Status der digitalen Ausgänge
+        Address: 207
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Messgrößen
+        Name: Status der digitalen Eingänge
+        Address: 209
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Messgrößen
+        Name: Aktiver Tarif
+        Address: 211
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Tarif 1: 0
+          Tarif 2: 1
+      - Group: Messgrößen
+        Name: Universalzähler
+        Address: 215
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+      - Group: Messgrößen
+        Name: Zähler von relevanten Parameteränderungen
+        Address: 217
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Messgrößen
+        Name: Zähler aller Parameteränderungen
+        Address: 219
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Messgrößen
+        Name: Kumulierter Wirkleistungsmittelwert Bezug
+        Address: 501
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Kumulierter Blindleistungsmittelwert Bezug
+        Address: 503
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Kumulierter Wirkleistungsmittelwert Lieferung
+        Address: 505
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Kumulierter Blindleistungsmittelwert Lieferung
+        Address: 507
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Max. Wert der Wirkleistung in der Messperiode
+        Address: 509
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Min. Wert der Wirkleistung in der Messperiode
+        Address: 511
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Max. Wert der Blindleistung in der Messperiode
+        Address: 513
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Min. Wert der Blindleistung in der Messperiode
+        Address: 515
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Länge der aktuellen Messperiode
+        Address: 517
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: s
+      - Group: Messgrößen
+        Name: Zeit seit Beginn der aktuellen Messperiode
+        Address: 519
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: s
+      - Group: Status-Parameter
+        Name: Relevante Parameteränderungen
+        Address: 108
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Impulsfrequenz zu hoch
+        Address: 110
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Neustart des Geräts
+        Address: 111
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: >-
+          Zurücksetzen der Energiezähler durch den
+
+          Anwender
+        Address: 112
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Impulsfrequenz zu hoch
+        Address: 117
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Kein Synchronisierimpuls
+        Address: 124
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Geräte-Konfigurationsmenü aktiv
+        Address: 125
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Spannung zu hoch
+        Address: 126
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Strom zu hoch
+        Address: 127
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: FW wird aktualisiert
+        Address: 129
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Gerät ist Hardwareschreibgeschützt
+        Address: 130
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Modbus Kommunikation ist Schreibgeschützt
+        Address: 131
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Digitaler Eingang 0
+        Address: 200
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Status-Parameter
+        Name: Digitaler Ausgang 0
+        Address: 300
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Einstellungen
+        Name: Nennstrom Anzeigebereich
+        Address: 49999
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Einstellungen
+        Name: Anschlussart
+        Address: 50001
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          2P4W: 0
+          1P2W: 4
+      - Group: Einstellungen
+        Name: Primärstrom
+        Address: 50011
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Einstellungen
+        Name: Sekundärstrom
+        Address: 50013
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Einstellungen
+        Name: Messperiode
+        Address: 50021
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: min
+      - Group: Einstellungen
+        Name: Synchronisation
+        Address: 50023
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Keine Synchronisation: 0
+          Synchronisation über Bus: 1
+          Synchronisation über den Digitaleingang: 2
+      - Group: Einstellungen
+        Name: Änderung der Stromrichtung L1
+        Address: 50243
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          nein: 0
+          ja: 1
+      - Group: Einstellungen
+        Name: Änderung der Stromrichtung L2
+        Address: 50245
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          nein: 0
+          ja: 1
+      - Group: Einstellungen
+        Name: Änderung der Stromrichtung L3
+        Address: 50247
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          nein: 0
+          ja: 1
+      - Group: Einstellungen
+        Name: Digitaleingang 'Aktion'
+        Address: 50025
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          nur Status: 0
+          Impuls Eingang: 1
+          Hochtarif- / Niedertarif-Schaltung: 2
+          Synchronisation: 3
+      - Group: Einstellungen
+        Name: Modus 'Impulseingang'
+        Address: 50029
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          0 kWh: 0
+          Lieferung kWh: 1
+        Unit: kWh
+      - Group: Einstellungen
+        Name: Impulse pro Einheit (Impulse pro 1000 Wh / VARh)
+        Address: 50031
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+      - Group: Einstellungen
+        Name: Input Pulse Divider
+        Address: 50239
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          1 kWh: 0
+          10 kWh: 1
+          100 kWh: 2
+          1000 kWh: 3
+        Unit: kWh
+      - Group: Summen
+        Name: Wirkarbeit Bezug Tarif 1
+        Address: 801
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Bezug Tarif 2
+        Address: 805
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe Tarif 1
+        Address: 809
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe Tarif 2
+        Address: 813
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Blindarbeit Bezug Tarif 1
+        Address: 817
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit Bezug Tarif 2
+        Address: 821
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit Abgabe Tarif 1
+        Address: 825
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit Abgabe Tarif 2
+        Address: 829
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Scheinarbeit Tarif 1
+        Address: 833
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: VAh
+      - Group: Summen
+        Name: Scheinarbeit Tarif 2
+        Address: 837
+        Function: 3
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: VAh
+      - Group: Einstellungen
+        Name: Schaltfunktion Zuordnung zu einer Schaltgruppe
+        Address: 50033
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+      - Group: Einstellungen
+        Name: Digitalausgang 'Aktion'
+        Address: 50035
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Aus: 0
+          Gerät ein: 1
+          Schaltausgang: 2
+          Drehrichtung: 3
+          Energieimpuls: 5
+      - Group: Einstellungen
+        Name: Modus 'Energieimpuls'
+        Address: 50041
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Bezug kWh: 0
+          Lieferung kWh: 1
+          Bezug kvarh: 2
+          Lieferung kvarh: 3
+      - Group: Einstellungen
+        Name: Impulse pro Einheit (Impulse pro 1000 Wh / VARh)
+        Address: 50043
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+      - Group: Einstellungen
+        Name: Impulslänge
+        Address: 50045
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: ms
+      - Group: Einstellungen
+        Name: Digital Output Timeout (0 = AUS)
+        Description: Ausgang wird nach Ablauf der Zeit zurückgesetzt, sofern keine Bedienung erfolgt
+        Address: 50147
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: s
+      - Group: Einstellungen
+        Name: Output Pulse Divider
+        Address: 50237
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          1 kWh: 0
+          10 kWh: 1
+          100 kWh: 2
+          1000 kWh: 3
+        Unit: kWh
+      - Group: Kommandos
+        Name: Reset Energiezähler
+        Address: 60004
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          alle: 0
+          Wirkenergie Bezug Tarif 1: 1
+          Wirkenergie Bezug Tarif 2: 2
+          Wirkenergie Abgabe Tarif 1: 3
+          Wirkenergie Abgabe Tarif 2: 4
+          Blindenergie Bezug Tarif 1: 5
+          Blindenergie Bezug Tarif 2: 6
+          Blindenergie Abgabe Tarif 1: 7
+          Blindenergie Abgabe Tarif 2: 8
+          Scheinenergie Tarif 1: 9
+          Scheinenergie Tarif 2: 10
+      - Group: Kommandos
+        Name: Synchronisation der Messperiode (1..60)
+        Address: 60005
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+        Unit: min
+      - Group: Kommandos
+        Name: Tarif umschalten
+        Address: 60006
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          Haupttarif: 0
+          Nebentarif: 1
+      - Group: Kommandos
+        Name: Quittieren der Diagnosebits (vgl. abgespeicherte Bits in unsigned long beginnend bei Offset 205)
+        Address: 60007
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Group: Kommandos
+        Name: Ausgänge umschalten (wenn parametriert)
+        Address: 60008
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Group: Kommandos
+        Name: Schaltbefehl für Schaltgruppe
+        Address: 60009
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Group: Zeit
+        Name: SNTP Status
+        Address: 62995
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Values:
+          SNTP client off: 0
+          SNTP client aktiv: 1
+          SNTP client broadcast: 2
+        Access: RW
+      - Group: Zeit
+        Name: SNTP Server IP
+        Address: 62993
+        Function: 3
+        DataType: ipaddr
+        DataFormat: IP4
+        Access: RW

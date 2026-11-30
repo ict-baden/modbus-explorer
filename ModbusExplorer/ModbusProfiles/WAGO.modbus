@@ -1,0 +1,11 @@
+Name: WAGO
+Units:
+  - Id: 1
+    Name: Inputs
+    Items:
+      - Name: Word0
+        Address: 0
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO

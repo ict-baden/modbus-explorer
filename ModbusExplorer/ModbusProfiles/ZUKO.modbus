@@ -1,0 +1,107 @@
+Name: ZUKO
+Units:
+  - Id: 1
+    Name: Default
+    Items:
+      - Name: Bit
+        Address: 0
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 1
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 2
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 3
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 4
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 5
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 6
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 7
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: Bit
+        Address: 8
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: 8771 Meldung
+        Address: 9
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+        Values:
+          Unbesetzt (scharf): 0
+          Besetzt (unscharf): 1
+      - Name: 1761 Meldung
+        Address: 10
+        Function: 1
+        DataType: BIT
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Unbesetzt (scharf): 0
+          Besetzt (unscharf): 1
+      - Name: Bit
+        Address: 11
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Name: 1761 Besetzt
+        Address: 100
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RW
+      - Name: 1761 Unbesetzt
+        Address: 101
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RW
+      - Name: 8771 Besetzt
+        Address: 110
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RW
+      - Name: 8771 Unbesetzt
+        Address: 111
+        Function: 1
+        DataType: BIT
+        DataFormat: RAW
+        Access: RW

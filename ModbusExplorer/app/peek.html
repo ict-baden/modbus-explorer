@@ -1,0 +1,118 @@
+<!--Title:Peek:0-->
+<div style="height: calc(100vh - 8.5em); width: 100%;">
+
+    <table style="border-spacing: 10px; border-collapse: separate;">
+
+        <tr>
+            <td colspan="2">
+                <h2>Peek Device Address</h2>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 10em;">
+                Device
+            </td>
+            <td>
+                <h4>{{DeviceName}}</h4>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Unit ID
+            </td>
+            <td>
+                <input class="form-control" v-model="UnitId" style="width: 20em;">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Address
+                <span v-if="IsString">
+                    &nbsp;&&nbsp;Size
+                </span>
+            </td>
+            <td>
+                <input class="form-control" v-model="Address" style="width: 20em;">
+            </td>
+            <td>
+                <input v-if="IsString" class="form-control" v-model="Size" style="width: 20em;" title="Count of registers">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Type&nbsp;&&nbsp;Format
+            </td>
+            <td>
+                <select class="form-select" style="width: 20em;" v-model="Type" @change="TypeChanged()">
+                    <option v-for="t in AvailableTypes" :value="t.Value">{{t.Name}}</option>
+                </select>
+            </td>
+            <td>
+                <select class="form-select" style="width: 20em;" v-model="Format">
+                    <option v-for="f in AvailableFormats" :value="f.Value">{{f.Name}}</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Registers
+            </td>
+            <td>
+                <h4>{{Registers}}</h4>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Value
+            </td>
+            <td>
+                <h4>{{Message}}</h4>
+            </td>
+        </tr>
+
+               
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+            <td colspan="2">
+                <button class="btn btn-sm btn-secondary" @click="ReadHoldingRegister()">
+                    &nbsp;&nbsp;Read Holding Register&nbsp;&nbsp;
+                </button>
+            </td>
+            <td>
+                &nbsp;
+            </td>
+            <td>
+                <button class="btn btn-sm btn-secondary" @click="Close()">
+                    &nbsp;&nbsp;Done&nbsp;&nbsp;
+                </button>
+            </td>
+        </tr>
+
+    </table>
+
+</div>

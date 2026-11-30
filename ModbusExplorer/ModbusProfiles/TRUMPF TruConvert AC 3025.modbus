@@ -1,0 +1,114 @@
+Name: TRUMPF TruConvert AC 3025
+ProductUrl: https://www.trumpf.com/de_DE/produkte/leistungselektronik/wechselrichter/batteriewechselrichter-truconvert-ac-3025/
+OrderNumber: TruConvert AC 3025
+DocumentationUrl: TRUMPF_Betriebsanleitung_TruConvert_AC3025.pdf
+Units:
+  - Id: 1
+    Items:
+      - Group: Grundeinstellungen
+        Name: Date
+        Address: 1000
+        Function: 3
+        DataType: uint32
+        DataFormat: DATE_DE
+        Access: RO
+      - Group: Grundeinstellungen
+        Name: Time
+        Address: 1002
+        Function: 3
+        DataType: uint32
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Grundeinstellungen
+        Name: IP address
+        Address: 1004
+        Function: 4
+        DataType: ipaddr
+        DataFormat: IP4
+        Access: RW
+      - Group: Grundeinstellungen
+        Name: Subnet
+        Address: 1006
+        Function: 4
+        DataType: ipaddr
+        DataFormat: IP4
+        Access: RW
+      - Group: Grundeinstellungen
+        Name: Gateway
+        Address: 1008
+        Function: 4
+        DataType: ipaddr
+        DataFormat: IP4
+        Access: RW
+      - Group: Grundeinstellungen
+        Name: Reset parameters to factory settings
+        Address: 1010
+        DataType: bit
+        DataFormat: RAW
+        Function: 1
+        Access: RW
+      - Group: Grundeinstellungen
+        Name: Master communication timeout (65535 disables mechanism)
+        Address: 1016
+        Function: 3
+        DataType: uint16
+        DataFormat: FIX0
+        Access: RW
+        Unit: s
+      - Group: Grundeinstellungen
+        Name: Setting this flag will restart the CPU (only in idle or error state)
+        Address: 1017
+        DataType: bit
+        DataFormat: RAW
+        Function: 1
+        Access: RW
+      - Group: Grundeinstellungen
+        Name: Setting for connected system configuration
+        Address: 1018
+        Function: 3
+        DataType: uint16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          No config: 0
+          Simulator config: 1
+          DC-DC only config: 2
+          n*AC-DC m*DC-DC config: 3
+      - Group: Grundeinstellungen
+        Name: automatic system software update (if necessary)
+        Address: 1026
+        Function: 3
+        DataType: uint16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          off: 0
+          on: 1
+      - Group: Grundeinstellungen
+        Name: automatic system software update required
+        Address: 1027
+        Function: 3
+        DataType: uint16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          off: 0
+          on: 1
+      - Group: Grundeinstellungen
+        Name: Variable to save or reset customer values
+        Address: 1028
+        Function: 3
+        DataType: int16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          idle: 0
+          save parameters: 1
+          restore default settings: -1
+      - Group: Infosystem
+        Name: Serial number system control
+        Address: 2000
+        Function: 4
+        DataType: STR32
+        DataFormat: RAW
+        Access: RW

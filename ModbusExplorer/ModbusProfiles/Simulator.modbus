@@ -1,0 +1,75 @@
+Name: TEST
+Units:
+  - Id: 1
+    Name: Simulator
+    Items:
+      - Group: Coils
+        Name: Coil 1
+        Address: 40000
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 2
+        Address: 40001
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 3
+        Address: 40002
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 4
+        Address: 40003
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 5
+        Address: 40004
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 6
+        Address: 40005
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 7
+        Address: 40006
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 8
+        Address: 40007
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 9
+        Address: 40008
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO
+      - Group: Coils
+        Name: Coil 10
+        Address: 40009
+        Function: 2
+        DataType: BIT
+        DataFormat: RAW
+        Access: RO

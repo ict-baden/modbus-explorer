@@ -1,0 +1,190 @@
+
+:root {
+    --nav-background: #797989;
+    --content-background: #2F4F58;
+    --text-color: silver;
+    --accent-color: #FCC000;
+    --accent-color-hover: #FFE020;
+    --accent-color-025: rgba(254, 189, 28, 0.25);
+    --accent-color-010: rgba(254, 189, 28, 0.10);
+    --accent-color2: #F49500;
+    --accent-color3: #03A239;
+    --accent-color-text: #1192CF;
+    --dlg-background: gray;
+}
+
+html, body {
+    color: var(--text-color);
+    accent-color: var(--accent-color);
+    background-color: var(--content-background);
+    height: 100%;
+    overflow: hidden;
+    cursor: default;
+    user-select: none;
+}
+
+h1, h2, h3, h4 {
+    color: var(--accent-color);
+}
+
+p {
+    display: flex;
+}
+
+#app p {
+    margin: 1em;
+}
+
+div:focus{
+    outline: none !important;
+}
+
+pre {
+    background-color: var(--dlg-background);
+    width: 50%;
+}
+
+.form-check-input {
+    border-color: transparent;
+}
+.form-check-input:checked {
+    border-color: var(--accent-color2);
+    background-color: var(--accent-color);
+}
+.form-check-input:focus {
+    border-color: var(--accent-color2);
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem var(--accent-color-025);
+}
+
+.st-drop-edit:focus-within {
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem var(--accent-color-025);
+    border-radius: var(--bs-border-radius);
+}
+.st-drop-edit .form-control:focus {
+    box-shadow: none;
+}
+
+.form-switch .form-check-input {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 254, 189, 28, 1 %29'/%3e%3c/svg%3e");
+}
+.form-switch .form-check-input:focus {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 254, 189, 28, 1 %29'/%3e%3c/svg%3e");
+}
+.form-switch .form-check-input:checked {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 191, 114, 0, 1 %29'/%3e%3c/svg%3e");
+}
+
+.bg-info {
+    background-color: var(--nav-background) !important;
+}
+
+.navbar-brand {
+    background: url("/images/modbus-logo.svg");
+    background-size: 120px;
+    max-width: 120px;
+    margin-top: -4px;
+    color: transparent !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: black !important;
+    font-size: 130%;
+}
+.router-link-active {
+    color: var(--accent-color) !important;
+    font-weight: bold;
+}
+.nav-link:hover {
+    color: var(--accent-color-hover) !important;
+    text-shadow: 0 0 .2em var(--accent-color-hover);
+}
+
+.tree-expand {
+    color: var(--accent-color);
+}
+.tree-selected {
+    color: var(--accent-color);
+    background-color: dimgray;
+}
+
+.modbus-star {
+    width: 1.5em;
+    height: 1.5em;
+    background-image: url('/images/modbus-star.svg');
+    background-repeat: no-repeat;
+    background-position-y: center;
+}}
+
+.item-selected {
+    color: white;
+    background-color: dimgray;
+}
+
+.value_nan {
+    color: gray;
+}
+
+
+.app-dialog {
+    color: darkslategray;
+    background-color: silver;
+}
+
+.app-dlg-caption {
+    color: silver;
+    background-color: darkslategray;
+}
+
+
+.hi-lite {
+    color: var(--accent-color);
+}
+
+.st-drop-edit:focus-within {
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem var(--accent-color);
+    border-radius: var(--bs-border-radius);
+}
+.st-drop-edit .form-control:focus {
+    box-shadow: none;
+}
+.st-drop-edit .btn {
+    background-color: var(--accent-color);
+    color: black;
+    border-color: transparent;
+}
+.st-drop-edit-item:hover {
+    background-color: var(--accent-color);
+}
+
+.form-control:focus, .form-select:focus {
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem var(--accent-color);
+    border-radius: var(--bs-border-radius);
+}
+
+
+.drop-flags input[type=checkbox] {
+    display: none;
+}
+
+.drop-flags input[type=checkbox] ~ ul {
+    display: none
+}
+
+.drop-flags input[type=checkbox]:checked ~ ul {
+    display: block
+}
+
+.prop-table tr th,td {
+    white-space: nowrap !important;
+    font-weight: normal;
+    padding: 0.25em;
+}
+.prop-table tr th,td label {
+    align-items: baseline;
+}
+

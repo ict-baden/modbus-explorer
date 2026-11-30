@@ -1,0 +1,314 @@
+Name: Huawei SmartLogger 3000
+Units:
+  - Id: 100
+    Name: Anlage
+    ResponseTimeout: 5000
+    Items:
+      - Name: Date & Time UTC
+        Address: 40000
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RW
+      - Name: City
+        Address: 40002
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RW
+      - Name: Daylight Saving Time (DST)
+        Address: 40004
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Values:
+          Disabled: 0
+          Enabled: 1
+        Access: RW
+      - Name: Time Zone
+        Address: 40005
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: s
+      - Name: DST state
+        Address: 40007
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Name: DST offset
+        Address: 40008
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: min
+      - Name: The Local Time
+        Address: 40009
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RO
+      - Name: Power On
+        Address: 40200
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Name: Power Off
+        Address: 40201
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Name: Power On/Off
+        Address: 40202
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Values:
+          Power Off all Inverters: 0
+          Power On all Inverters: 1
+        Access: WO
+      - Name: Power Off/On
+        Address: 40203
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Values:
+          Power On all Inverters: 0
+          Power Off all Inverters: 1
+        Access: WO
+      - Name: Transfer trip
+        Address: 40204
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Values:
+          Run: 0
+          Fault Outage: 1
+        Access: RW
+      - Name: Array reset
+        Address: 40205
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: WO
+      - Name: Active adjustment
+        Address: 40420
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RW
+        Unit: kW
+      - Name: Reactive adjustment
+        Address: 40422
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RW
+        Unit: kVar
+      - Name: Active adjustment
+        Address: 40424
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RW
+        Unit: kW
+      - Name: Reactive adjustment
+        Address: 40426
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RW
+        Unit: kVar
+      - Name: Active adjustment by percentage
+        Address: 40428
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Name: Power factor adjustment
+        Address: 40429
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RW
+      - Name: DC current
+        Address: 40500
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: Input power
+        Address: 40521
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Name: CO2 reduction
+        Address: 40523
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: kg
+      - Name: Active power
+        Address: 40525
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Name: Power factor
+        Address: 40532
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Name: Plant status Qinghai
+        Address: 40543
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Values:
+          Unlimited power operation: 1
+          Limited power operation: 2
+          Idle: 3
+          Outage (fault, maintenance etc.): 4
+          Communication interrupt: 5
+        Access: RO
+      - Name: Reactive power
+        Address: 40544
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kVar
+      - Name: CO2 reduction large range
+        Address: 40550
+        Function: 3
+        DataType: U64
+        DataFormat: FIX2
+        Access: RO
+        Unit: kg
+      - Name: DC current large range
+        Address: 40554
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: Energy Total
+        Address: 40560
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Name: Energy Daily
+        Address: 40562
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Name: Duration of daily power generation
+        Address: 40564
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: h
+      - Name: Plant status Xinjiang
+        Address: 40566
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Values:
+          Idle: 0
+          On-grid: 1
+          'On-grid: Self derating': 2
+          'On-grid: Power limit': 3
+          Plant outage: 4
+          Power limit outage: 5
+          Fault outage: 6
+          Communication interrupt: 7
+        Access: RO
+      - Name: Plant status Ningxia
+        Address: 40567
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Values:
+          On-grid: 1
+          Outage: 2
+          Maintenance: 3
+          Idle: 4
+        Access: RO
+      - Name: Active alarm sequence number
+        Address: 40568
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Name: Historical alarm sequence number
+        Address: 40570
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Name: Phase A current
+        Address: 40572
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Name: Phase B current
+        Address: 40573
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Name: Phase C current
+        Address: 40574
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Name: Uab
+        Address: 40575
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: Ubc
+        Address: 40576
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: Uca
+        Address: 40577
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: Inverter Efficiency
+        Address: 40685
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'

@@ -1,0 +1,3 @@
+#ChannelName;LoggingInterval;DataType;PrimaryTable;StartAddress;Scaling Factor
+TEMPERATURE;60;SHORT;INPUT_REGISTERS;10;1.0
+AIR_HUMIDITY;60;SHORT;INPUT_REGISTERS;11;1.0

@@ -1,0 +1,68 @@
+<!--Title:Scanner:20-->
+<!--ViewModel:ScanVm-->
+<div style="height: calc(100vh - 8.5em); width: 100%;">
+
+    <div>
+        <button class="btn btn-sm btn-secondary" @click="StartDeviceScan()"
+                :disabled="DeviceScannerActive || !CanStartDeviceScan"
+                title="Start scan network for devices">
+            <i class="fas fa-binoculars"></i>&nbsp;&nbsp;Start Device Scan
+        </button>
+        &nbsp;
+        <button class="btn btn-sm btn-secondary" @click="StopDeviceScan()"
+                :disabled="!DeviceScannerActive"
+                title="Stop scanning">
+            <i class="fa-solid fa-stop"></i>&nbsp;&nbsp;Stop Device Scan
+        </button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="btn btn-sm btn-secondary" @click="PeekValue()"
+                :disabled="UnitScannerActive || !CanStartUnitScan"
+                title="Try to read single variable from device">
+            <i class="fa-solid fa-eye-dropper"></i>&nbsp;&nbsp;Examine Single Value
+        </button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="btn btn-sm btn-secondary" @click="StartUnitScan()"
+                :disabled="UnitScannerActive || !CanStartUnitScan"
+                title="Start scan for device units">
+            <i class="fas fa-binoculars"></i>&nbsp;&nbsp;Start Unit Scan
+        </button>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <button class="btn btn-sm btn-secondary" style="float: right;" 
+                title="Explore selected device" @click="AddSelectedDevice()">
+            <i class="fas fa-plus-circle"></i>&nbsp;&nbsp;Explore Device
+        </button>
+    </div>
+    <div style="height: 1em;">
+        <progress 
+                  style="width: 25%; height: 1em;"
+                  :value="Progress" max="100"
+                  title="Scanning for Modbus devices...">
+        </progress>
+    </div>
+
+    <div style="height: 100%; width: 25%; overflow-x: hidden; overflow-y: auto; border: 1px solid gray;  float: left; padding: 1em;">
+        <h4>
+            Addresses Ranges to Scan
+        </h4>
+        <p v-for="ip in IpAddresses">
+            <label>
+                <input type="checkbox" :value="ip.IsSelected" :id="ip" @change="SelectIpAddress(ip.IpAddress, !ip.IsSelected)">
+                &nbsp;&nbsp;
+                {{ip.IpAddress}}
+            </label>
+        </p>
+    </div>
+
+    <div style="height: 100%; width: 73%; overflow: hidden; border: 1px solid gray; float: right; padding: 1em;">
+        <div style="width: 50%;">
+            <h4>
+                Found Devices
+            </h4>
+            <p v-for="dev in Devices" style="margin-left: 0; cursor: pointer;"
+               :class="dev.Class" @click="SelectDevice(dev.Id)" @dblclick="AddDevice(dev.Id)">
+                &nbsp;{{dev.Info}}
+            </p>
+        </div>
+    </div>
+
+</div>

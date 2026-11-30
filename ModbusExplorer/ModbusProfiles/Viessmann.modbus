@@ -1,0 +1,119 @@
+Name: Viessmann 300-F
+ProductUrl: ""
+OrderNumber: Viessmann
+Units:
+  - Id: 70
+    Name: Lüftung
+    Items:
+      - Name: Status
+        Address: 1009
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Aus: 0
+          Spar: 1
+          Reduziert: 2
+          Normal: 3
+          Intensiv: 4
+      - Name: Volumen Zuluft
+        Description: ""
+        Address: 1010
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: '%'
+      - Name: Lüfter Zuluft Speed
+        Description: ""
+        Address: 1011
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: 1/min
+      - Name: Volumen Abluft
+        Description: ""
+        Address: 1013
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: '%'
+      - Name: Lüfter Abluft Speed
+        Description: ""
+        Address: 1014
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: 1/min
+      - Name: Spannung Zuluft
+        Description: ""
+        Address: 1016
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX2
+        Unit: V
+      - Name: Spannung Abluft
+        Description: ""
+        Address: 1017
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX2
+        Unit: V
+      - Name: Temperatur Zuluft
+        Description: ""
+        Address: 1021
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Temperatur Abluft
+        Description: ""
+        Address: 1024
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Zeit bis Filterwechsel
+        Description: ""
+        Address: 1040
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: Tage
+      - Name: Status
+        Address: 2002
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          Aus: 0
+          Spar: 1
+          Reduziert: 2
+          Normal: 3
+          Intensiv: 4
+      - Name: Solltemperatur Raum
+        Description: ""
+        Address: 6004
+        Function: 3
+        DataType: U16
+        Access: WO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Festgelegtes Ungleichgewicht
+        Description: <0 weniger Zuluft
+        Address: 6009
+        Function: 3
+        DataType: S16
+        Access: WO
+        DataFormat: FIX0
+        Unit: m³/h

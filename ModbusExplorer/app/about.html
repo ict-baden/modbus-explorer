@@ -1,0 +1,218 @@
+<!--Title:About:100-->
+<div style="height: calc(-6em + 100vh); width: 100%; overflow: auto;">
+
+    <div style="position: absolute; right: 2em; top: 1em;">
+        <img src="images/germany.png" style="height: 24px; width: 24px; cursor: pointer;" 
+             title="Deutsch" @click="SetLanguage('de-DE')"/>
+        &nbsp;
+        <img src="images/us.png" style="height: 24px; width: 24px; cursor: pointer;"
+             title="English" @click="SetLanguage('en-US')"/>
+    </div>
+    
+    <h1>
+        <img src="images/modbus-logo.svg" style="height: 2em;"/>
+        <i style="font-size: 100%; font-weight: bold; vertical-align: middle; color: var(--accent-color-text);">Explorer</i>
+    </h1>
+
+    <template v-if="Language.startsWith('en')">
+        <p>
+            <b>Tool to browse Modbus devices and data.</b>
+        </p>
+        <p>
+            This software that is available for use at no cost, meaning it's free to download and use.
+            <br>
+            However, freeware is still protected by copyright, and users typically do not have the right to modify it.
+        </p>
+        <p>
+            THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+            <br>
+            FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+            <br>
+            WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+        </p>
+    </template>
+    
+    <template v-if="Language.startsWith('de')">
+        <p>
+            <b>Werkzeug zum Durchsuchen von Modbus-Geräten und -Daten.</b>
+        </p>
+        <p>
+            Diese Software steht kostenlos zur Verfügung, das heißt, sie kann frei heruntergeladen und verwendet werden.
+            <br>
+            Freeware ist jedoch weiterhin urheberrechtlich geschützt, und Benutzer haben in der Regel nicht das Recht, sie zu verändern.
+        </p>
+        <p>
+            DIE SOFTWARE WIRD „WIE GESEHEN“ BEREITGESTELLT, OHNE JEGLICHE GARANTIE, WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND,
+            <br>
+            EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF DIE GARANTIEN DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK
+            <br>
+            UND DER NICHTVERLETZUNG VON RECHTEN. IN KEINEM FALL HAFTEN DIE AUTOREN ODER URHEBERRECHTSINHABER FÜR ANSPRÜCHE,
+            <br>
+            SCHÄDEN ODER ANDERE HAFTUNGEN, SEI ES AUS VERTRAG, UNERLAUBTER HANDLUNG ODER ANDERWEITIG, DIE AUS DER SOFTWARE
+            <br>
+            ODER DER VERWENDUNG ODER DEM SONSTIGEN UMGANG MIT DER SOFTWARE ENTSTEHEN.
+        </p>
+    </template>
+    
+    <table>
+        <tr><td>&nbsp;</td></tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <img src="images/modbus-logo.svg" style="height: 2.5em;"/>
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <a href="https://modbus.org/" target="_blank">
+                    <b>Modbus</b> is a registered trademark of Modbus Organization, Inc.
+                </a>
+            </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <img src="images/sunspec-logo.png" style="height: 2.5em;"/>
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <a href="https://sunspec.org/"  target="_blank">
+                    <b>SunSpec</b> is a registered trademark of SunSpec Alliance
+                </a>
+            </td>
+        </tr>
+        <tr><td>&nbsp;</td></tr>
+        
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                Version
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                V{{AppVersion}} * {{AppReleaseDate}}
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                Copyright
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <i class="far fa-copyright"></i>&nbsp;{{Copyright}}
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td style="vertical-align: top">
+                Kontakt
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                ICT Baden GmbH<br>
+                Seboldstraße 9<br>
+                76227 Karlsruhe<br>
+                <i class="fa fa-phone"></i>&nbsp;+49 172-7207196<br>
+                <i class="far fa-envelope"></i>&nbsp;support@ict-baden.de
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="4">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                .NET&nbsp;directory
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                {{RuntimeDirectory}}
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                CLR
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                {{ClrVersion}}
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <a href="https://github.com/FrankPfattheicher/Stonehenge4" target="_blank">
+                    Stonehenge Framework
+                </a>
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                {{StonehengeVersion}}
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3">
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                Open-Source
+            </td>
+            <td>
+                &nbsp;&nbsp;&nbsp;&nbsp;
+            </td>
+            <td>
+                <a href="#/oss">
+                    <template v-if="Language.startsWith('en')" >
+                        Used Open-Source Software
+                    </template>
+                    <template v-else >
+                        Verwendete Open-Source Software
+                    </template>
+                </a>
+            </td>
+        </tr>
+    </table>
+
+</div>

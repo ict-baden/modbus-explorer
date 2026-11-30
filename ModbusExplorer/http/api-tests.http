@@ -1,0 +1,39 @@
+
+### GET ocpp_cp_status value
+GET http://localhost:10502/items/ocpp_cp_status
+Accept: application/json
+
+### GET ocpp_cp_status value
+GET http://localhost:10502/items/meter_energ_l1
+Accept: application/json
+
+### GET ControlActivation
+GET http://localhost:10502/items/ControlActivation
+
+### GET ALL items
+GET http://localhost:10502/items
+
+### GET ControlActivation value
+GET http://localhost:10502/items/ControlActivation/value
+
+### SET ControlActivation value
+PUT http://localhost:10502/items/ControlActivation/value
+Content-Type: text/plain
+
+1
+
+### SET ControlActivation value
+PUT http://localhost:10502/items/ControlActivation
+Content-Type: application/json
+
+{
+  "currentValue": "2"
+}
+
+### SET ControlActivation value
+PUT http://localhost:10502/items/ControlActivation/value
+Content-Type: text/plain
+
+Prepare
+
+###

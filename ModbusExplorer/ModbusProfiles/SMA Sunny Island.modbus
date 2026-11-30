@@ -1,0 +1,126 @@
+Name: SMA Sunny Island
+Units:
+  - Id: 3
+    Name: Anlage
+    ResponseTimeout: 5000
+    Items:
+      - Name: Uhrzeit UTC
+        Address: 30193
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RO
+      - Name: Kühlkörpertemperatur
+        Address: 34109
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: Innenraumtemperatur
+        Address: 34113
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: Externe Temperatur (Zuluft)
+        Address: 34125
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: Eingespeiste Energie
+        Address: 30513
+        Function: 3
+        DataType: U64
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Name: Aktuelle Wirkleistung
+        Address: 30775
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Aktuelle Blindleistung
+        Address: 30805
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Active power setpoint
+        Description: (-) charge request, (+) discharge request
+        Address: 40149
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: WO
+        Unit: W
+      - Name: Control via comm
+        Address: 40151
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          active: 802
+          inactive: 803
+      - Name: Reactive power setpoint
+        Address: 40153
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: WO
+        Unit: VAr
+      - Name: Energy saving mode
+        Address: 40805
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          on: 1
+          off: 0
+      - Name: Upper state of charge for reactivating feed-in
+        Address: 40705
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Name: Lower state of charge for locking feed-in
+        Address: 40707
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Name: Active battery charging mode
+        Address: 30853
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Boost charge: 1767
+          Full charge: 1768
+          Equalistion charge: 1769
+          Float charge: 1770
+      - Name: Remaining time until full charge
+        Address: 31003
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: s
+      - Name: Remaining time until equalisation charge
+        Address: 31005
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: s

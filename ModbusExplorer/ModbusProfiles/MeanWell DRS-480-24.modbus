@@ -1,0 +1,251 @@
+Name: MeanWell DRS-480-24
+ProductUrl: https://www.meanwell.com
+OrderNumber: DRS-480-24
+Version: "2022.05"
+Units:
+  - Id: 131
+    Name: Default
+    Items:
+      - Name: Remote ON/OFF control
+        Address: 0
+        Function: 3
+        DataType: BIT
+        DataFormat: RAW
+        Access: RW
+        Values:
+          OFF: 0
+          ON: 1
+      - Name: Output voltage set
+        Address: 32
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: V
+      - Name: Abnormal status
+        Address: 64
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Fan abnormal state: 0
+          Abnormal internal temperature: 1
+          Abnormal output voltage: 2
+          Abnormal output current: 3
+          Shorted circuit protected: 4
+          Abnormal AC range: 5
+          DC turned off: 6
+          Abnormal ambient temperature: 7
+      - Name: Input voltage read value
+        Address: 80
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: Output voltage
+        Address: 96
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Name: Output current
+        Address: 97
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Name: Internal ambient temperature
+        Address: 98
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: Constant current setting
+        Address: 176
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: A
+      - Name: Constant voltage setting
+        Address: 177
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: V
+      - Name: Floating voltage setting
+        Address: 178
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: V
+      - Name: Taper current setting
+        Address: 179
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: A
+      - Name: Configuration setting
+        Address: 180
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RW
+      - Name: CC charge timeout setting
+        Address: 181
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: Min
+      - Name: CV charge timeout setting
+        Address: 182
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: Min
+      - Name: FV charge timeout setting
+        Address: 183
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: Min
+      - Name: Charging status reporting
+        Address: 184
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Scaling ratio 1
+        Address: 192
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Scaling ratio 2
+        Address: 193
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Scaling ratio 3
+        Address: 194
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: System status
+        Address: 195
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Parallel mode Master: 0
+          Secondary DD output voltage status NORMAL: 1
+          Primary side PFC normal: 2
+          DD start-up, force control ORING MOS OFF: 3
+          Active dummy load ON: 4
+          NOT in initialization status: 5
+          Abnormal EEPROM data access: 6
+          0＝Charging mode, 1＝UPS mode: 7
+      - Name: System configuration
+        Address: 196
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RW
+        Values:
+          SVR / CANbus: 0
+          Power ON: 1
+          Pre-set previous: 2
+      - Name: BAT_LOW protect setting
+        Address: 208
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: V
+      - Name: Force BAT_LOW protect setting
+        Address: 209
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RW
+        Unit: V
+      - Name: UPS config setting
+        Address: 210
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RW
+        Values:
+          Life Test Enable: 0
+          UPS OFF Enable: 1
+          Time Buffering Enable: 2
+      - Name: Voltage of battery
+        Address: 211
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Name: Charging or discharging current of battery
+        Address: 212
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Name: Temperature of battery
+        Address: 213
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: AC fail low line point setting
+        Address: 224
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: V
+      - Name: AC fail high line point setting
+        Address: 225
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: V
+      - Name: AC OK low line point setting
+        Address: 226
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: V
+      - Name: AC OK high line point setting
+        Address: 227
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: V
+      - Name: Buffering time setting
+        Address: 228
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: Min

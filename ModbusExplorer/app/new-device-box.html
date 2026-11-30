@@ -1,0 +1,195 @@
+<!--CustomElement:model-->
+<!--ViewModel:NewDeviceDlg-->
+<app-dialog v-if="model.Visible" style="overflow: unset;"
+            :caption="model.Caption" :okText="model.I18n.BtnOK" :cancelText="model.I18n.BtnCancel"
+            @ok="Ok()" @cancel="Cancel()"
+            @keyup.esc="Cancel()">
+
+    <table class="prop-table" style="margin: 2em;">
+
+        <tr>
+            <td style="width: 10em;">
+                Name
+            </td>
+            <td>
+                <st-drop-edit :model="model.Name"
+                              style="z-index: 1000; width: 30em;">
+                </st-drop-edit>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Type
+            </td>
+            <td>
+                <label>
+                    <select class="form-select" style="width: 30em;" v-model="model.ConnectionType"
+                            @change="ChangeType(model.ConnectionType)">
+                        <option v-for="t in model.Types" :value="t.Value">{{t.Name}}</option>
+                    </select>
+                </label>
+            </td>
+        </tr>
+
+        <template v-if="model.ConnectionType == 5">
+            <tr>
+                <td>
+                    Certificate
+                </td>
+                <td colspan="2">
+                    <label title="Full file path">
+                        <input class="form-control" v-model="model.CertFile" style="width: 40em;">
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Password
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="model.CertPass" style="width: 30em;">
+                    </label>
+                </td>
+            </tr>
+        </template>
+    
+        <template v-if="model.ConnectionType == 1 || model.ConnectionType == 5">
+            <tr>
+                <td>
+                    IP-Address
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="model.Address" style="width: 30em;">
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Port
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="model.Port" style="width: 30em;">
+                    </label>
+                </td>
+            </tr>
+        </template>
+        
+        <template v-if="model.ConnectionType == 2">
+            <tr>
+                <td>
+                    IP-Address
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="model.Address" style="width: 30em;">
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Port
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="model.Port" style="width: 30em;">
+                    </label>
+                </td>
+            </tr>
+        </template>
+        
+        <template v-if="model.ConnectionType == 3">
+            <tr>
+                <td>
+                    Serial Port
+                </td>
+                <td>
+                    <st-drop-edit :model="model.SerialPort" style="width: 30em;"></st-drop-edit>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Baud Rate / Format
+                </td>
+                <td style="display: flex;">
+                    <st-drop-edit :model="model.BaudRate" style="width: 10em;"></st-drop-edit>
+                    &nbsp;&nbsp;&nbsp;&nbsp;
+                    <st-drop-edit :model="model.Format" style="width: 7em;"></st-drop-edit>
+                </td>
+            </tr>
+        </template>
+
+
+        <tr>
+            <td>
+                Profile
+            </td>
+            <td>
+                <label>
+                    <select class="form-select" style="width: 30em;" v-model="model.Profile">
+                        <option v-for="s in model.AvailableProfiles">{{s}}</option>
+                    </select>
+                </label>
+            </td>
+            <td>
+                <label v-if="model.IsSunSpecDevice">
+                    &nbsp;&nbsp;
+                    <input type="checkbox" v-model="model.AddSunSpecModels"
+                           style="height: 1.5em; width: 1.5em; vertical-align: text-bottom;">
+                    &nbsp;Add SunSpec Models
+                    &nbsp;&nbsp;<img src="images/sunspec.png" style="height: 2em;" alt="SunSpec">
+                </label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Offset
+            </td>
+            <td>
+                <label>
+                    <input class="form-control" v-model="model.Offset" style="width: 30em;">
+                </label>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                {{model.Info}}
+            </td>
+            <td>
+                &nbsp;<span style="color: orange; font-weight: bold;">{{model.Message}}</span>&nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                &nbsp;
+            </td>
+            <td>
+                <button class="btn btn-sm btn-secondary" @click="IdentifyDevice()">
+                    &nbsp;&nbsp;Identify Device&nbsp;&nbsp;
+                </button>
+            </td>
+        </tr>
+
+    </table>
+
+</app-dialog>

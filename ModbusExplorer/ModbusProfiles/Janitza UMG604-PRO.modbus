@@ -1,0 +1,540 @@
+Name: Janitza UMG 604-PRO
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: ""
+        Name: Datum / Zeit (UTC)
+        Address: 4
+        Function: 3
+        DataType: EPOCH
+        DataFormat: DATE_TIME
+        Access: RO
+        Description: SYSTIME – Unix-Zeitstempel in Sekunden (UTC)
+      - Group: Messgrößen
+        Name: Spannung UL1-N
+        Address: 19000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL2-N
+        Address: 19002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL3-N
+        Address: 19004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL1-L2
+        Address: 19006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL2-L3
+        Address: 19008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Spannung UL3-L1
+        Address: 19010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Messgrößen
+        Name: Strom L1
+        Address: 19012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Strom L2
+        Address: 19014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Strom L3
+        Address: 19016
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Strom Vektorsumme IN (L1+L2+L3)
+        Address: 19018
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Messgrößen
+        Name: Wirkleistung L1
+        Address: 19020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Wirkleistung L2
+        Address: 19022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Wirkleistung L3
+        Address: 19024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Summe der Wirkleistung
+        Address: 19026
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Messgrößen
+        Name: Scheinleistung L1
+        Address: 19028
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Scheinleistung L2
+        Address: 19030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Scheinleistung L3
+        Address: 19032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Summe der Scheinleistung
+        Address: 19034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Messgrößen
+        Name: Blindleistung L1 (Grundschwingung)
+        Address: 19036
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Blindleistung L2 (Grundschwingung)
+        Address: 19038
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Blindleistung L3 (Grundschwingung)
+        Address: 19040
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Summe der Blindleistung (Grundschwingung)
+        Address: 19042
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Messgrößen
+        Name: Leistungsfaktor cos(phi) L1 (Grundschwingung)
+        Address: 19044
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Leistungsfaktor cos(phi) L2 (Grundschwingung)
+        Address: 19046
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Leistungsfaktor cos(phi) L3 (Grundschwingung)
+        Address: 19048
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Frequenz
+        Address: 19050
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Messgrößen
+        Name: Drehfeld (1=rechtsdrehend, 0=keine, -1=linksdrehend)
+        Address: 19052
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Messgrößen
+        Name: Mittelwert Spannung UL-N
+        Address: 19630
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+        Description: (UL1-N + UL2-N + UL3-N) / 3
+      - Group: Messgrößen
+        Name: Mittelwert Spannung UL-L
+        Address: 19632
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+        Description: (UL1-L2 + UL2-L3 + UL3-L1) / 3
+      - Group: Messgrößen
+        Name: Mittelwert Strom
+        Address: 19634
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+        Description: (IL1 + IL2 + IL3) / 3
+      - Group: Messgrößen
+        Name: Mittelwert Leistungsfaktor
+        Address: 19636
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Description: (PF1 + PF2 + PF3) / 3
+      - Group: Messgrößen
+        Name: Stromunsymmetrie
+        Address: 19646
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Spannung UL1-N
+        Address: 19110
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Spannung UL2-N
+        Address: 19112
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Spannung UL3-N
+        Address: 19114
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Strom IL1
+        Address: 19116
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Strom IL2
+        Address: 19118
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Oberschwingungen
+        Name: THD Strom IL3
+        Address: 19120
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Group: Summen
+        Name: Wirkarbeit L1
+        Address: 19054
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit L2
+        Address: 19056
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit L3
+        Address: 19058
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Summe L1..L3
+        Address: 19060
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Bezug L1
+        Address: 19062
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Bezug L2
+        Address: 19064
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Bezug L3
+        Address: 19066
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Bezug Summe L1..L3 (Tarif 1)
+        Address: 19068
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe L1
+        Address: 19070
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe L2
+        Address: 19072
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe L3
+        Address: 19074
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Wirkarbeit Abgabe Summe L1..L3
+        Address: 19076
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Summen
+        Name: Scheinarbeit L1
+        Address: 19078
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Summen
+        Name: Scheinarbeit L2
+        Address: 19080
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Summen
+        Name: Scheinarbeit L3
+        Address: 19082
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Summen
+        Name: Scheinarbeit Summe L1..L3
+        Address: 19084
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Summen
+        Name: Blindarbeit L1 (Grundschwingung)
+        Address: 19086
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit L2 (Grundschwingung)
+        Address: 19088
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit L3 (Grundschwingung)
+        Address: 19090
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit Summe L1..L3 (Grundschwingung)
+        Address: 19092
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit induktiv L1 (Grundschwingung)
+        Address: 19094
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit induktiv L2 (Grundschwingung)
+        Address: 19096
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit induktiv L3 (Grundschwingung)
+        Address: 19098
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit induktiv Summe L1..L3 (Grundschwingung)
+        Address: 19100
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit kapazitiv L1 (Grundschwingung)
+        Address: 19102
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit kapazitiv L2 (Grundschwingung)
+        Address: 19104
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit kapazitiv L3 (Grundschwingung)
+        Address: 19106
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Summen
+        Name: Blindarbeit kapazitiv Summe L1..L3 (Grundschwingung)
+        Address: 19108
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh

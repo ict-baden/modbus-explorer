@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusExplorer", "ModbusExplorer\ModbusExplorer.csproj", "{BBBB4B1C-500C-4A46-A0E1-C0852C8BC7AE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{65FDBB54-6932-4270-88F3-E91E8E3C3AFD}"
+ProjectSection(SolutionItems) = preProject
+	docs\DeviceDetectors.md = docs\DeviceDetectors.md
+	docs\MobusExplorer.md = docs\MobusExplorer.md
+	ReleaseNotes.md = ReleaseNotes.md
+	docs\MacOS.md = docs\MacOS.md
+EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "DeviceDetectors", "DeviceDetectors", "{4480F404-97B0-42C6-B575-34C0D517EBC3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusDetectorWago", "ModbusDetectorWago\ModbusDetectorWago.csproj", "{05EB188D-8EAE-4A57-967C-631220E82092}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusDetectorSma", "ModbusDetectorSma\ModbusDetectorSma.csproj", "{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusDetector", "ModbusDetector\ModbusDetector.csproj", "{1BC49191-902C-45B1-A38E-97BAFA645CA7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "build", "build", "{4BC181B1-526A-4C94-8ABC-63FF5C5F7A93}"
+ProjectSection(SolutionItems) = preProject
+	publish.ps1 = publish.ps1
+	publish.sh = publish.sh
+	pack.ps1 = pack.ps1
+EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ModbusExplorer.Test", "ModbusExplorer.Test\ModbusExplorer.Test.csproj", "{525D320D-97C0-49C8-8CE1-7D786C5EA456}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBBB4B1C-500C-4A46-A0E1-C0852C8BC7AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBBB4B1C-500C-4A46-A0E1-C0852C8BC7AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBBB4B1C-500C-4A46-A0E1-C0852C8BC7AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBBB4B1C-500C-4A46-A0E1-C0852C8BC7AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{05EB188D-8EAE-4A57-967C-631220E82092}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05EB188D-8EAE-4A57-967C-631220E82092}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05EB188D-8EAE-4A57-967C-631220E82092}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05EB188D-8EAE-4A57-967C-631220E82092}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BC49191-902C-45B1-A38E-97BAFA645CA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BC49191-902C-45B1-A38E-97BAFA645CA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BC49191-902C-45B1-A38E-97BAFA645CA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BC49191-902C-45B1-A38E-97BAFA645CA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{525D320D-97C0-49C8-8CE1-7D786C5EA456}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{525D320D-97C0-49C8-8CE1-7D786C5EA456}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{525D320D-97C0-49C8-8CE1-7D786C5EA456}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{525D320D-97C0-49C8-8CE1-7D786C5EA456}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{05EB188D-8EAE-4A57-967C-631220E82092} = {4480F404-97B0-42C6-B575-34C0D517EBC3}
+		{FAD4E711-970F-4DC7-B53F-DBFCF0EF3F04} = {4480F404-97B0-42C6-B575-34C0D517EBC3}
+		{1BC49191-902C-45B1-A38E-97BAFA645CA7} = {4480F404-97B0-42C6-B575-34C0D517EBC3}
+	EndGlobalSection
+EndGlobal

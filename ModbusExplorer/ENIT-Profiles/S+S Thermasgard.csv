@@ -1,0 +1,2 @@
+#ChannelName;LoggingInterval;DataType;PrimaryTable;StartAddress;Scaling Factor
+TEMPERATURE;15;SHORT;INPUT_REGISTERS;1;1.0

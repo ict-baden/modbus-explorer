@@ -1,0 +1,326 @@
+Name: Danfoss IC7 DC/DC Converter
+ProductUrl: https://www.danfoss.com/en/products/power-electronics/
+OrderNumber: IC7-001
+Units:
+  - Id: 1
+    Name: Danfoss IC7 Control
+    Items:
+      - Group: Control
+        Name: Fieldbus Control Word
+        Address: 2000
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RW
+        Values:
+          Switch On Enable: 0
+          Quick Stop (active high): 2
+          Start/Run Command: 3
+          Fault Reset: 7
+      - Group: Control
+        Name: DC/DC Control Word
+        Address: 2001
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RW
+        Values:
+          DC/DC Enable: 0
+      - Group: Control
+        Name: DC Source Power Reference
+        Address: 2002
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Voltage Reference
+        Address: 2003
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Current Reference
+        Address: 2004
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Power Limit Positive
+        Address: 2005
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Power Limit Negative
+        Address: 2006
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Current Limit Positive
+        Address: 2007
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: DC Source Current Limit Negative
+        Address: 2008
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: Max DC Source Voltage Limit
+        Address: 2009
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: Min DC Source Voltage Limit
+        Address: 2010
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: '%'
+      - Group: Control
+        Name: Converter Reference Mode
+        Address: 2011
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Current Mode: 0
+          Power Mode: 1
+      - Group: Status
+        Name: Fieldbus Status Word
+        Address: 2100
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Ready to Switch On: 0
+          Ready to Run: 1
+          Running: 2
+          Quick Stop Status: 5
+          Control by PLC: 9
+      - Group: Status
+        Name: DC/DC Control Status Word
+        Address: 2101
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          DC/DC Enabled: 0
+      - Group: Measurements
+        Name: DC Source Power
+        Address: 2102
+        Function: 3
+        DataType: S16
+        DataFormat: RAW
+        Access: RO
+        Unit: kW
+      - Group: Measurements
+        Name: DC Source Voltage
+        Address: 2103
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Measurements
+        Name: DC Source Current
+        Address: 2104
+        Function: 3
+        DataType: S16
+        DataFormat: RAW
+        Access: RO
+        Unit: A
+      - Group: Measurements
+        Name: DC Source Nominal Voltage
+        Address: 2105
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Measurements
+        Name: DC Source Nominal Current
+        Address: 2106
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Measurements
+        Name: DC Source Nominal Power
+        Address: 2107
+        Function: 3
+        DataType: S16
+        DataFormat: RAW
+        Access: RO
+        Unit: kW
+      - Group: Measurements
+        Name: DC Link Voltage
+        Address: 2108
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Measurements
+        Name: DC Link Nominal Current
+        Address: 2109
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Status
+        Name: Fault Status Word
+        Address: 2110
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Status
+        Name: Fault Status Word 2
+        Address: 2111
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Status
+        Name: Warning Status Word 1
+        Address: 2112
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Status
+        Name: Warning Status Word 2
+        Address: 2113
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Status
+        Name: DC Source Power Limit Positive Mirror
+        Address: 2114
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: DC Source Power Limit Negative Mirror
+        Address: 2115
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: DC Source Current Limit Positive Mirror
+        Address: 2116
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: DC Source Current Limit Negative Mirror
+        Address: 2117
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: Max DC Source Voltage Limit Mirror
+        Address: 2118
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: Min DC Source Voltage Limit Mirror
+        Address: 2119
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: Converter Reference Mode Mirror
+        Address: 2120
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Current Mode: 0
+          Power Mode: 1
+      - Group: System
+        Name: Heartbeat Internal
+        Address: 1
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Device Info
+        Name: Manufacturer
+        Address: 65
+        Function: 3
+        DataType: string
+        DataFormat: UTF8
+        Access: RO
+        Size: 8
+      - Group: Device Info
+        Name: Model
+        Address: 81
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Device Info
+        Name: Version
+        Address: 97
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Device Info
+        Name: Serial
+        Address: 113
+        Function: 3
+        DataType: string
+        DataFormat: UTF8
+        Access: RO
+        Size: 8
+      - Group: Device Info
+        Name: Device Address
+        Address: 114
+        Function: 3
+        DataType: S16
+        DataFormat: RAW
+        Access: RO

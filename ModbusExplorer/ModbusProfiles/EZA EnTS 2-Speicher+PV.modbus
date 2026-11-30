@@ -1,0 +1,289 @@
+Name: EZA EnTS 2*Speicher+PVA
+Units:
+  - Id: 1
+    Name: EMS
+    Items:
+      - Name: Live Signal
+        Description: Verbindungsüberwachung, Wert wird vom Server jede Sekunde um 1 erhöht mit automatischem Überlauf
+        Address: 100
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: EMS-Status
+        Description: >-
+          EMS bereit: signalisiert, dass das Einspeisemanagementsystem ordnungsgemäß funktioniert. Im Fehlerfall wird dieses Signal zurückgesetzt und die Werte auf der Schnittstelle sind ungültig. Die EZA schaltet auf interne Defaultwerte um.
+
+          Sollwerte gültig: signalisiert, dass der vorgegebene Wirkleistungssollwert eingestellt werden soll.
+        Address: 101
+        Function: 3
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          EMS bereit: 0
+          Sollwerte gültig: 1
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Wirkleistung
+        Id: P-NAP
+        Address: 102
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Blindleistung
+        Id: Q-NAP
+        Address: 103
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kvar
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Strom L1
+        Id: IL1-NAP
+        Address: 104
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Strom L2
+        Id: IL2-NAP
+        Address: 105
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Strom L3
+        Id: IL3-NAP
+        Address: 106
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Spannung UL13
+        Id: UL13-NAP
+        Address: 107
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Spannung UL1
+        Id: UL1-NAP
+        Address: 108
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Spannung UL2
+        Id: UL2-NAP
+        Address: 109
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Spannung UL3
+        Id: UL3-NAP
+        Address: 110
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Messwerte Netzanschlusspunkt
+        Name: Scheinleistung
+        Id: S-NAP
+        Address: 111
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Messwerte Netzanschlusspunkt
+        Name: cos Phi
+        Id: Cos-NAP
+        Address: 112
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Speicher 1
+        Name: Begrenzung P-Einspeisung (Export)
+        Description: 0% .. 100% PA max
+        Id: PSollBatExp
+        Address: 113
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 1
+        Name: Begrenzung P-Bezug (Import)
+        Description: 0% .. 100% PA max
+        Id: PSollBatImp
+        Address: 114
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 1
+        Name: Aktuell vorgegebenes Blindleistungsverfahren
+        Id: QMod
+        Address: 115
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Direkte Blindleistungsvorgabe: 0
+          Q(U): 1
+          Q(P): 2
+          Q mit Spannungsbegrenzung: 3
+          cos-Vorgabe: 4
+      - Group: Speicher 1
+        Name: Sollwertvorgabe Blindleistung
+        Description: 'QSoll < 0: übererregt, QSoll > 0: untererregt'
+        Id: QSoll
+        Address: 116
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 1
+        Name: Sollwertvorgabe cos
+        Description: 'CosSoll < 0: übererregt, CosSoll > 0: untererregt'
+        Id: CosSoll
+        Address: 117
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RW
+      - Group: Speicher 1
+        Name: Ausbefehl NOT-AUS Speicher
+        Id: NOT-AUS
+        Address: 118
+        Function: 3
+        DataType: U16
+        DataFormat: Flags
+        Access: RW
+        Values:
+          Auslösung: 0
+      - Group: Speicher 2
+        Name: Begrenzung P-Einspeisung (Export)
+        Description: 0% .. 100% PA max
+        Id: PSollBatExp
+        Address: 119
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 2
+        Name: Begrenzung P-Bezug (Import)
+        Description: 0% .. 100% PA max
+        Id: PSollBatImp
+        Address: 120
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 2
+        Name: Aktuell vorgegebenes Blindleistungsverfahren
+        Id: QMod
+        Address: 121
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Direkte Blindleistungsvorgabe: 0
+          Q(U): 1
+          Q(P): 2
+          Q mit Spannungsbegrenzung: 3
+          cos-Vorgabe: 4
+      - Group: Speicher 2
+        Name: Sollwertvorgabe Blindleistung
+        Description: 'QSoll < 0: übererregt, QSoll > 0: untererregt'
+        Id: QSoll
+        Address: 122
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Speicher 2
+        Name: Sollwertvorgabe cos
+        Description: 'CosSoll < 0: übererregt, CosSoll > 0: untererregt'
+        Id: CosSoll
+        Address: 123
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RW
+      - Group: Speicher 2
+        Name: Ausbefehl NOT-AUS Speicher
+        Id: NOT-AUS
+        Address: 124
+        Function: 3
+        DataType: U16
+        DataFormat: Flags
+        Access: RW
+        Values:
+          Auslösung: 0
+      - Group: PV-Anlage
+        Name: Info PSoll Vorgabe des Netzbetreibers
+        Description: 0% .. 100% PA max
+        Id: PSoll-PVA
+        Address: 125
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: '%'
+      - Group: PV-Anlage
+        Name: Info PSoll Vorgabe des Direktvermarkters
+        Description: 0% .. 100% PA max
+        Id: PSoll-DVM
+        Address: 126
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: '%'
+      - Group: PV-Anlage
+        Name: Info Sollwertvorgabe Blindleistung
+        Description: Vorgabe des EZA-Reglers
+        Id: QSoll-PVA
+        Address: 127
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kvar
+      - Group: PV-Anlage
+        Name: Info Ausbefehl NOT-AUS PVA
+        Id: NOT-AUS
+        Address: 128
+        Function: 3
+        DataType: U16
+        DataFormat: Flags
+        Access: RO
+        Values:
+          Auslösung: 0

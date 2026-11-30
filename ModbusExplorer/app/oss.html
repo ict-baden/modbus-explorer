@@ -1,0 +1,56 @@
+<!--ViewModel:OssVm-->
+<!--Title::-110-->
+<div style="height: calc(-6em + 100vh); width: 100%; overflow: auto;">
+
+    <div style="margin-left: 2em;">
+        <table>
+            <tr>
+                <td colspan="2">
+                    &nbsp;
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <h4>ModbusExplorer Open-Source-Software Components</h4>
+                </td>
+            </tr>
+
+            <template v-for="component in Components">
+                <tr>
+                    <th colspan="2">
+                        &nbsp;<br/>
+                        {{component.Name}} - V{{component.Version}}
+                    </th>
+                </tr>
+                <tr v-if="component.Description !== ''">
+                    <td>Beschreibung&nbsp;&nbsp;</td>
+                    <td>{{component.Description}}</td>
+                </tr>
+                <tr v-if="component.Authors !== ''">
+                    <td>Author(en)&nbsp;&nbsp;&nbsp;&nbsp;</td>
+                    <td>{{component.Authors}}</td>
+                </tr>
+                <tr v-if="component.Link !== ''">
+                    <td>Link</td>
+                    <td><a target="_blank" :href="component.Link">{{component.Link}}</a></td>
+                </tr>
+                <tr>
+                    <td>Lizenz&nbsp;&nbsp;</td>
+                    <td v-if="component.LicenseLink !== ''">
+                        <a target="_blank" :href="component.LicenseLink">{{component.LicenseType}}</a>
+                    </td>
+                    <td v-else>
+                        {{component.LicenseType}}
+                    </td>
+                </tr>
+            </template>
+            <tr>
+                <td colspan="2">
+                    &nbsp;
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+</div>

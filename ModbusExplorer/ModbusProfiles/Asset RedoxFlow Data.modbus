@@ -1,0 +1,852 @@
+Name: Asset RedoxFlow Data
+Units:
+  - Id: 1
+    Name: AssetData
+    Items:
+      - Name: LIVA Id
+        Address: 0
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Name: Model Id
+        Address: 2
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          System: 257
+          Asset: 513
+          RedoxFlow: 4609
+      - Name: Length
+        Address: 3
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: AssetId
+        Address: 4
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: FI_AnolyteStack_101
+        Address: 5
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: l/min
+      - Name: FI_AnolyteStack_201
+        Address: 6
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: l/min
+      - Name: FI_CatholyteStack_101
+        Address: 7
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: l/min
+      - Name: FI_CatholyteStack_201
+        Address: 8
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: l/min
+      - Name: I_Stack_101
+        Address: 9
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_102
+        Address: 10
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_103
+        Address: 11
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_104
+        Address: 12
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_105
+        Address: 13
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_106
+        Address: 14
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_107
+        Address: 15
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_108
+        Address: 16
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_109
+        Address: 17
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_110
+        Address: 18
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_111
+        Address: 19
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_112
+        Address: 20
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_113
+        Address: 21
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_114
+        Address: 22
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_115
+        Address: 23
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_116
+        Address: 24
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_117
+        Address: 25
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_118
+        Address: 26
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_119
+        Address: 27
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_120
+        Address: 28
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_121
+        Address: 29
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_201
+        Address: 30
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_202
+        Address: 31
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_203
+        Address: 32
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_204
+        Address: 33
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_205
+        Address: 34
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_206
+        Address: 35
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_207
+        Address: 36
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_208
+        Address: 37
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_209
+        Address: 38
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_210
+        Address: 39
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_211
+        Address: 40
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_212
+        Address: 41
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_213
+        Address: 42
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_214
+        Address: 43
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_215
+        Address: 44
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_216
+        Address: 45
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_217
+        Address: 46
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_218
+        Address: 47
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_219
+        Address: 48
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_220
+        Address: 49
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: I_Stack_221
+        Address: 50
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Name: Ll_TankCatholyte_101
+        Address: 51
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: m
+      - Name: Ll_TankAnolyte_101
+        Address: 52
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: m
+      - Name: P_PumpAnolyteStack_101
+        Address: 53
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: P_PumpAnolyteStack_201
+        Address: 54
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: P_PumpAnolyteTank_101
+        Address: 55
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: P_PumpCatholyteStack_101
+        Address: 56
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: P_PumpCatholyteStack_201
+        Address: 57
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: P_PumpCatholyteTank_101
+        Address: 58
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Name: Pl_AnolyteStack_101
+        Address: 59
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: bar
+      - Name: Pl_AnolyteStack_201
+        Address: 60
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: bar
+      - Name: Pl_CatholyteStack_101
+        Address: 61
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: bar
+      - Name: Pl_CatholyteStack_201
+        Address: 62
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: bar
+      - Name: QI_OxygenCatholyteTank_101
+        Address: 63
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: QI_OxygenAnolyteTank_101
+        Address: 64
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: TI_AnolyteSupplyStack_101
+        Address: 65
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_AnolyteSupplyStack_201
+        Address: 66
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_AnolyteReturnStack_101
+        Address: 67
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_AnolyteReturnStack_201
+        Address: 68
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_AnolyteTank_101
+        Address: 69
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_CatholyteSupplyStack_101
+        Address: 70
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_CatholyteSupplyStack_201
+        Address: 71
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_CatholyteReturnStack_101
+        Address: 72
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_CatholyteReturnStack_201
+        Address: 73
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_CatholyteTank_101
+        Address: 74
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: TI_TankArea_101
+        Address: 75
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Name: U_OCV_101
+        Address: 76
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Name: U_OCV_102
+        Address: 77
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Name: U_OCV_201
+        Address: 78
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Name: U_OCV_202
+        Address: 79
+        Function: 3
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Name: U_Stack_101
+        Address: 80
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_102
+        Address: 81
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_103
+        Address: 82
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_104
+        Address: 83
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_105
+        Address: 84
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_106
+        Address: 85
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_107
+        Address: 86
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_108
+        Address: 87
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_109
+        Address: 88
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_110
+        Address: 89
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_111
+        Address: 90
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_112
+        Address: 91
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_113
+        Address: 92
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_114
+        Address: 93
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_115
+        Address: 94
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_116
+        Address: 95
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_117
+        Address: 96
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_118
+        Address: 97
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_119
+        Address: 98
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_120
+        Address: 99
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_121
+        Address: 100
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_201
+        Address: 101
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_202
+        Address: 102
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_203
+        Address: 103
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_204
+        Address: 104
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_205
+        Address: 105
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_206
+        Address: 106
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_207
+        Address: 107
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_208
+        Address: 108
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_209
+        Address: 109
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_210
+        Address: 110
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_211
+        Address: 111
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_212
+        Address: 112
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_213
+        Address: 113
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_214
+        Address: 114
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_215
+        Address: 115
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_216
+        Address: 116
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_217
+        Address: 117
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_218
+        Address: 118
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_219
+        Address: 119
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_220
+        Address: 120
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Name: U_Stack_221
+        Address: 121
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V

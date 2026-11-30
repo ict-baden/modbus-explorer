@@ -1,0 +1,98 @@
+<!--CustomElement:model-->
+<!--ViewModel:NewServerDlg-->
+<app-dialog v-if="model.Visible" style="overflow: unset;"
+            :caption="model.Caption" :okText="model.I18n.BtnOK" :cancelText="model.I18n.BtnCancel"
+            @ok="Ok()" @cancel="Cancel()"
+            @keyup.esc="Cancel()">
+
+    <table class="prop-table" style="margin: 2em;">
+
+        <tr>
+            <td style="width: 10em;">
+                Name
+            </td>
+            <td>
+                <label>
+                    <input class="form-control" v-model="model.Name" style="width: 30em;">
+                </label>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Type
+            </td>
+            <td>
+                <label>
+                    <select class="form-select" style="width: 30em;" v-model="model.ConnectionType"
+                            @change="ChangeType(model.ConnectionType)">
+                        <option v-for="t in model.Types" :value="t.Value">{{t.Name}}</option>
+                    </select>
+                </label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Bind address
+            </td>
+            <td>
+                <label>
+                    <input class="form-control" v-model="model.Address" style="width: 30em;">
+                </label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Port
+            </td>
+            <td>
+                <label>
+                    <input class="form-control" v-model="model.Port" style="width: 30em;">
+                </label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Profile
+            </td>
+            <td>
+                <label>
+                    <select class="form-select" style="width: 30em;" v-model="model.Profile">
+                        <option v-for="s in model.AvailableProfiles">{{s}}</option>
+                    </select>
+                </label>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                Offset
+            </td>
+            <td>
+                <label>
+                    <input class="form-control" v-model="model.Offset" style="width: 30em;">
+                </label>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2">
+                &nbsp;
+            </td>
+        </tr>
+        <tr>
+            <td>
+                {{model.Info}}
+            </td>
+            <td>
+                &nbsp;<span style="color: orange; font-weight: bold;">{{model.Message}}</span>&nbsp;
+            </td>
+        </tr>
+
+    </table>
+
+</app-dialog>

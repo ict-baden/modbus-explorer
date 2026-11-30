@@ -1,0 +1,76 @@
+Name: Stiebel Eltron Wärmepumpen
+Version: "1.0"
+Units:
+  - Id: 1
+    Name: Wärmepumpe
+    Items:
+      - Name: Außentemperatur
+        Address: 506
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Puffer Ist-Temperatur
+        Address: 517
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Puffer Soll-Temperatur
+        Address: 518
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Warmwasser Ist-Temperatur
+        Address: 521
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Warmwasser Soll-Temperatur
+        Address: 522
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Heizungsdruck
+        Address: 519
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX2
+        Unit: bar
+      - Name: Volumenstrom
+        Address: 520
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX2
+        Unit: l/min
+      - Name: Quellentemperatur
+        Address: 535
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX2
+        Unit: °C
+      - Name: Quellentemperatur min
+        Address: 536
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX2
+        Unit: °C
+      - Name: Quellendruck
+        Address: 537
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX2
+        Unit: bar

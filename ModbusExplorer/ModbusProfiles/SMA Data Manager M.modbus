@@ -1,0 +1,270 @@
+Name: SMA Data Manager M
+ProductUrl: https://www.sma.de/produkte/monitoring-control/data-manager-m.html
+OrderNumber: EDMM-10
+DocumentationUrl: https://files.sma.de/downloads/EDMM-10-Modbus-TI-de-14.pdf
+Units:
+  - Id: 1
+    Name: Kommunikationsprodukt
+    Items:
+      - Name: Versionsnummer Profil
+        Address: 30001
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RO
+      - Name: Geräte Id
+        Address: 30003
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RO
+      - Name: Seriennummer
+        Address: 30005
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RO
+      - Name: Datenänderung
+        Address: 30007
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RO
+      - Name: Geräteklasse
+        Address: 30051
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Kommunikationsprodukte: 8128
+      - Name: Uhrzeit UTC
+        Address: 30193
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RO
+  - Id: 2
+    Name: Anlage
+    Items:
+      - Name: Uhrzeit UTC
+        Address: 30193
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RO
+      - Name: Eingespeiste Energie
+        Address: 30513
+        Function: 3
+        DataType: U64
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Name: Aktuelle Wirkleistung
+        Address: 30775
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Aktuelle Blindleistung
+        Address: 30805
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Wirkleistung Vorgabe Digitale Eingänge
+        Address: 31235
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: Wirkleistung Vorgabe Kommunikation
+        Address: 31239
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: Wirkleistung Vorgabe Direktvermarkter
+        Address: 31241
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: Minimale Leistungsbegrenzung
+        Address: 31243
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Name: Wirkleistung am PCC
+        Address: 31249
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Blindleistung am PCC
+        Address: 31251
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Name: Umgebungstemperatur
+        Address: 34609
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °C
+      - Name: Windgeschwindigkeit
+        Address: 34615
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: m/s
+      - Name: PV Modultemperatur
+        Address: 34621
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °C
+      - Name: Gesamteinstrahlung
+        Address: 34623
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W/m²
+      - Name: Umgebungstemperatur
+        Address: 34625
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °F
+      - Name: Umgebungstemperatur
+        Address: 34627
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: K
+      - Name: PV Modultemperatur
+        Address: 34629
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °F
+      - Name: PV Modultemperatur
+        Address: 34631
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: K
+      - Name: Windgeschwindigkeit
+        Address: 34633
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: km/h
+      - Name: Windgeschwindigkeit
+        Address: 34635
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: mph
+      - Name: Digitale Eingangsgruppe
+        Address: 34653
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Offen: 311
+          DI1: 2055
+          DI1 DI2: 2056
+          DI1 DI2 DI3: 2057
+          DI1 DI2 DI3 DI4: 2058
+          DI1 DI2 DI4: 2059
+          DI1 DI3: 2060
+          DI1 DI3 DI4: 2061
+          DI1 DI4: 2062
+          DI2: 2063
+          DI2 DI3: 2064
+          DI2 DI3 DI4: 2065
+          DI2 DI4: 2066
+          DI3: 2067
+          DI3 DI4: 2068
+          DI4: 2069
+      - Name: Blindleistung Sollwert der PV-Anlage
+        Address: 40015
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: WO
+        Unit: '%'
+      - Name: Wirkleistung Sollwert der PV-Anlage
+        Address: 40016
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: WO
+        Unit: '%'
+      - Name: Schnellabschaltung des Wechselrichters
+        Address: 40018
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: WO
+        Values:
+          Stopp: 318
+          Start: 1467
+          voller Stopp: 1749
+      - Name: Blindleistung Sollwert Netzbetreiber
+        Address: 40022
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: WO
+        Unit: '%'
+      - Name: Wirkleistung Sollwert Netzbetreiber
+        Address: 40023
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: WO
+        Unit: '%'
+      - Name: Blindleistung Sollwert Direktvermarkter
+        Address: 40492
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: WO
+        Unit: '%'
+      - Name: Wirkleistung Sollwert Direktvermarkter
+        Address: 40493
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: WO
+        Unit: '%'
+      - Name: Manuelle Wirkleistungsgrenze
+        Address: 41167
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'

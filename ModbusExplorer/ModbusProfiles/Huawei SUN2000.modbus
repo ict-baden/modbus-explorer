@@ -1,0 +1,347 @@
+Name: Huawei SUN2000
+Units:
+  - Id: 2
+    Name: Solar Inverter
+    ResponseTimeout: 10000
+    PreRequestDelay: 100
+    Items:
+      - Name: Date & Time UTC
+        Address: 40000
+        Function: 3
+        DataType: U32
+        DataFormat: DT
+        Access: RO
+      - Group: Device parameters
+        Name: Voltage level
+        Address: 42002
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Device parameters
+        Name: Frequency level
+        Address: 42003
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: Hz
+      - Group: Device parameters
+        Name: Maximum active power
+        Address: 42023
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Group: Device parameters
+        Name: Output Mode
+        Address: 42001
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Device parameters
+        Name: RS485-1 Communication address
+        Address: 43019
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Device parameters
+        Name: RS485-2 Communication address
+        Address: 43034
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Device parameters
+        Name: Model ID
+        Address: 30070
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          SUN2000L-4KTL-CN-4G: 309
+          SUN2000-4KTL-CNL0: 335
+          SUN2000-4KTL-L0: 340
+          SUN2000-4KTL-M0: 411
+          SUN2000-4KTL-M1: 425
+          SUN2000L-4.125KTL-JP: 331
+          SUN2000L-4.6KTL: 301
+          SUN2000L-4.95KTL-JP: 330
+          SUN2000-4.95KTL-JPL0: 342
+          SUN2000L-5KTL: 300
+          SUN2000L-5KTL-CN: 306
+          SUN2000L-5KTL-CN-4G: 307
+          SUN2000-5KTL-USL0: 315
+          'SUN2000-5KTL-USL0 ': 316
+          SUN2000-5KTL-CNL0: 336
+          SUN2000-5KTL-L0: 341
+          SUN2000-5KTL-M0: 400
+          'SUN2000-5KTL-M0 ': 401
+          SUN2000-5KTL-M1: 426
+          SUN2000-6KTL-CNL0: 337
+          SUN2000-6KTL-M0: 402
+          'SUN2000-6KTL-M0 ': 403
+          SUN2000-6KTL-M1: 427
+          SUN2000-7.6KTL-USL0: 312
+          'SUN2000-7.6KTL-USL0 ': 313
+          SUN2000-8KTL-M0: 404
+          'SUN2000-8KTL-M0 ': 405
+          SUN2000-8KTL: 415
+          'SUN2000-8KTL-M0  ': 418
+          SUN2000-8KTL-M1: 428
+          SUN2000-8KTL-M2: 430
+          SUN2000-9KTL-USL0: 324
+          'SUN2000-9KTL-USL0 ': 325
+          SUN2000-10KTL-USL0: 332
+          'SUN2000-10KTL-USL0 ': 333
+          SUN2000-10KTL-M0: 406
+          'SUN2000-10KTL-M0 ': 407
+          SUN2000-10KTL: 416
+          'SUN2000-10KTL-M0  ': 419
+          SUN2000-10KTL-M1: 429
+          SUN2000-10KTL-M2: 431
+          SUN2000-11.4KTL-USL0: 321
+          'SUN2000-11.4KTL-USL0 ': 322
+          SUN2000-12KTL-M0: 408
+          SUN2000-12KTL: 417
+          'SUN2000-12KTL-M0 ': 420
+          SUN2000-12KTL-M2: 432
+          SUN2000-15KTL-M0: 412
+          'SUN2000-15KTL-M0 ': 421
+          SUN2000-15KTL-M2: 433
+          SUN2000-17KTL-M0: 413
+          'SUN2000-17KTL-M0 ': 422
+          SUN2000-17KTL-M2: 434
+          SUN2000-20KTL-M0: 414
+          'SUN2000-20KTL-M0 ': 423
+          SUN2000-20KTL-M2: 435
+          SUN2000-15KTL-M3: 436
+          SUN2000-17KTL-M3: 437
+          SUN2000-20KTL-M3: 438
+          SUN2000-23KTL-M3: 439
+          SUN2000-25KTL-NAM3: 441
+          SUN2000-28KTL-M3: 442
+          SUN2000-29.9KTL-M3: 443
+          SUN2000-30KTL-M3: 444
+          SUN2000-36KTL-M3: 445
+          SUN2000-40KTL-M3: 446
+          SUN2000-42KTL-M3: 447
+          SUN2000-44KTL-M3: 448
+          SUN2000-50KTL-M3: 449
+          SUN2000-30KTL-NAM3: 450
+          SUN2000-33KTL-NAM3: 451
+          SUN2000-36KTL-NAM3: 452
+          SUN2000-40KTL-NAM3: 453
+          SUN2000-43KTL-INM3: 454
+          'SUN2000-20KTL-M3 ': 457
+          'SUN2000-29.9KTL-M3 ': 458
+          'SUN2000-30KTL-M3 ': 459
+          'SUN2000-36KTL-M3 ': 460
+          'SUN2000-40KTL-M3 ': 461
+          'SUN2000-30KTL-M3  ': 462
+          SUN2000-12KTL-M1: 463
+          SUN2000-50KTL-JPM1: 59
+          SUN2000-50KTL-M0: 50
+          SUN2000-50KTL-JPM0: 53
+          SUN2000-60KTL-M0: 55
+          SUN2000-63KTL-JPM0: 51
+          'SUN2000-63KTL-JPH0 ': 76
+          SUN2000-65KTL-M0: 46
+          SUN2000-70KTL-INM0: 48
+          SUN2000-70KTL-C1: 45
+          SUN2000-75KTL-C1: 56
+          SUN2000-90KTL-H1: 73
+          SUN2000-95KTL-INH0: 74
+          SUN2000-90KTL-H0: 75
+          SUN2000-90KTL-H2: 81
+          SUN2000-95KTL-INH1: 82
+          SUN2000-100KTL-USH0: 70
+          SUN2000-100KTL-H1: 71
+          SUN2000-100KTL-H0: 72
+          SUN2000-100KTL-H2: 78
+          SUN2000-100KTL-M0: 141
+          SUN2000-100KTL-M1: 142
+          SUN2000-100KTL-INM0: 143
+          SUN2000-105KTL-H1: 79
+          SUN2000-110KTL-M0: 144
+          SUN2000-125KTL-M0: 145
+          SUN2000-125KTL-JPH0: 110
+          SUN2000-168KTL-H1: 103
+          SUN2000-185KTL-INH0: 102
+          SUN2000-175KTL-H0: 101
+          SUN2000-185KTL-H1: 104
+          SUN2000-193KTL-H0: 105
+          SUN2000-196KTL-H0: 106
+          SUN2000-200KTL-H2: 108
+          SUN2000-215KTL-H0: 109
+          SUN2000-196KTL-H3: 111
+          SUN2000-200KTL-H3: 112
+          SUN2000-215KTL-H3: 113
+          SUN2000-111KTL-NHM0: 146
+          SUN2000-75KTL-M1: 147
+          SUN2000-125KTL-JPH1: 114
+          SUN2000-110KTL-M2: 148
+          SUN2000-125KTL-M2: 149
+          SUN2000-100KTL-M2: 150
+      - Name: Protocol Version Major
+        Address: 30068
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Protocol Version Minor
+        Address: 30069
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Number of strings
+        Address: 30071
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Number of MPPTs
+        Address: 30072
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Rated power
+        Address: 30073
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Name: Product Sales Area
+        Address: 30105
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Name: Product Software Number
+        Address: 30107
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Product Software Version Number
+        Address: 30108
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Grid Standard Code Protocol Version
+        Address: 30109
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Name: Unique ID of the software
+        Address: 30110
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: PV1
+        Name: Voltage
+        Address: 32016
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: PV1
+        Name: Current
+        Address: 32017
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: PV2
+        Name: Voltage
+        Address: 32018
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: PV2
+        Name: Current
+        Address: 32019
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: User
+        Name: Active Power
+        Address: 32080
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Group: User
+        Name: Frequency
+        Address: 32085
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: User
+        Name: Inverter efficiency
+        Address: 32086
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: '%'
+      - Group: User
+        Name: Active Power [fast]
+        Address: 32095
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Group: User
+        Name: Total DC input power
+        Address: 32108
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: kWh
+      - Group: Meter
+        Name: Active Grid Power
+        Address: 37113
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Battery
+        Name: Active Power
+        Address: 37001
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: kW
+      - Group: Battery
+        Name: SOC
+        Address: 37004
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'

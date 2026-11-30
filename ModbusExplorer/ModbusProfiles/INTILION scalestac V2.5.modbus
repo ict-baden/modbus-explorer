@@ -1,0 +1,1259 @@
+Name: INTILION scalestac
+ProductUrl: https://intilion.com/indoorspeicher-intilion-scalestac/
+OrderNumber: INTILION | scalestac power
+Version: "2.5"
+Units:
+  - Id: 1
+    Name: Power unit
+    Items:
+      - Group: System
+        Name: Version modbus list
+        Description: The Version of the activated Modbus list
+        Address: 5000
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+      - Group: System
+        Name: ICU State
+        Description: Current state of ICU
+        Address: 5001
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: ENUM
+        Values:
+          Off: 0
+          Offline: 1
+          Standby: 4
+          Online (IBU booting): 5
+          IBU fully operational: 10
+          IBU partial operational: 11
+          IBUs ready: 20
+          IBUs partial ready: 21
+          Inverter DC Connect: 30
+          Inverter partial DC Connect: 31
+          Inverter AC Connect: 40
+          Inverter partial AC Connect: 41
+          ICU in Application 1 (External Setpoints): 50
+          Power Unit Standby (Inverter AC and DC disconnected): 51
+          Soft shutdown: 52
+          Power Unit max DC voltage: 53
+          Power Unit start Island grid: 55
+          ICU in Application 2 (Island Grid): 60
+          ICU in Application 3: 70
+          ICU in Application 4: 80
+          ICU in Application 5: 90
+          Malfunction: 99
+          Manual Mode: 100
+      - Group: System
+        Name: Average SOC
+        Description: >-
+          The average State of Charge of all IBUs which are online. The SOC ranges from 0% (battery fully discharged) up to 100% (battery
+
+          fully charged)
+        Address: 5002
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: System
+        Name: Charge limit
+        Description: The maximum permissible power that can be charged by the system
+        Address: 5003
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: System
+        Name: Discharge limit
+        Description: The maximum permissible power that can be discharged by the system
+        Address: 5004
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: System
+        Name: Chargeable Energy
+        Description: The maximum available charging energy of the system
+        Address: 5005
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Group: System
+        Name: Dischargeable Energy
+        Description: The maximum available discharging energy of the system
+        Address: 5006
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Group: System
+        Name: Active Power (AC)
+        Description: Active power of the system on AC side. If the active power is negative, the battery will be charged
+        Address: 5007
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: System
+        Name: Reactive Power (AC)
+        Description: Reactive power of the system on AC side. If the reactive power is negative, the system behaves capacitively
+        Address: 5008
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kvar
+      - Group: System
+        Name: Apparent Power (AC)
+        Description: Apparent Power of the System on AC side
+        Address: 5009
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kVA
+      - Group: System
+        Name: Number of IBUs connected
+        Description: The number of IBUs of the Systems which are connected to DC busbar
+        Address: 5010
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: System
+        Name: Number of Power units connected
+        Description: The number of Power units of the Systems which are connected to DC busbar and connected to AC Grid
+        Address: 5011
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: System
+        Name: Error active
+        Description: If this value is “1” an Error is active. You can find the active error description at register 6000 to 6090
+        Address: 5012
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: System
+        Name: Info active
+        Description: If this value is “1” an Information is active. You can find the active Information description at register 6091 to 6196
+        Address: 5013
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: System
+        Name: State machine process active
+        Description: >-
+          If this value is “0” the ICU reached a final state or the maximum processing time has been reached.
+
+          “1” means that ICU State machine is working
+        Address: 5014
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: System
+        Name: Average SOH
+        Description: The Average State of Health of all IBUs. If the SOH is less than 70% the battery has reached its end of life
+        Address: 5015
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: System
+        Name: scalestac Heartbeat
+        Description: The value increments each second. It ranges from 0 to 255
+        Address: 5016
+        Function: 4
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Power string 1 battery
+        Name: Averages SOC
+        Address: 5021
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: Power string 1 battery
+        Name: Voltage DC Battery
+        Address: 5022
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Power string 1 battery
+        Name: Current DC Battery
+        Address: 5023
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Power string 1 battery
+        Name: Charge limit
+        Address: 5024
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: Power string 1 battery
+        Name: Discharge limit
+        Address: 5025
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: Power string 1 battery
+        Name: Number of IBUs connected
+        Address: 5026
+        Function: 4
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Power string (Power unit)
+        Name: Power unit State
+        Description: Current State of Power unit
+        Address: 5061
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: ENUM
+        Values:
+          Power up: 0
+          Alarm: 1
+          Idle: 2
+          Operation: 3
+          Maintenance: 4
+      - Group: Power string (Power unit)
+        Name: Active Power
+        Description: Active power of the power unit on AC side. If the active power is negative, the battery in this powerline will be charged
+        Address: 5062
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: Power string (Power unit)
+        Name: Reactive Power
+        Description: Reactive power of the power unit on AC side. If the reactive power is negative, the system behaves inductively
+        Address: 5063
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kvar
+      - Group: Power string (Power unit)
+        Name: Apparent Power
+        Description: Apparent power of the power unit on AC side
+        Address: 5064
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kVA
+      - Group: Power string (Power unit)
+        Name: Current L1
+        Description: Current of power unit on AC side
+        Address: 5066
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Power string (Power unit)
+        Name: Current L2
+        Description: Current of power unit on AC side
+        Address: 5067
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Power string (Power unit)
+        Name: Current L3
+        Description: Current of power unit on AC side
+        Address: 5068
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Power string (Power unit)
+        Name: Voltage L1
+        Description: Voltage between phase and neutral of the power unit on AC side
+        Address: 5070
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Power string (Power unit)
+        Name: Voltage L2
+        Description: Voltage between phase and neutral of the power unit on AC side
+        Address: 5071
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Power string (Power unit)
+        Name: Voltage L3
+        Description: Voltage between phase and neutral of the power unit on AC side
+        Address: 5072
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Power string (Power unit)
+        Name: Frequency
+        Description: Frequency of power unit on AC side
+        Address: 5077
+        Function: 4
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: Hz
+      - Group: Power string (Power unit)
+        Name: Number of inverter units
+        Description: The number of inverter units which built up the power unit
+        Address: 5078
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Power string (Power unit)
+        Name: Number of inverter units online
+        Description: The number of inverter units which are online
+        Address: 5079
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: IBU
+        Name: IBU State
+        Description: Current State of IBU
+        Address: 5141
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: ENUM
+        Values:
+          Offline: 0
+          Booting: 1
+          Init Check: 2
+          Idle: 10
+          Partial Idle: 11
+          Malfunction: 12
+          Ready: 20
+          Partial Ready: 21
+          Commissioning: 30
+      - Group: IBU
+        Name: SOC
+        Description: The State of Charge of the IBU. The SOC ranges from 0% (battery fully discharged) up to 100% (battery fully charged)
+        Address: 5142
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: IBU
+        Name: SOH
+        Description: The State of Health of the IBU. If the SOH is less than 70% the battery has reached its end of life
+        Address: 5143
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: '%'
+      - Group: IBU
+        Name: Voltage DC Battery
+        Description: The DC Voltage of the IBU
+        Address: 5144
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: IBU
+        Name: Current DC Battery
+        Description: The DC Current of the IBU
+        Address: 5145
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: IBU
+        Name: Charge limit
+        Description: The maximum permissible power which can be used for charging the IBU
+        Address: 5146
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: IBU
+        Name: Discharge limit
+        Description: The maximum permissible power which can be used for discharging the IBU
+        Address: 5147
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kW
+      - Group: IBU
+        Name: FCE (Full cycle equivalent)
+        Description: The Full cycle equivalent of the IBU
+        Address: 5148
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum cell voltage of system (total)
+        Description: The minimum battery cell voltage of the system
+        Address: 5301
+        Function: 4
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Group: Additional
+        Name: Maximum cell voltage of system (total)
+        Description: The maximum battery cell voltage of the system
+        Address: 5302
+        Function: 4
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: V
+      - Group: Additional
+        Name: Minimum module temperature of system (total)
+        Description: The minimum battery module temperature of the system
+        Address: 5303
+        Function: 4
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: °C
+      - Group: Additional
+        Name: Maximum module temperature of system (total)
+        Description: The maximum battery module temperature of the system
+        Address: 5304
+        Function: 4
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: °C
+      - Group: Additional
+        Name: Maximum cell voltage position (cell)
+        Description: The cell with highest cell voltage
+        Address: 5305
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum cell voltage position (cell)
+        Description: The cell with lowest cell voltage
+        Address: 5306
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum cell voltage position (module)
+        Description: The module with highest cell voltage
+        Address: 5307
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum cell voltage position (module)
+        Description: The module with lowest cell voltage
+        Address: 5308
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum cell voltage position (rack)
+        Description: The rack with highest cell voltage
+        Address: 5309
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum cell voltage position (rack)
+        Description: The rack with lowest cell voltage
+        Address: 5310
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum cell voltage position (IBU)
+        Description: The IBU with highest cell voltage
+        Address: 5311
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum cell voltage position (IBU)
+        Description: The IBU with lowest cell voltage
+        Address: 5312
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum module temperature position (module)
+        Description: The module with highest module temperature
+        Address: 5313
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum module temperature position (module)
+        Description: The module with lowest module temperature
+        Address: 5314
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum module temperature position (rack)
+        Description: The rack with highest module temperature
+        Address: 5315
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum module temperature position (rack)
+        Description: The rack with lowest module temperature
+        Address: 5316
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Maximum module temperature position (IBU)
+        Description: The IBU with highest module temperature
+        Address: 5317
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Minimum module temperature position (IBU)
+        Description: The IBU with lowest module temperature
+        Address: 5318
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Additional
+        Name: Ambient Temperature 1
+        Description: The Ambient temperature in the container or battery room
+        Address: 5319
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Additional
+        Name: Ambient Temperature 2
+        Description: The Ambient temperature in the container or battery room
+        Address: 5320
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Additional
+        Name: Ambient Temperature 3
+        Description: The Ambient temperature in the container or battery room
+        Address: 5321
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Additional
+        Name: Ambient Temperature 4
+        Description: The Ambient temperature in the container or battery room
+        Address: 5322
+        Function: 4
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 1
+        Address: 6000
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          IBU 1 in Störung (IBU Error Flags prüfen): 0
+          IBU 2 in Störung (IBU Error Flags prüfen): 1
+          IBU 3 in Störung (IBU Error Flags prüfen): 2
+          IBU 4 in Störung (IBU Error Flags prüfen): 3
+          IBU 5 in Störung (IBU Error Flags prüfen): 4
+          IBU 6 in Störung (IBU Error Flags prüfen): 5
+          IBU 7 in Störung (IBU Error Flags prüfen): 6
+          IBU 8 in Störung (IBU Error Flags prüfen): 7
+          Kommunikationsfehler zwischen HVAC 1 und ICU: 8
+          Kommunikationsfehler zwischen HVAC 2 und ICU: 9
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 2
+        Address: 6001
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Kommunikationsfehler zwischen IBU 1 und ICU: 0
+          Kommunikationsfehler zwischen IBU 2 und ICU: 1
+          Kommunikationsfehler zwischen IBU 3 und ICU: 2
+          Kommunikationsfehler zwischen IBU 4 und ICU: 3
+          Kommunikationsfehler zwischen IBU 5 und ICU: 4
+          Kommunikationsfehler zwischen IBU 6 und ICU: 5
+          Kommunikationsfehler zwischen IBU 7 und ICU: 6
+          Kommunikationsfehler zwischen IBU 8 und ICU: 7
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 3
+        Address: 6002
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Umrichter 1 in Störung (Inverter Error Flags prüfen): 0
+          Umrichter 2 in Störung (Inverter Error Flags prüfen): 1
+          Umrichter 3 in Störung (Inverter Error Flags prüfen): 2
+          Umrichter 4 in Störung (Inverter Error Flags prüfen): 3
+          Kommunikationsfehler zwischen Umrichter 1 und ICU: 4
+          Kommunikationsfehler zwischen Umrichter 2 und ICU: 5
+          Kommunikationsfehler zwischen Umrichter 3 und ICU: 6
+          Kommunikationsfehler zwischen Umrichter 4 und ICU: 7
+          'Keine Batterie an TB3.1 (scalestac: T11.1)': 8
+          'Keine 24V Ausgangsspannung an TB3.1 (scalestac: T11.1)': 9
+          'Not Halt Schlagschalter an der ICU betätigt (scalestac: Not Halt Kreis geöffnet)': 10
+          Externe Feueralarm liegt an: 11
+          nicht benutzt: 12
+          Kommunikationsfehler zwischen Sicherheits-SPS und ICU: 13
+          Kommunikationsfehler zwischen DCC1 Koppler und ICU: 14
+          Kommunikationsfehler zwischen DCC2 Koppler und ICU: 15
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 4
+        Address: 6003
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Sicherung FC1.1 von IBU 1 + ausgelöst: 0
+          Sicherung FC1.2 von IBU 2 + ausgelöst: 1
+          Sicherung FC1.3 von IBU 3 + ausgelöst: 2
+          Sicherung FC1.4 von IBU 4 + ausgelöst: 3
+          Sicherung FC1.5 von IBU 5 + ausgelöst: 4
+          Sicherung FC2.1 von IBU 6 + ausgelöst: 5
+          Sicherung FC2.2 von IBU 7 + ausgelöst: 6
+          Sicherung FC2.3 von IBU 8 + ausgelöst: 7
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 5
+        Address: 6004
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Sicherung FC1.1 von IBU 1 - ausgelöst: 0
+          Sicherung FC1.2 von IBU 2 - ausgelöst: 1
+          Sicherung FC1.3 von IBU 3 - ausgelöst: 2
+          Sicherung FC1.4 von IBU 4 - ausgelöst: 3
+          Sicherung FC1.5 von IBU 5 - ausgelöst: 4
+          Sicherung FC2.1 von IBU 6 - ausgelöst: 5
+          Sicherung FC2.2 von IBU 7 - ausgelöst: 6
+          Sicherung FC2.3 von IBU 8 - ausgelöst: 7
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 6
+        Address: 6005
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          DC Trennschalter von IBU 1 geöffnet: 0
+          DC Trennschalter von IBU 2 geöffnet: 1
+          DC Trennschalter von IBU 3 geöffnet: 2
+          DC Trennschalter von IBU 4 geöffnet: 3
+          DC Trennschalter von IBU 5 geöffnet: 4
+          DC Trennschalter von IBU 6 geöffnet: 5
+          DC Trennschalter von IBU 7 geöffnet: 6
+          DC Trennschalter von IBU 8 geöffnet: 7
+      - Group: Flags Error/Info
+        Name: ICU General Error Flags 7
+        Address: 6006
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Unterschiedliche Spannungen der IBUs am Powerstring 1: 0
+          Unterschiedliche Spannungen der IBUs am Powerstring 2: 1
+          Unterschiedliche Spannungen der IBUs am Powerstring 3: 2
+          Unterschiedliche Spannungen der IBUs am Powerstring 4: 3
+          'scalestac: Erzeugungseinheiten Schutz Überspannung': 4
+          'scalestac: Erzeugungseinheiten Schutz Unterspannung': 5
+          'scalestac: Erzeugungseinheiten Schutz Überfrequenz': 6
+          'scalestac: Erzeugungseinheiten Schutz Unterfrequenz': 7
+          'scalestac: Erzeugungseinheiten Schutz in Fehler': 8
+          'scalestac: Netzkuppelschalter hat ausgelöst': 9
+      - Group: Flags Error/Info
+        Name: IBU 1 Error Flags 1
+        Address: 6007
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Keine Ausgangsspannung am USV TB1.3: 0
+          Keine Batterie an USV TB1.3 angeschlossen: 1
+          Keine Rückmeldung von Schütz Q11.1: 2
+          Übertemperatur von min. einer Batteriezelle: 3
+          Untertemperatur von min. einer Batteriezelle: 4
+          Überspannung von min. einer Batteriezelle: 5
+          Unterspannung von min. einer Batteriezelle: 6
+          Überspannung von min. einem Rack: 7
+          Unterspannung von min. einem Rack: 8
+          Überstrom in IBU: 9
+          Zu hoher Ladezustand der IBU: 10
+          Zu geringer Ladezustand der IBU: 11
+          Allgemeiner Batteriefehler. (BMS Fehlermeldungen prüfen): 12
+          Kommunikationsfehler zwischen IBU und ICU: 13
+          Kommunikationsfehler zwischen IBU und BMS: 14
+          'Keine Rückmeldung von Schütz Q11.5 (scalestac: Q11.6)': 15
+      - Group: Flags Error/Info
+        Name: IBU 1 Error Flags 2
+        Address: 6008
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Unterschied der Rackströme zu groß: 0
+          Das Lade und Entladelimit der Batterie ist 0: 1
+      - Group: Flags Error/Info
+        Name: IBU 1 Error Flags 3
+        Address: 6009
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Flags Error/Info
+        Name: IBU 1 Error Flags 4
+        Address: 6010
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Flags Error/Info
+        Name: IBU 2 Error Flags
+        Address: 6011
+        Function: 4
+        DataType: U64
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU Power unit 1 Error Flags 1
+        Address: 6071
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Umrichtereinheit 1 in Fehler (siehe weitere Error Flags): 0
+          Umrichtereinheit 2 in Fehler (siehe weitere Error Flags): 1
+          Umrichtereinheit 3 in Fehler (siehe weitere Error Flags): 2
+          Umrichtereinheit 4 in Fehler (siehe weitere Error Flags): 3
+          Umrichtereinheit 5 in Fehler (siehe weitere Error Flags): 4
+          Umrichtereinheit 6 in Fehler (siehe weitere Error Flags): 5
+          Umrichtereinheit 7 in Fehler (siehe weitere Error Flags): 6
+          Umrichtereinheit 8 in Fehler (siehe weitere Error Flags): 7
+          Umrichtereinheit 9 in Fehler (siehe weitere Error Flags): 8
+          Umrichtereinheit 10 in Fehler (siehe weitere Error Flags): 9
+          Umrichtereinheit 11 in Fehler (siehe weitere Error Flags): 10
+          Umrichtereinheit 12 in Fehler (siehe weitere Error Flags): 11
+          Umrichtereinheit 13 in Fehler (siehe weitere Error Flags): 12
+          Umrichtereinheit 14 in Fehler (siehe weitere Error Flags): 13
+          Umrichtereinheit 15 in Fehler (siehe weitere Error Flags): 14
+          Umrichtereinheit 16 in Fehler (siehe weitere Error Flags): 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU Power unit 1 Error Flags 2
+        Address: 6072
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Software version do not match: 0
+          RS 485 communication alarm (communication between the inverters): 1
+          Initialization of at least on inverter unit failed: 2
+          Wrong DC polarity: 4
+          Grid Code not match to grid: 5
+          Hardware protection detected: 6
+          Hardware fault detected: 7
+          General inverter fault detected: 8
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU Power unit 1 Error Flags 3
+        Address: 6073
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Temperature too high: 0
+          AC Current too high: 1
+          Overcurrent balancer: 2
+          AC Voltage too high: 3
+          Overvoltage filter: 4
+          DC voltage too high: 5
+          Overvoltage N and PE: 6
+          AC voltage too low: 7
+          DC voltage too low: 8
+          Temperature too low: 9
+          ? >-
+            Frequency too high
+
+            Bit 11
+          : 10
+          Frequency too low: 11
+          DC current too high: 12
+          DC link unbalanced: 14
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU Power unit 1 Error Flags 4
+        Address: 6074
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Power supply not ok: 0
+          Fan fault: 1
+          AC relay could not be closed: 2
+          DC relay could not be closed: 3
+          Precharge or discharge of internal DC link problem: 4
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU Power unit 1 Error Flags 5
+        Address: 6075
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Anti-islanding detection: 0
+          Synchronisation fault: 1
+      - Group: PU Error Flags (Trumpf)
+        Name: Power unit 2 Error Flags
+        Address: 6076
+        Function: 4
+        DataType: U64
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 1
+        Address: 6091
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          IBU 1 in Info (check IBU Info Flags): 0
+          IBU 2 in Info (check IBU Info Flags): 1
+          IBU 3 in Info (check IBU Info Flags): 2
+          IBU 4 in Info (check IBU Info Flags): 3
+          IBU 5 in Info (check IBU Info Flags): 4
+          IBU 6 in Info (check IBU Info Flags): 5
+          IBU 7 in Info (check IBU Info Flags): 6
+          IBU 8 in Info (check IBU Info Flags): 7
+          'Leitungsschutz FC5.1 für Hilfsspannungsversorgung des Umrichters 1 ausgelöst Scalestac: Motorschutzschalter IPCS1 F6.1.Umrichter-Einheit 1 ausgelöst': 8
+          ? >-
+            Leitungsschutz FC5.2 für Hilfsspannungsversorgung des Umrichters 2 ausgelöst
+
+            Scalestac: Motorschutzschalter IPCS1 F7.1.Umrichter-Einheit 2 ausgelöst
+          : 9
+          'Klimaanlage 1 in Warnung Scalestac: Motorschutzschalter IPCS1 F8.1.Umrichter-Einheit 3 ausgelöst': 10
+          ? >-
+            Klimaanlage 2 in Warnung
+
+            Scalestac: Motorschutzschalter IPCS1 F9.1.Umrichter-Einheit 4 ausgelöst
+          : 11
+          'Scalestac: Motorschutzschalter IPCS1 F10.1.Umrichter-Einheit 5 ausgelöst': 12
+          'Scalestac: Motorschutzschalter IPCS1 F11.1.Umrichter-Einheit 6 ausgelöst': 13
+          'Scalestac: Motorschutzschalter IPCS1 F12.1.Umrichter-Einheit 7 ausgelöst': 14
+          'Scalestac: Motorschutzschalter IPCS1 F13.1.Umrichter-Einheit 8 ausgelöst': 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 2
+        Address: 6092
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Umrichter 1 in Info (Umrichter Info Flags prüfen): 0
+          Umrichter 2 in Info (Umrichter Info Flags prüfen): 1
+          Umrichter 3 in Info (Umrichter Info Flags prüfen): 2
+          Umrichter 4 in Info (Umrichter Info Flags prüfen): 3
+          Hauptschalter Q1.1 an der ICU ausgeschaltet: 4
+          Shutdown-Schütze der IBUs abgefallen (E-Stop): 5
+          Shutdown-Schütze der Umrichter abgefallen (E-Stop): 6
+          Rückmeldefehler (Schütze/Relais prüfen): 7
+          Keine Kommunikation zur externen Steuerung: 8
+          Keine Kommunikation zum Energiezähler (ICU): 9
+          Shutdown-Schütze des Systems abgefallen (E-Stop): 10
+          Übertemperatur im Kontrollraum: 11
+          Steuerplatinen sind abgeschaltet: 12
+          Leitungsschutz FC2.3 von dem internen Energiezähler ausgelöst: 13
+          Leitungsschutz FC2.4 Ausgangsspannung für externe USV 400 V: 14
+          Leitungsschutz FC2.6 Eingangsspannung von externer USV 400 V: 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 3
+        Address: 6093
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Leitungsschutz FC6.1 von IBU 1 Schaltschrank ausgelöst: 0
+          Leitungsschutz FC6.2 von IBU 2 Schaltschrank ausgelöst: 1
+          Leitungsschutz FC6.3 von IBU 3 Schaltschrank ausgelöst: 2
+          Leitungsschutz FC6.4 von IBU 4 Schaltschrank ausgelöst: 3
+          Leitungsschutz FC6.5 von IBU 5 Schaltschrank ausgelöst: 4
+          Leitungsschutz FC6.6 von IBU 6 Schaltschrank ausgelöst: 5
+          Leitungsschutz FC6.7 von IBU 7 Schaltschrank ausgelöst: 6
+          Leitungsschutz FC6.8 von IBU 8 Schaltschrank ausgelöst: 7
+          'Scalestac: Motorschutzschalter IPCS2 F6.1.Umrichter-Einheit 9 ausgelöst': 8
+          'Scalestac: Motorschutzschalter IPCS2 F7.1.Umrichter-Einheit 10 ausgelöst': 9
+          'Scalestac: Motorschutzschalter IPCS2 F8.1.Umrichter-Einheit 11 ausgelöst': 10
+          'Scalestac: Motorschutzschalter IPCS2 F9.1.Umrichter-Einheit 12 ausgelöst': 11
+          'Scalestac: Motorschutzschalter IPCS2 F10.1.Umrichter-Einheit 13 ausgelöst': 12
+          'Scalestac: Motorschutzschalter IPCS2 F11.1.Umrichter-Einheit 14 ausgelöst': 13
+          'Scalestac: Motorschutzschalter IPCS2 F12.1.Umrichter-Einheit 15 ausgelöst': 14
+          'Scalestac: Motorschutzschalter IPCS2 F13.1.Umrichter-Einheit 16 ausgelöst': 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 4
+        Address: 6094
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          'Überspannungsschutz FB1.3 in ICU ausgelöst (scalestac: F2.2)': 0
+          RCD FB19.1 für Steckdosen (IPC) ausgelöst: 1
+          'USV TB3.1 meldet Störung (24V Ausgangsspannung prüfen) (scalestac: T11.1)': 2
+          'USV TB3.1 im Batteriebetrieb (Versorgungsspannung prüfen) (scalestac: T11.1)': 3
+          USV TB3.1 Batterie nicht zu 100% geladen: 4
+          USV TB3.1 Batterie wird aufgeladen: 5
+          'Leitungsschutz FC3.1 für TB3.1 ausgelöst (scalestac: T12.1 + T12.5)': 6
+          Leitungsschutz FC3.1 für USV Batterie hat ausgelöst: 7
+          'Leitungsschutz FC5.3 für Steuerspannung des Umrichters 1 ausgelöst (scalestac: F14.1 + F14.2)': 8
+          'Leitungsschutz FC5.4 für Steuerspannung des Umrichters 2 ausgelöst (scalestac: F15.1 + F15.2)': 9
+          'Leitungsschutz FC9.1 für HVAC 1 ausgelöst (scalestac: F5.1)': 10
+          Leitungsschutz FC9.3 für HVAC 2 ausgelöst: 11
+          Leitungsschutz FC9.7 für elektrische Klappen ausgelöst: 12
+          Leitungsschutz FC9.8 für Absaugmotor ausgelöst: 13
+          Leitungsschutz FC13.1 für Interface4Web ausgelöst: 14
+          Leitungsschutz FC14.1 für HVAC Interface ausgelöst: 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 5
+        Address: 6095
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Leitungsschutz FC19.1 für IPC ausgelöst: 0
+          Leitungsschutz FC19.5 für Router ausgelöst: 1
+          Leitungsschutz FC18.2 für Schaltschranklüfter und Heizung ausgelöst: 2
+          Leitungsschutz FC23.1 für Safety PLC ausgelöst: 3
+          Leitungsschutz FC30.1 für PLC ausgelöst: 4
+          Leitungsschutz FC32.1 für Switch 1 ausgelöst: 5
+          Leitungsschutz FC32.5 für Switch 2 ausgelöst: 6
+          Leitungsschutz FC34.1 für HMI ausgelöst: 7
+          Leitungsschutz FC35.1 für DCC1 ausgelöst: 8
+          Leitungsschutz FC35.3 für DCC2 ausgelöst: 9
+          Batterietür 1 SF36.3 ausgelöst oder Sammelmeldung für Containertüren: 10
+          Batterietür 2 SF36.4 ausgelöst: 11
+          Temperaturwarnung Lvl 1 Transformator: 12
+          Temperaturwarnung Lvl 2 Transformator: 13
+          'RCD 18.1 für Steckdosen (Licht) ausgelöst (scalestac: RCD 4.1)': 14
+          RCD 18.6 für Steckdosen (Service) ausgelöst: 15
+      - Group: PU Error Flags (Trumpf)
+        Name: ICU General Warning Code 6
+        Address: 6096
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Schaltraumtür 1 SF37.36+ausgelöst: 0
+          Leitungsschutz FC21.1 Reserve: 1
+          Leitungsschutz FC21.3 Reserve: 2
+          ? >-
+            Leitungsschutz FC 21_7 Reserve
+
+            Scalestac: Leitungsschutz F5.7 ausgelöst
+          : 3
+          'Leitungsschutz FC 19.5 Medien Converter ausgelöst Scalestac: Leitungsschutz F5.5 für externes EMS ausgelöst': 4
+          'Scalestac: Leitungsschutz F20.3 Fernantrieb Kuppelschalter ausgelöst': 5
+          'Scalestac: Leitungsschutz F7.1 Lüfter IPCS ausgelöst': 6
+          'Scalestac: BT14.2 in IPCS1 meldet Übertemperatur': 7
+          'Scalestac: Leitungsschutz F13.1 externer USV Anschluss ausgelöst': 8
+          'Scalestac: Fehlende Rückmeldung von IPCS1 F4.3, F4.5 oder F4.8 Steuerspannung 24 V': 9
+          'Scalestac: Leitungsschutz IPCS1 F1.1 Netzspannungsmessung ausgelöst': 10
+          'Scalestac: Fehlende Rückmeldung von IPCS2 F4.3, F4.5 oder F4.8 Steuerspannung 24 V': 11
+          'Scalestac: Leitungsschutz IPCS2 F1.1 Netzspannungsmessung ausgelöst': 12
+          'Scalestac: Leitungsschutz F3.1 Versorgungsspannungsabgriff ausgelöst': 13
+          'Scalestac: Leitungsschutz F5.3 Brandmeldeanlage ausgelöst': 14
+          Leitungsschutz FC 19.7 für Ethernet Switch im Scada ausgelöst: 15
+      - Group: IBU Info Flags
+        Name: IBU 1 Info Flags 1
+        Address: 6097
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          LS Schalter FC1.3 ausgelöst: 0
+          LS Schalter FC1.6 ausgelöst: 1
+          LS Schalter FC2.3 ausgelöst: 2
+          LS Schalter FC2.6 ausgelöst: 3
+          LS Schalter FC1.7 ausgelöst: 4
+          LS Schalter FC3.1 ausgelöst: 5
+          LS Schalter FC3.2 ausgelöst: 6
+          LS Schalter FC3.3 ausgelöst: 7
+          LS Schalter FC3.4 ausgelöst: 8
+          LS Schalter FC3.5 ausgelöst: 9
+          LS Schalter FC3.6 ausgelöst: 10
+          LS Schalter FC3.7 ausgelöst: 11
+          LS Schalter FC4.1 ausgelöst: 12
+          LS Schalter FC4.2 ausgelöst: 13
+          LS Schalter FC4.3 ausgelöst: 14
+          LS Schalter FC4.4 ausgelöst: 15
+      - Group: IBU Info Flags
+        Name: IBU 1 Info Flags 2
+        Address: 6098
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          LS Schalter FC4.5 ausgelöst: 0
+          LS Schalter FC4.6 ausgelöst: 1
+          LS Schalter FC4.7 ausgelöst: 2
+          LS Schalter FC4.8 ausgelöst: 3
+          LS Schalter FC5.1 ausgelöst: 4
+          Keine Ausgangsspannung 24V an TB1.3: 5
+          Keine Ausgangsspannung 24V an TB1.6: 6
+          Netzteil TB2.3 in Überlast: 7
+          Netzteil TB2.6 in Überlast: 8
+          USV TB1.3 in Störung: 9
+          USV TB1.3 in Batteriebetrieb: 10
+          Batterie der USV TB1.3 nicht vollständig geladen: 11
+          Batterie der USV TB1.3 wird geladen: 12
+          Keine Rückmeldung vom Hilfsschütz Q11.3: 13
+          Übertemperatur von min. einer Batteriezelle: 14
+          Untertemperatur von min. einer Batteriezelle: 15
+      - Group: IBU Info Flags
+        Name: IBU 1 Info Flags 3
+        Address: 6099
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Temperaturdifferenz von min. zwei Batteriezellen zu groß: 0
+          Spannungsdifferenz von min. zwei Batteriezellen zu groß: 1
+          Überspannung von min. einer Batteriezelle: 2
+          Unterspannung von min. einer Batteriezelle: 3
+          Unterspannung von min. einem Rack: 4
+          Überspannung von min. einem Rack: 5
+          Zu hoher Ladezustand der IBU: 6
+          Zu geringer Ladezustand der IBU: 7
+          Zu geringe Restkapazität der IBU: 8
+          Allgemeiner Batterieinformation. (BMS Warnungen prüfen): 9
+          Ladeleistungsreduzierung aktiv: 10
+          Entladeleistungsreduzierung aktiv: 11
+          'Hauptschalter Q1.1 der IBU nicht eingeschaltet (scalestac: Q1.0)': 12
+          Schaltschranktemperatur überhöht: 13
+          Batterieraumtemperatur zu hoch / zu niedrig: 14
+          Unterschied der Rackströme groß: 15
+      - Group: IBU Info Flags
+        Name: IBU 1 Info Flags 4
+        Address: 6100
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          'Scalestac: Q1.1 DC manual switch open': 0
+      - Group: IBU Info Flags
+        Name: IBU 1 Info Flags 5
+        Address: 6101
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: IBU Info Flags
+        Name: IBU 2 Info Flags
+        Address: 6102
+        Function: 4
+        DataType: U64
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Info Flags (Trumpf)
+        Name: ICU Power unit 1 Info Flags 1
+        Address: 6177
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          Umrichtereinheit 1 in Warnung: 0
+          Umrichtereinheit 2 in Warnung: 1
+          Umrichtereinheit 3 in Warnung: 2
+          Umrichtereinheit 4 in Warnung: 3
+          Umrichtereinheit 5 in Warnung: 4
+          Umrichtereinheit 6 in Warnung: 5
+          Umrichtereinheit 7 in Warnung: 6
+          Umrichtereinheit 8 in Warnung: 7
+          Umrichtereinheit 9 in Warnung: 8
+          Umrichtereinheit 10 in Warnung: 9
+          Umrichtereinheit 11 in Warnung: 10
+          Umrichtereinheit 12 in Warnung: 11
+          Umrichtereinheit 13 in Warnung: 12
+          Umrichtereinheit 14 in Warnung: 13
+          Umrichtereinheit 15 in Warnung: 14
+          Umrichtereinheit 16 in Warnung: 15
+      - Group: PU Info Flags (Trumpf)
+        Name: ICU Power unit 1 Info Flags 2
+        Address: 6178
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          ? >-
+            Umrichtersteuereinheit hat eine Warnung
+
+            Bit 1
+          : 0
+          Eine oder mehrere Umrichtereinheiten nicht verfügbar: 2
+      - Group: PU Info Flags (Trumpf)
+        Name: ICU Power unit 1 Info Flags 3
+        Address: 6179
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Info Flags (Trumpf)
+        Name: ICU Power unit 1 Info Flags 4
+        Address: 6180
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Info Flags (Trumpf)
+        Name: ICU Power unit 1 Info Flags 5
+        Address: 6181
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: PU Info Flags (Trumpf)
+        Name: Power unit 2 Info Flags
+        Address: 6182
+        Function: 4
+        DataType: U16
+        DataFormat: FLAGS
+        Access: RO
+      - Group: External command interface
+        Name: ICU mode
+        Description: For control the ICU and drive it into different states
+        Address: 9000
+        Function: 3
+        DataType: S16
+        Access: RW
+        DataFormat: ENUM
+        Values:
+          Offline: 0
+          ICU Standby (only air condition system online): 4
+          IBU Operational: 10
+          IBU DC connect: 20
+          Inverter AC and DC connect: 30
+          ICU in Application 1 (External Setpoints): 50
+          ICU in Application 2 (Island Grid): 60
+          ICU in Application 3: 70
+          ICU in Application 4: 80
+          ICU in Application 5: 90
+      - Group: External command interface
+        Name: Active power set point
+        Description: When the ICU is in state 50 it’s possible to control the active power of the system. ICU will divide the total active power between the installed power units. If negative, the battery will be charged.
+        Address: 9001
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: kW
+      - Group: External command interface
+        Name: Reactive power set point
+        Description: When the ICU is in state 50 it’s possible to control the reactive power of the system. ICU will divide the total reactive power between the installed power units. If the reactive power is negative, the system behaves capacitively
+        Address: 9002
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RW
+        Unit: kvar
+      - Group: External command interface
+        Name: Watchdog response
+        Description: The register must be rewritten within a set time interval. If not, the ICU will stop or use a static active power fallback value. (time interval and fallback value to be negotiated)
+        Address: 9003
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+      - Group: External command interface
+        Name: ICU Reset
+        Description: Resets all ICU devices (inverter, battery system)
+        Address: 9004
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RW

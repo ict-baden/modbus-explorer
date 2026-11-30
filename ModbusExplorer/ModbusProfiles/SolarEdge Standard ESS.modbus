@@ -1,0 +1,730 @@
+Name: SolarEdge Standard ESS
+OrderNumber: KOKAM KKTR-Standard ESS
+Version: "1.0"
+Units:
+  - Id: 1
+    Name: Power unit
+    Items:
+      - Name: Status
+        Address: 0
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Idle: 0
+          Rest: 1
+          Ready: 2
+          Charging: 3
+          Discharging: 4
+          Fault: 5
+          Warning: 8
+          Cell Balancing: 9
+          Any String SD Open: 10
+          Common Alarm Status: 15
+      - Name: System Warning B
+        Description: Any String Warning B
+        Address: 1
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          V Line Error: 15
+      - Name: System Warning A
+        Description: Any String Warning A
+        Address: 2
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          String High Voltage: 0
+          String Low Voltage: 1
+          Cell High Voltage: 2
+          Cell Low Voltage: 3
+          Cell Voltage Imbalance: 6
+          Over Current (Charge): 7
+          Over Current (Discharge): 8
+          High Temperature: 9
+          Low Temperature: 10
+          Temperature Imbalance: 11
+      - Name: System Fault A
+        Description: Any String Fault A
+        Address: 3
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          String High Voltage: 0
+          String Low Voltage: 1
+          Cell High Voltage: 2
+          Cell Low Voltage: 3
+          Sleep: 4
+          Shutdown: 5
+          Cell Voltage Imbalance: 6
+          Over Current (Charge): 7
+          Over Current (Discharge): 8
+          High Temperature: 9
+          Low Temperature: 10
+          Temperature Imbalance: 11
+      - Name: System Fault B
+        Description: Any String Fault B
+        Address: 4
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Module Connection: 0
+          Pre-charge: 2
+          Current Sensing Circuit: 3
+          DI: 4
+          DO: 5
+          Interface: 6
+          AFE (Analog Front End): 8
+          Fuse Blown: 10
+          Fire Detect: 12
+          Fan Fault: 13
+          Module Fan Fault: 14
+      - Name: SoC
+        Description: State of Charge [%] in a bank
+        Address: 5
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: '%'
+      - Name: SoC
+        Description: State of Charge [Ah] in a bank
+        Address: 6
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: Ah
+      - Name: SoH
+        Description: State of Health of a bank
+        Address: 7
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: '%'
+      - Name: Voltage
+        Description: Entire voltage of a bank
+        Address: 8
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: V
+      - Name: Current
+        Description: Charged or discharged current of a bank
+        Address: 9
+        Function: 4
+        DataType: S32
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: Power
+        Description: Charged or discharged power of a bank
+        Address: 11
+        Function: 4
+        DataType: S32
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Max Cell Voltage
+        Description: The highest cell voltage in a bank
+        Address: 13
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: mV
+      - Name: Avg Cell Voltage
+        Description: The average cell voltage in a bank
+        Address: 14
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: mV
+      - Name: Min Cell Voltage
+        Description: The lowest cell voltage in a bank
+        Address: 15
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: mV
+      - Name: Max Cell Temperature
+        Description: Max. cell temperature in a bank
+        Address: 18
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Avg Cell Temperature
+        Description: Avg. cell temperature in a bank
+        Address: 19
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Min Cell Temperature
+        Description: Min. cell temperature in a bank
+        Address: 20
+        Function: 4
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: Remain Energy
+        Description: The remaining capacity of the bank
+        Address: 21
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: Wh
+      - Name: Charged Energy
+        Description: The amount of charged energy accumulated from the system startup up to the present in a bank
+        Address: 23
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: Wh
+      - Name: Discharged Energy
+        Description: The amount of discharged energy accumulated from the system startup up to the present in a bank
+        Address: 25
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: Wh
+      - Name: Total Charged Energy
+        Description: The amount of charged energy accumulated from the initial system start up after the system installation is complete in a bank
+        Address: 27
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: kWh
+      - Name: Total Discharged Energy
+        Description: The amount of discharged energy accumulated from the initial system start up after the system installation is complete in a bank
+        Address: 29
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: kWh
+      - Name: Charge Power Limit
+        Description: Maximum charge power limit of a battery bank. (BMS is operable within this value) BMS calculates derating of power based on SoC and battery temperature to get the maximum allowable charge power at the moment
+        Address: 31
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Discharge Power Limit
+        Description: Maximum discharge power limit of a battery bank. (BMS is operable within this value) BMS calculates derating of power based on SoC and battery temperature to get the maximum allowable discharge power at the moment
+        Address: 33
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Charge Current Limit
+        Description: Maximum charge current limit of a battery bank. (BMS is operable within this value) This value is limited to charge current warning level and can be calculated as follows. (Charge current limit = Charge Power Limit / Lower Voltage Limit)
+        Address: 35
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: Discharge Current Limit
+        Description: Maximum discharge current limit of a battery bank. (BMS is operable within this value) This value is limited to discharge current warning level and can be calculated as follows. (Charge current limit = Charge Power Limit / Lower Voltage Limit)
+        Address: 37
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: Upper Voltage Limit
+        Description: Maximum voltage limit of a battery bank. (BMS is operable within this value) This value is same as String High Voltage Warning level
+        Address: 39
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: V
+      - Name: Lower Voltage Limit
+        Description: Minimum voltage limit of a battery bank. (BMS is operable within this value) This value is same as String Low Voltage Warning level
+        Address: 40
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: V
+      - Name: Maximum Allowable Cell Voltage
+        Description: Maximum Cell voltage limit of a battery bank. (BMS is operable within this value) This value is same as Cell High Voltage Warning level
+        Address: 41
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: mV
+      - Name: Minimum Allowable Cell Voltage
+        Description: Minimum Cell voltage limit of a battery bank. (BMS is operable within this value) This value is same as Cell Low Voltage Warning level
+        Address: 42
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: mV
+      - Name: Spinning Reserve Power
+        Description: Available Spinning Reserve Power per Bank
+        Address: 43
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: kW
+      - Name: Runtime Remaining
+        Description: Remaining runtime of Spinning Reserve per Bank
+        Address: 44
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: min
+      - Name: System DI#1 Status
+        Address: 45
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          BCP SD Status1: 0
+          BCP FUSE Status: 1
+          BCP AC input Status: 2
+          GFD (Ground Fault Detection): 3
+          EM.STOP IN1 (BCP): 4
+          EM.STOP IN2 (Container): 5
+          EM.STOP IN3 (PCS/EMS): 6
+          Fire Detect: 7
+          Door1: 8
+          Door2: 9
+      - Name: System DO#1 Status
+        Address: 46
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Ready: 0
+          Common Alarm: 1
+          Warning: 2
+          Fault: 3
+          BCP SD Close: 4
+          BCP SD Open: 5
+          SP AC Input MCCB Trip: 6
+          EM.STOP OUT1 (PCS/EMS): 7
+      - Name: Strings Comm. Status
+        Address: 47
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          'String #1': 0
+          'String #2': 1
+          'String #3': 2
+          'String #4': 3
+          'String #5': 4
+          'String #6': 5
+          'String #7': 6
+          'String #8': 7
+          'String #9': 8
+          'String #10': 9
+          'String #11': 10
+          'String #12': 11
+          'String #13': 12
+          'String #14': 13
+          'String #15': 14
+          'String #16': 15
+          'String #17': 16
+          'String #18': 17
+          'String #19': 18
+          'String #20': 19
+          'String #21': 20
+          'String #22': 21
+          'String #23': 22
+          'String #24': 23
+          'String #25': 24
+          'String #26': 25
+          'String #27': 26
+          'String #28': 27
+          'String #29': 28
+          'String #30': 29
+          'String #31': 30
+          'String #32': 31
+      - Name: System Alarm
+        Address: 49
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          System Fuse Blown: 0
+          System AC input Fail: 1
+          System GFD (Ground Fault Detection): 2
+          EM.STOP IN1 (BCP): 3
+          EM.STOP IN2 (Container): 4
+          EM.STOP IN3 (PCS/EMS): 5
+          System Fire Detect: 6
+          HVAC Alarm: 7
+          String BMS Communication Fail: 8
+          IO Communication Fail: 9
+          HVAC Communication. Fail: 10
+          PCS (External device) Communication Fail: 11
+          System BMS in other BCP Communication Fail: 13
+          EM.STOP IN4 (Comm, PCS/EMS): 14
+      - Name: HVAC#1 Operation Status
+        Address: 50
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Stop: 0
+          Run: 1
+      - Name: 'Ambient Temperature #1'
+        Address: 52
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: 'Ambient Humidity #1'
+        Address: 53
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: '%'
+      - Name: HVAC#1 Operation Status Details
+        Address: 54
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Ventilation: 0
+          Cooling: 1
+          Heating: 2
+          Dehumidification: 4
+          Alarm: 5
+      - Name: HVAC#1 Alarm Status
+        Address: 55
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Fan alarm: 0
+          Compressor1 alarm: 1
+          Compressor2 alarm: 2
+          Heater alarm: 3
+          Humidifier alarm: 4
+          High Temperature alarm: 5
+          Leakage alarm: 6
+          Temperature/humidity sensor alarm: 7
+          Pressure sensor alarm: 8
+          Low temperature alarm: 9
+      - Name: HVAC#2 Operation Status
+        Address: 56
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Stop: 0
+          Run: 1
+      - Name: 'Ambient Temperature #2'
+        Address: 58
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: °C
+      - Name: 'Ambient Humidity #2'
+        Address: 59
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: '%'
+      - Name: HVAC#2 Operation Status Details
+        Address: 60
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Ventilation: 0
+          Cooling: 1
+          Heating: 2
+          Dehumidification: 4
+          Alarm: 5
+      - Name: HVAC#2 Alarm Status
+        Address: 61
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          Fan alarm: 0
+          Compressor1 alarm: 1
+          Compressor2 alarm: 2
+          Heater alarm: 3
+          Humidifier alarm: 4
+          High Temperature alarm: 5
+          Leakage alarm: 6
+          Temperature/humidity sensor alarm: 7
+          Pressure sensor alarm: 8
+          Low temperature alarm: 9
+      - Name: String Ready Status
+        Address: 64
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          'String #1': 0
+          'String #2': 1
+          'String #3': 2
+          'String #4': 3
+          'String #5': 4
+          'String #6': 5
+          'String #7': 6
+          'String #8': 7
+          'String #9': 8
+          'String #10': 9
+          'String #11': 10
+          'String #12': 11
+          'String #13': 12
+          'String #14': 13
+          'String #15': 14
+          'String #16': 15
+          'String #17': 16
+          'String #18': 17
+          'String #19': 18
+          'String #20': 19
+          'String #21': 20
+          'String #22': 21
+          'String #23': 22
+          'String #24': 23
+          'String #25': 24
+          'String #26': 25
+          'String #27': 26
+          'String #28': 27
+          'String #29': 28
+          'String #30': 29
+          'String #31': 30
+          'String #32': 31
+      - Name: String Main Relay Status
+        Address: 66
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          'String #1': 0
+          'String #2': 1
+          'String #3': 2
+          'String #4': 3
+          'String #5': 4
+          'String #6': 5
+          'String #7': 6
+          'String #8': 7
+          'String #9': 8
+          'String #10': 9
+          'String #11': 10
+          'String #12': 11
+          'String #13': 12
+          'String #14': 13
+          'String #15': 14
+          'String #16': 15
+          'String #17': 16
+          'String #18': 17
+          'String #19': 18
+          'String #20': 19
+          'String #21': 20
+          'String #22': 21
+          'String #23': 22
+          'String #24': 23
+          'String #25': 24
+          'String #26': 25
+          'String #27': 26
+          'String #28': 27
+          'String #29': 28
+          'String #30': 29
+          'String #31': 30
+          'String #32': 31
+      - Name: String Fuse Status
+        Address: 70
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          'String #1': 0
+          'String #2': 1
+          'String #3': 2
+          'String #4': 3
+          'String #5': 4
+          'String #6': 5
+          'String #7': 6
+          'String #8': 7
+          'String #9': 8
+          'String #10': 9
+          'String #11': 10
+          'String #12': 11
+          'String #13': 12
+          'String #14': 13
+          'String #15': 14
+          'String #16': 15
+          'String #17': 16
+          'String #18': 17
+          'String #19': 18
+          'String #20': 19
+          'String #21': 20
+          'String #22': 21
+          'String #23': 22
+          'String #24': 23
+          'String #25': 24
+          'String #26': 25
+          'String #27': 26
+          'String #28': 27
+          'String #29': 28
+          'String #30': 29
+          'String #31': 30
+          'String #32': 31
+      - Name: String SD Status
+        Address: 86
+        Function: 4
+        DataType: U32
+        Access: RO
+        DataFormat: FLAGS
+        Values:
+          'String #1': 0
+          'String #2': 1
+          'String #3': 2
+          'String #4': 3
+          'String #5': 4
+          'String #6': 5
+          'String #7': 6
+          'String #8': 7
+          'String #9': 8
+          'String #10': 9
+          'String #11': 10
+          'String #12': 11
+          'String #13': 12
+          'String #14': 13
+          'String #15': 14
+          'String #16': 15
+          'String #17': 16
+          'String #18': 17
+          'String #19': 18
+          'String #20': 19
+          'String #21': 20
+          'String #22': 21
+          'String #23': 22
+          'String #24': 23
+          'String #25': 24
+          'String #26': 25
+          'String #27': 26
+          'String #28': 27
+          'String #29': 28
+          'String #30': 29
+          'String #31': 30
+          'String #32': 31
+      - Name: EM.STOP OUT2 (Comm, PCS/EMS)
+        Address: 88
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: RAW
+      - Name: Heartbeat signal - System BMS
+        Address: 89
+        Function: 4
+        DataType: U16
+        Access: RO
+        DataFormat: RAW
+      - Name: Time stamp - year
+        Address: 90
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Time stamp - month
+        Address: 91
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Time stamp - day
+        Address: 92
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Time stamp - hour
+        Address: 93
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Time stamp - min
+        Address: 94
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Time stamp - sec
+        Address: 95
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: Heartbeat signal – Upper Device
+        Address: 96
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FIX0
+      - Name: EM.STOP IN4 (Comm, PCS/EMS)
+        Address: 97
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: FLAGS
+        Values:
+          Stop: 0
+          Run: 1
+      - Name: BCP SD Open/Close IN (PCS/EMS)
+        Address: 99
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: ENUM
+        Values:
+          Close: 1
+          Open: 2

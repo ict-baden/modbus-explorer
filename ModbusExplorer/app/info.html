@@ -1,0 +1,62 @@
+<!--Title:Help:80-->
+<!--ViewModel:AboutVm-->
+<div style="height: calc(-6em + 100vh); width: 100%; overflow: auto;">
+
+    <h3>
+        Command Line Options
+    </h3>
+    The Explorer can be started with the name of a predefined setup.
+    <br>
+    <img src="images/new-device.png" style="width: 30%;" alt="New Device Dialog"/>
+    <br>
+    Here the name is "Local Test Device"
+    <br>
+    <br>
+    To start the Explorer with "Local Test Device", type:
+    <br>
+    <pre><b>> </b>ModebusExplorer <i>"Local Test Device"</i></pre>
+    <br>
+
+    <h3>
+        REST-API
+    </h3>
+    You now can read and write Modbus item values via GET and POST.
+    <br>
+    Items are identified by their name or ID (Symbol).
+    <br>
+    The Endpoint is reachable on port 10502.
+    <br>
+    <br>
+    An OpenAPI description is available at <a target="_blank" href="http://localhost:10502/swagger/index.html">/swagger/index.html</a>
+    <br>
+    <br>
+
+    <b>Example querying item value for <i>SampleItem</i> returning 12</b>
+    <pre>
+    GET http://localhost:10502/items/<i>SampleItem</i>/value
+    Accept: application/json
+    </pre>
+    returns
+    <pre>
+    HTTP/1.1 200 OK
+    Content-Type: text/plain; charset=utf-8
+
+    12
+    </pre>
+
+    <b>Example setting item value for <i>SampleItem</i> to 34</b>
+    <pre>
+    PUT http://localhost:10502/items/<i>SampleItem</i>/value
+    Content-Type: text/plain
+        
+    34
+    </pre>
+    returns
+    <pre>
+    HTTP/1.1 200 OK
+    Content-Type: application/json; charset=utf-8
+
+    true
+    </pre>
+
+</div>

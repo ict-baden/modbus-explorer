@@ -1,0 +1,299 @@
+Name: Victron CCGX
+ProductUrl: https://www.victronenergy.de/panel-systems-remote-monitoring/color-control
+OrderNumber: Victron Color Control GX
+Version: "2.90"
+Units:
+  - Id: 100
+    Name: com.victronenergy.system data
+    Items:
+      - Name: Serial
+        Description: System value -> MAC address of CCGX (represented as string)
+        Address: 800
+        Function: 3
+        DataType: string
+        DataFormat: UTF8
+        Access: RO
+      - Name: CCGX Relay 1 state
+        Description: ""
+        Address: 806
+        Function: 3
+        DataType: U16
+        Access: RW
+        DataFormat: ENUM
+        Values:
+          Open: 0
+          Closed: 1
+      - Name: CCGX Relay 2 state
+        Description: ""
+        Address: 807
+        Function: 4
+        DataType: U16
+        Access: RW
+        DataFormat: ENUM
+        Values:
+          Open: 0
+          Closed: 1
+      - Name: PV - AC-coupled on output L1
+        Description: Summation of all AC-Coupled PV Inverters on the output
+        Address: 808
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on output L2
+        Description: ""
+        Address: 809
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on output L3
+        Description: ""
+        Address: 810
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on input L1
+        Description: Summation of all AC-Coupled PV Inverters on the input
+        Address: 811
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on input L2
+        Description: ""
+        Address: 812
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on input L3
+        Description: ""
+        Address: 813
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on generator L1
+        Description: Summation of all AC-Coupled PV Inverters on a generator. Bit theoretic; this will never be used
+        Address: 814
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on generator L2
+        Description: ""
+        Address: 815
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - AC-coupled on generator L3
+        Description: ""
+        Address: 816
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: AC Consumption L1
+        Description: Power supplied by system to loads
+        Address: 817
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: AC Consumption L2
+        Description: ""
+        Address: 818
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: AC Consumption L3
+        Description: ""
+        Address: 819
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Grid L1
+        Description: Power supplied by Grid to system
+        Address: 820
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Grid L2
+        Description: ""
+        Address: 821
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Grid L3
+        Description: ""
+        Address: 822
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Genset L1
+        Description: Power supplied by Genset to the system
+        Address: 823
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Genset L2
+        Description: ""
+        Address: 824
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Genset L3
+        Description: ""
+        Address: 825
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Active input source
+        Description: 0 indicates that there is an active input, but it is not configured under Settings → System setup
+        Address: 826
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: ENUM
+        Values:
+          Unknown: 0
+          Grid: 1
+          Generator: 2
+          Shore power: 3
+          Not connected: 240
+      - Name: Battery Voltage (System)
+        Description: 'Battery Voltage determined from different measurements. In order of preference: BMV-voltage (V), Multi-DC-Voltage (CV), MPPT-DC-Voltage (ScV), Charger voltage'
+        Address: 840
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: V
+      - Name: Battery Current (System)
+        Description: 'Positive: battery begin charged. Negative: battery being discharged'
+        Address: 841
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: Battery Power (System)
+        Description: 'Positive: battery begin charged. Negative: battery being discharged'
+        Address: 842
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: Battery State of Charge (System)
+        Description: Best battery state of charge, determined from different measurements
+        Address: 843
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: '%'
+      - Name: Battery state (System)
+        Description: ""
+        Address: 844
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: ENUM
+        Values:
+          Idle: 0
+          Charging: 1
+          Discharging: 2
+      - Name: Battery Consumed Amphours (System)
+        Description: ""
+        Address: 845
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX1
+        Unit: Ah
+      - Name: Battery Time to Go (System)
+        Description: 'Special value: 0 = charging'
+        Address: 846
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX2
+        Unit: s
+      - Name: PV - DC-coupled power
+        Description: Summation of output power of all connected Solar Chargers
+        Address: 850
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: PV - DC-coupled current
+        Description: Summation of output current of all connected Solar Chargers
+        Address: 851
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: Charger power
+        Description: ""
+        Address: 855
+        Function: 3
+        DataType: U16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: DC System Power
+        Description: Power supplied by Battery to system
+        Address: 860
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W
+      - Name: VE.Bus charge current (System)
+        Description: 'Current flowing from the Multi to the dc system. Negative: the other way around'
+        Address: 865
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX1
+        Unit: A
+      - Name: VE.Bus charge power (System)
+        Description: 'System value etc. AND: Positive: power flowing from the Multi to the dc system. Negative: the other way around'
+        Address: 866
+        Function: 3
+        DataType: S16
+        Access: RO
+        DataFormat: FIX0
+        Unit: W

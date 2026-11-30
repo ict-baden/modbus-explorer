@@ -1,0 +1,80 @@
+Name: blue’Log XC
+ProductUrl: https://www.meteocontrol.com/photovoltaik-monitoring/produkte/bluelog-x-serie-xm-xc
+Units:
+  - Id: 1
+    Name: Werte
+    ResponseTimeout: 5000
+    Items:
+      - Name: Summe der aktuellen Wechselrichterwirkleistung
+        Address: 0
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Aktuelle Wirkleistung
+        Address: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Aktuell gültiger Wirkleistungs-Sollwert
+        Address: 4
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Name: Relativer Wirkleistungs-Sollwert (Netzbetreiber)
+        Address: 6
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Name: Relativer Wirkleistungs-Sollwert (Direktvermarkter)
+        Address: 8
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: '%'
+      - Name: Maximale Wirkleistung bei Leistungsbegrenzung (Netzbetreiber)
+        Address: 8
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Maximale Wirkleistung bei Leistungsbegrenzung (Direktvermarkter)
+        Address: 10
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Aktueller Modus der Wirkleistungs-Sollwertvorgabe
+        Address: 114
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          ? >-
+            Keine Konfiguration
+
+            gefunden
+          : 0
+          Variabler Festwert Pvar fix: 1
+          Variabler Festwert Pvar DI: 2
+          Variabler Festwert Pvar AI: 3
+          Variabler Festwert Pvar Modbus: 4
+          Remote Power Control (RPC): 5
+          LFSM-O: 100
+          LFSM-U: 101
+          FSM: 102
+          Störungsbetrieb (Letzten Sollwert halten): 200
+          Störungsbetrieb (Default-Sollwert): 201
+          Störungsbetrieb (System-Rückfallwert): 202
+          Störungsbetrieb (Automatische Netztrennung): 203

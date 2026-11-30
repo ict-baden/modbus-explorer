@@ -1,0 +1,393 @@
+Name: Janitza UMG96RM-E
+ProductUrl: https://www.janitza.de/umg-96rm-e.html
+OrderNumber: UMG 96RM-E
+DocumentationUrl: janitza-mal-umg96rm-de.pdf
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Name: Voltage L1-N
+        Address: 19000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Voltage L2-N
+        Address: 19002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Voltage L3-N
+        Address: 19004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Voltage L1-L2
+        Address: 19006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Voltage L2-L3
+        Address: 19008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Voltage L1-L3
+        Address: 19010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Current L1
+        Address: 19012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Current L2
+        Address: 19014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Current L3
+        Address: 19016
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Vector sum; IN=I1+I2+I3
+        Address: 19018
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Real power P1 L1N
+        Address: 19020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Real power P2 L2N
+        Address: 19022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Real power P3 L3N
+        Address: 19024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Sum; Psum3=P1+P2+P3
+        Address: 19026
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Apparent power S1 L1N
+        Address: 19028
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Apparent power S2 L2N
+        Address: 19030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Apparent power S3 L3N
+        Address: 19032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Sum; Ssum3=S1+S2+S3
+        Address: 19034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Fund. reactive power Q1 L1N
+        Address: 19036
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Fund. reactive power Q2 L2N
+        Address: 19038
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Fund. reactive power Q3 L3N
+        Address: 19040
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Sum; Qsum3=Q1+Q2+Q3
+        Address: 19042
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: CosPhi; UL1 IL1 (fundamental comp.)
+        Address: 19044
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: CosPhi; UL2 IL2 (fundamental comp.)
+        Address: 19046
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: CosPhi; UL3 IL3 (fundamental comp.)
+        Address: 19048
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: Measured frequency
+        Address: 19050
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Name: Rotation field; 1=right, 0=none, -1=left
+        Address: 19052
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Values:
+          left: -1
+          none: 0
+          right: 1
+      - Name: Real energy L1
+        Address: 19054
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L2
+        Address: 19056
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L3
+        Address: 19058
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L1..L3
+        Address: 19060
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L1, consumed
+        Address: 19062
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L2, consumed
+        Address: 19064
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L3, consumed
+        Address: 19066
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L1..L3, consumed, rate 1
+        Address: 19068
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L1, delivered
+        Address: 19070
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L2, delivered
+        Address: 19072
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L3, delivered
+        Address: 19074
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Real energy L1..L3, delivered
+        Address: 19076
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wn
+      - Name: Apparent energy L1
+        Address: 19078
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Name: Apparent energy L2
+        Address: 19080
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Name: Apparent energy L3
+        Address: 19082
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Name: Apparent energy L1..L3
+        Address: 19084
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Name: Reactive energy L1
+        Address: 19086
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy L2
+        Address: 19088
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy L3
+        Address: 19090
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy L1..L3
+        Address: 19092
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy ind. L1
+        Address: 19094
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy ind. L2
+        Address: 19096
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy ind. L3
+        Address: 19098
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy ind. L1..L3
+        Address: 19100
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy cap.. L1
+        Address: 19102
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy cap.. L2
+        Address: 19104
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy cap.. L3
+        Address: 19106
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Name: Reactive energy cap.. L1..L3
+        Address: 19108
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh

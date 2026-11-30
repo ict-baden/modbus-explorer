@@ -1,0 +1,43 @@
+Name: Siemens SENTRON PAC3200 (Basic)
+ProductUrl: https://www.sma.de/produkte/monitoring-control/data-manager-m.html
+OrderNumber: 7KM3220-1BA01-1EA0
+DocumentationUrl: https://support.industry.siemens.com/cs/attachments/26504150/A5E01168664A-04_DE_122016_201612221316291494.pdf
+Units:
+  - Id: 1
+    Name: Messgrößen
+    Items:
+      - Name: Summe der Wirkleistung
+        Address: 65
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Mittelwert Wirkleistung Bezug
+        Address: 501
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Mittelwert Wirkleistung Lieferung
+        Address: 505
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Maximalwert Wirkleistung in Messperiode
+        Address: 509
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Minimalwert Wirkleistung in Messperiode
+        Address: 511
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W

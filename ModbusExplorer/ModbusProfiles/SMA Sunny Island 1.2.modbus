@@ -1,0 +1,266 @@
+Name: SMA Sunny Island (SI4.4M-13 / SI6.0H-13 / SI8.0H-13)
+ProductUrl: SI-Modbus-BA-de-12.pdf
+OrderNumber: ""
+Version: "1.2"
+Units:
+  - Id: 3
+    Name: Sunny Island (SMA Modbus Profil)
+    Items:
+      - Group: Information
+        Name: Gerätetyp
+        Description: Gerätetyp des Sunny Island (Zahlencodes).
+        Address: 30053
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Sunny Island 3.0M-12: 9331
+          Sunny Island 4.4M-12: 9332
+          Sunny Island 6.0H-12: 9333
+          Sunny Island 8.0H-12: 9334
+          Sunny Island 4.4M-13: 9474
+          Sunny Island 6.0H-13: 9475
+          Sunny Island 8.0H-13: 9476
+          Sunny Island 5.0H-13: 9486
+      - Group: Status
+        Name: Zustand
+        Description: Allgemeiner Zustand des Geräts (Zahlencodes).
+        Address: 30201
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Fehler (Alm): 35
+          Aus (Off): 303
+          Ok (Ok): 307
+          Warnung (Wrn): 455
+      - Group: Batterie
+        Name: Aktueller Batterieladezustand
+        Description: Aktueller SOC der Batterie.
+        Address: 30845
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: '%'
+      - Group: Leistung
+        Name: Leistung
+        Description: Leistung in Watt.
+        Address: 30775
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Batterie
+        Name: Batteriestrom
+        Description: Batteriestrom in Ampere.
+        Address: 30843
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Batterie
+        Name: Batterietemperatur
+        Description: Batterietemperatur in Grad Celsius.
+        Address: 30849
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Batterie
+        Name: Batteriespannung
+        Description: Batteriespannung in Volt.
+        Address: 30851
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Generator
+        Name: Generatorzustand
+        Description: Zustand des Generators (Zahlencodes).
+        Address: 30917
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Aus (Off): 303
+          Fehler (Flt): 1392
+          Initialisierung (Init): 1787
+          Bereit (Rdy): 1788
+          Warmlauf (Warming): 1789
+          Synchronisieren (Syn): 1790
+          Zugeschaltet (ConnAct): 1791
+          Neusynchronisieren (ReSyn): 1792
+          Generatortrennung (GnDscon): 1793
+          Nachlauf (StopDl): 1794
+          Verriegelt (Lok): 1795
+          Gesperrt nach Fehler (FltLok): 1796
+          Information liegt nicht vor (NaNStt): 16777213
+      - Group: Batterie
+        Name: Untere Entladegrenze für Eigenverbrauchsbereich
+        Description: Untere Entladegrenze (in %) für Eigenverbrauchsbereich.
+        Address: 31009
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: '%'
+      - Group: Status
+        Name: Betriebsstatus
+        Description: Betriebsstatus des Systems (Zahlencodes).
+        Address: 33003
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Netzparallelbetrieb (GriOp): 235
+          Backup (Bck): 1463
+          Betrieb am Generator, am externen Eingang (SttGnOp): 2677
+          Notladebetrieb (EmgCha): 3664
+          Information liegt nicht vor (NaNStt): 16777213
+      - Group: Leistungsvorgabe
+        Name: Wirkleistungsvorgabe
+        Description: Wirkleistungsvorgabe in Watt (schreibbar).
+        Address: 40149
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RW
+        Unit: W
+      - Group: Leistungsvorgabe
+        Name: Wirk- und Blindleistungsregelung über Kommunikation
+        Description: Aktiviert/Deaktiviert die Wirk- und Blindleistungsregelung über Kommunikation.
+        Address: 40151
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          aktiv (Act): 802
+          inaktiv (Ina): 803
+      - Group: Leistungsvorgabe
+        Name: Betriebsart Wirkleistungsvorgabe
+        Description: 'Betriebsart der Wirkleistungsvorgabe (Zahlencodes). Hinweis: Grid-Guard-geschützt laut Dokument.'
+        Address: 40210
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Aus (Off): 303
+          Manuelle Vorgabe in W (WCnst): 1077
+          Manuelle Vorgabe in % der Gerätenennleistung (WCnstNom): 1078
+          Externe Vorgabe (WCtlCom): 1079
+      - Group: Inselbetrieb
+        Name: Rückspeisung ins öffentliche Stromnetz erlaubt
+        Description: Erlaubt/Verbietet Rückspeisung ins öffentliche Stromnetz.
+        Address: 40679
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Ja (Yes): 1129
+          Nein (No): 1130
+      - Group: Inselbetrieb
+        Name: Oberer Ladezustand für Reaktivierung Einspeisung
+        Description: Oberer SOC-Wert für Reaktivierung der Einspeisung (0% bis 90%).
+        Address: 40705
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Inselbetrieb
+        Name: Unterer Ladezustand für Sperrung der Einspeisung
+        Description: Unterer SOC-Wert für Sperrung der Einspeisung (0% bis 100%).
+        Address: 40707
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: '%'
+      - Group: Leistungsvorgabe
+        Name: Externe Wirkleistungsvorgabe, Rückfallverhalten
+        Description: Rückfallverhalten bei ausbleibender externer Wirkleistungsvorgabe (Zahlencodes).
+        Address: 41193
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Werte beibehalten (UsStp): 2506
+          Rückfallwerte übernehmen (UsFlb): 2507
+      - Group: Leistungsvorgabe
+        Name: Externe Wirkleistungsvorgabe, Timeout
+        Description: Timeout der externen Wirkleistungsvorgabe (Wertebereich je nach Dokumentabschnitt, in Sekunden).
+        Address: 41195
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RW
+        Unit: s
+      - Group: Leistungsvorgabe
+        Name: Begrenzung der Änderungsrate
+        Description: Schaltet die Begrenzung der Änderungsrate ein/aus (Zahlencodes).
+        Address: 44029
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Aus (Off): 303
+          Ein (On): 308
+      - Group: Leistungsvorgabe
+        Name: Anstiegsrate
+        Description: Anstiegsrate der externen Wirkleistungsvorgabe (bezogen auf externen Sollwert).
+        Address: 44031
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RW
+        Unit: '%/s'
+      - Group: Leistungsvorgabe
+        Name: Absenkungsrate
+        Description: Absenkungsrate der externen Wirkleistungsvorgabe (bezogen auf externen Sollwert).
+        Address: 44033
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RW
+        Unit: '%/s'
+      - Group: Leistungsvorgabe
+        Name: Rückfallwert der maximalen Wirkleistung
+        Description: Rückfallwert der maximalen Wirkleistung (Wertebereich laut Dokument).
+        Address: 44037
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RW
+        Unit: W
+      - Group: Leistungsvorgabe
+        Name: Maximale Wirkleistung
+        Description: Maximale Wirkleistung als % der Gerätenennleistung (-100% bis +100%).
+        Address: 44039
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RW
+        Unit: '%'
+      - Group: Leistungsvorgabe
+        Name: Minimale Wirkleistung
+        Description: Minimale Wirkleistung als % der Gerätenennleistung (-100% bis +100%).
+        Address: 44041
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RW
+        Unit: '%'

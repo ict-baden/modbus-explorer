@@ -1,0 +1,120 @@
+Name: Schneider EasyLogic PM2200
+ProductUrl: https://www.se.com
+OrderNumber: PM2200
+Version: "1050.6"
+Units:
+  - Id: 1
+    Name: Default
+    Items:
+      - Group: Meter Data (Basic)
+        Name: Current A
+        Address: 2999
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Current B
+        Address: 3001
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Current C
+        Address: 3003
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Current N
+        Address: 3005
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Current G
+        Address: 3007
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Current Awg
+        Address: 3009
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage A-B
+        Address: 3019
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage B-C
+        Address: 3021
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage C-A
+        Address: 3023
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage L-L Awg
+        Address: 3025
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage A-N
+        Address: 3027
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage B-N
+        Address: 3029
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage C-N
+        Address: 3031
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Meter Data (Basic)
+        Name: Voltage L-N Awg
+        Address: 3035
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V

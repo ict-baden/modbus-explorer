@@ -1,0 +1,134 @@
+Name: ModoCorrente
+Version: 2026-02
+Units:
+  - Id: 1
+    Name: Anlage
+    ResponseTimeout: 5000
+    Items:
+    
+      - Group: Sollwerte
+        Name: Maximalwert Leistung (Soll-Leistung) in Watt
+        Description: Maximalwert Leistung (Soll-Leistung) vom Virtuellen Kraftwerk. Nicht gleichzeitig mit der Sollwertvorgabe in Prozent verwenden!
+        Address: 0
+        Function: 3
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RW
+      - Group: Sollwerte
+        Name: Maximalwert Leistung (Soll-Leistung) in Prozent
+        Description: Maximalwert Leistung (Soll-Leistung) vom Virtuellen Kraftwerk. Nicht gleichzeitig mit der Sollwertvorgabe in Watt verwenden!
+        Address: 2
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Unit: '%'
+        Access: RW
+      - Group: Sollwerte
+        Name: Watchdog Register (Server -> Controller)
+        Address: 3
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RW
+        
+      - Group: Messwerte
+        Name: Momentanleistung Netzverknüpfungspunkt
+        Address: 0
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Messwerte
+        Name: Netzstatus, ob der Park am Stromnetz ist oder nicht
+        Address: 2
+        Function: 4
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Am Stromnetz: 1
+          Vom Stromnetz getrennt: 0
+      - Group: Messwerte
+        Name: Maximalwert Leistung (Soll-Leistung) Netzbetreiber (EISMAN)
+        Address: 3
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Messwerte
+        Name: Referenzleistung / ohne Abregelung verfügbare Leistung
+        Address: 5
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Messwerte
+        Name: Momentanleistung Park gesamt
+        Description: produzierte Leistung
+        Address: 7
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Messwerte
+        Name: Windgeschwindigkeit
+        Address: 9
+        Function: 4
+        DataType: U16
+        DataFormat: FIX2
+        Unit: m/s
+        Access: RO
+        
+      - Group: Feedback
+        Name: Maximalwert Leistung (Soll-Leistung) vom Virtuellen Kraftwerk Feedback
+        Address: 10
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Feedback
+        Name: Maximalwert Leistung (Soll-Leistung) in Prozent Feedback
+        Address: 12
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Unit: '%'
+        Access: RO
+      - Group: Feedback
+        Name: Watchdog Register (Controller -> Server)
+        Address: 13
+        Function: 4
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+        
+      - Group: Messwerte
+        Name: Gas Füllstand
+        Address: 14
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Unit: '%'
+        Access: RO
+      - Group: Messwerte
+        Name: Leistungsmessung Zähler 2
+        Address: 20
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO
+      - Group: Messwerte
+        Name: Leistungsmessung Zähler 3
+        Address: 22
+        Function: 4
+        DataType: leU32
+        DataFormat: FIX0
+        Unit: W
+        Access: RO

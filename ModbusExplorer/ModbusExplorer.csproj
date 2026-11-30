@@ -1,0 +1,618 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <LangVersion>14</LangVersion>
+        <IsPackable>false</IsPackable>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <ApplicationIcon>ModbusExplorer.ico</ApplicationIcon>
+        <Nullable>enable</Nullable>
+        <NeutralLanguage>en</NeutralLanguage>
+        <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+        <TargetFramework>net10.0</TargetFramework>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <DebugSymbols>false</DebugSymbols>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <None Remove="app\explorer.html" />
+        <EmbeddedResource Include="app\new-device-box.html" />
+        <None Remove="app\new-server-box.html" />
+        <EmbeddedResource Include="app\new-server-box.html" />
+        <EmbeddedResource Include="app\explorer.html" />
+        <None Remove="app\styles\explorer.css" />
+        <EmbeddedResource Include="app\styles\explorer.css" />
+        <None Remove="app\about.html" />
+        <EmbeddedResource Include="app\about.html" />
+        <None Remove="app\images\Modbus.png" />
+        <EmbeddedResource Include="app\images\Modbus.png" />
+        <None Remove="app\new-device.html" />
+        <None Remove="app\new-unit-box.html" />
+        <EmbeddedResource Include="app\new-unit-box.html" />
+        <None Remove="app\images\loading.gif" />
+        <EmbeddedResource Include="app\images\loading.gif" />
+        <None Remove="app\images\ExplorerApp.png" />
+        <EmbeddedResource Include="app\images\ExplorerApp.png" />
+        <None Remove="app\images\modbus-logo.svg" />
+        <EmbeddedResource Include="app\images\modbus-logo.svg" />
+        <None Remove="app\images\modbus-star.svg" />
+        <EmbeddedResource Include="app\images\modbus-star.svg" />
+        <None Remove="app\favicon.ico" />
+        <EmbeddedResource Include="app\favicon.ico" />
+        <None Remove="ViewModels\AvailableFormats.txt" />
+        <EmbeddedResource Include="ViewModels\AvailableFormats.txt" />
+        <None Remove="app\set-refresh.html" />
+        <EmbeddedResource Include="app\set-refresh.html" />
+        <None Remove="app\scan.html" />
+        <EmbeddedResource Include="app\scan.html" />
+        <None Remove="app\peek.html" />
+        <EmbeddedResource Include="app\peek.html" />
+        <None Remove="app\images\sunspec.png" />
+        <EmbeddedResource Include="app\images\sunspec.png" />
+        <None Remove="app\images\sunspec-logo.png" />
+        <EmbeddedResource Include="app\images\sunspec-logo.png" />
+        <None Remove="RestApi\AppInfo.html" />
+        <EmbeddedResource Include="RestApi\AppInfo.html" />
+        <None Remove="app\info.html" />
+        <EmbeddedResource Include="app\info.html" />
+        <None Remove="app\images\new-device.png" />
+        <EmbeddedResource Include="app\images\new-device.png" />
+        <EmbeddedResource Update="Explorer.I18n.resx">
+          <Generator>ResXFileCodeGenerator</Generator>
+          <LastGenOutput>Explorer.Designer.cs</LastGenOutput>
+        </EmbeddedResource>
+        <None Remove="app\images\us.png" />
+        <EmbeddedResource Include="app\images\us.png" />
+        <None Remove="app\images\germany.png" />
+        <EmbeddedResource Include="app\images\germany.png" />
+        <None Remove="bom.xml" />
+        <EmbeddedResource Include="bom.xml" />
+        <None Remove="app\oss.html" />
+        <EmbeddedResource Include="app\oss.html" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="IctBaden.Dialogs" Version="10.0.0" />
+        <PackageReference Include="IctBaden.Framework" Version="10.0.0" />
+        <PackageReference Include="IctBaden.Modbus" Version="10.3.3" />
+        <PackageReference Include="IctBaden.Stonehenge4" Version="10.3.6" />
+        <PackageReference Include="IDisposableAnalyzers" Version="4.0.8">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Meziantou.Analyzer" Version="3.0.294">
+          <PrivateAssets>all</PrivateAssets>
+          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.0" />
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.0" />
+        <PackageReference Include="YamlDotNet" Version="18.1.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Remove="ModbusExplorer.cfg" />
+        <Content Include="ModbusExplorer.cfg" />
+        <Content Update="SunSpec\model_1.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_2.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_3.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_4.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_5.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_6.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_7.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_8.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_9.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_10.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_11.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_12.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_13.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_14.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_15.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_16.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_17.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_18.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_19.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_101.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_102.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_103.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_111.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_112.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_113.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_120.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_121.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_122.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_123.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_124.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_125.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_126.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_127.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_128.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_129.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_130.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_131.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_132.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_133.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_134.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_135.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_136.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_137.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_138.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_139.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_140.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_141.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_142.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_143.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_144.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_145.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_160.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_201.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_202.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_203.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_204.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_211.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_212.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_213.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_214.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_220.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_302.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_303.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_304.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_305.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_306.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_307.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_308.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_401.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_402.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_403.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_404.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_501.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_502.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_601.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_701.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_702.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_703.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_704.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_705.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_706.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_707.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_708.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_709.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_710.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_711.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_712.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_713.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_714.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_715.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_801.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_802.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_803.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_804.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_805.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_806.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_807.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_808.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_809.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_63001.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_63002.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64001.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64020.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64101.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64111.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64112.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64410.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64411.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64412.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64413.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64414.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <Content Update="SunSpec\model_64415.json">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Asset RedoxFlow Data.modbus" />
+        <Content Include="ModbusProfiles\Asset RedoxFlow Data.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\blueLog-XC.modbus" />
+        <Content Include="ModbusProfiles\blueLog-XC.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Default Unit #1.modbus" />
+        <Content Include="ModbusProfiles\Default Unit #1.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\EZA EnTS 2-Speicher+PV.modbus" />
+        <Content Include="ModbusProfiles\EZA EnTS 2-Speicher+PV.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Huawei SmartLogger3000.modbus" />
+        <None Remove="ModbusProfiles\Huawei SUN2000.modbus" />
+        <Content Include="ModbusProfiles\Huawei SUN2000.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\INTILION scalestac V2.5.modbus" />
+        <Content Include="ModbusProfiles\INTILION scalestac V2.5.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG96RM-E.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG96RM-E.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG800.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG800.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG801.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG801.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\LIVA Asset V1.modbus" />
+        <None Remove="ModbusProfiles\LIVA Asset V2.modbus" />
+        <None Remove="ModbusProfiles\LIVA System V1.modbus" />
+        <None Remove="ModbusProfiles\LIVA System V2.modbus" />
+        <None Remove="ModbusProfiles\LIVA VRFB Messwerte V1.modbus" />
+        <None Remove="ModbusProfiles\MeanWell DRS-480-24.modbus" />
+        <Content Include="ModbusProfiles\MeanWell DRS-480-24.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Mennekes ECU.modbus" />
+        <Content Include="ModbusProfiles\Mennekes ECU.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\ModoCorrente.modbus" />
+        <Content Include="ModbusProfiles\ModoCorrente.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Phoenix EEM-DM357-70.modbus" />
+        <Content Include="ModbusProfiles\Phoenix EEM-DM357-70.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider EasyLogic PM2200.modbus" />
+        <Content Include="ModbusProfiles\Schneider EasyLogic PM2200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens SENTRON PAC1200 (Basic).modbus" />
+        <Content Include="ModbusProfiles\Siemens SENTRON PAC1200 (Basic).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens SENTRON PAC2200.modbus" />
+        <Content Include="ModbusProfiles\Siemens SENTRON PAC2200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens SENTRON PAC3200 (Basic).modbus" />
+        <Content Include="ModbusProfiles\Siemens SENTRON PAC3200 (Basic).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Simulator.modbus" />
+        <Content Include="ModbusProfiles\Simulator.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SMA Data Manager M.modbus" />
+        <Content Include="ModbusProfiles\SMA Data Manager M.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SMA Sunny Island.modbus" />
+        <Content Include="ModbusProfiles\SMA Sunny Island.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SolarEdge Standard ESS.modbus" />
+        <Content Include="ModbusProfiles\SolarEdge Standard ESS.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Stiebel Eltron WPE.modbus" />
+        <Content Include="ModbusProfiles\Stiebel Eltron WPE.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SunSpec 00000.modbus" />
+        <Content Include="ModbusProfiles\SunSpec 00000.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SunSpec 40000.modbus" />
+        <Content Include="ModbusProfiles\SunSpec 40000.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SunSpec 50000.modbus" />
+        <Content Include="ModbusProfiles\SunSpec 50000.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\TRUMPF TruConvert AC 3025.modbus" />
+        <Content Include="ModbusProfiles\TRUMPF TruConvert AC 3025.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Victron CCGX.modbus" />
+        <Content Include="ModbusProfiles\Victron CCGX.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Viessmann.modbus" />
+        <Content Include="ModbusProfiles\Viessmann.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\WAGO.modbus" />
+        <Content Include="ModbusProfiles\WAGO.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\without unit.modbus" />
+        <Content Include="ModbusProfiles\without unit.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\ZUKO.modbus" />
+        <Content Include="ModbusProfiles\ZUKO.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\LIVA VRFB Messwerte V2 (3 FBM, 16 Stacks).modbus" />
+        <None Remove="ModbusProfiles\LIVA VRFB Messwerte V3 (1 FBM, 1 Stack).modbus" />
+        <None Remove="ModbusProfiles\LIVA VRFB Messwerte V4 (5 FBM, 1 Stack).modbus" />
+        <None Remove="ModbusProfiles\LIVA VRFB Messwerte V5 (2 FBM, 16 Stacks).modbus" />
+        <None Remove="ModbusProfiles\Danfoss IC7 DC-DC Converter.modbus" />
+        <Content Include="ModbusProfiles\Danfoss IC7 DC-DC Converter.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\LIVA H2 Power Unit.modbus" />
+        <None Remove="ModbusProfiles\DaheimLader.modbus" />
+        <Content Include="ModbusProfiles\DaheimLader.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\LIVA EMS Info.modbus" />
+        <None Remove="ModbusProfiles\SMA Sunny Island 1.2.modbus" />
+        <Content Include="ModbusProfiles\SMA Sunny Island 1.2.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG604-PRO.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG604-PRO.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens SENTRON PAC4200.modbus" />
+        <Content Include="ModbusProfiles\Siemens SENTRON PAC4200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Huawei SmartLogger 3000.modbus" />
+        <Content Include="ModbusProfiles\Huawei SmartLogger 3000.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\LIVA Asset V3.modbus" />
+        <None Remove="ModbusProfiles\LIVA System V3.modbus" />
+        <None Remove="ModbusProfiles\LIVA EZA-Schnittstelle.modbus" />
+        <None Remove="ModbusProfiles\LIVA EZA Schnittstelle.modbus" />
+        <Content Update="ModbusProfiles\EZA EnTS V14.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\EZA EnTS V14.modbus" />
+        <Content Include="ModbusProfiles\EZA EnTS V14.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\emsys VPP V2.modbus" />
+        <Content Include="ModbusProfiles\emsys VPP V2.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+
+    <ItemGroup>
+        <Compile Update="Explorer.I18n.Designer.cs">
+          <DesignTime>True</DesignTime>
+          <AutoGen>True</AutoGen>
+          <DependentUpon>Explorer.I18n.resx</DependentUpon>
+        </Compile>
+    </ItemGroup>
+
+</Project>

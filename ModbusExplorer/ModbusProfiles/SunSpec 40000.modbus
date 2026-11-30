@@ -1,0 +1,12 @@
+Name: SunSpec Device Information Model
+DocumentationUrl: SunSpec_Information_Model_Reference_20240701_-1.xlsx
+Units:
+  - Id: 1
+    Name: SunSpec
+    Items:
+      - Name: SunSpec ID
+        Address: 40000
+        Function: 3
+        DataType: uint32
+        Access: RO
+        DataFormat: UTF8

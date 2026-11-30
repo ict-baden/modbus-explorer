@@ -1,0 +1,25 @@
+<!--CustomElement:text,disabled-->
+<div style="float: right; padding-right: 1em;">
+    <div class="btn-group btn-sm" role="group">
+
+        <button type="button" class="btn btn-sm btn-secondary" @click="$emit('refresh')"
+                title="Refresh Now" :disabled="disabled">
+            &nbsp;<i class="fa fa-refresh" aria-hidden="true"></i>&nbsp;
+        </button>
+
+        <button class="btn btn-sm btn-secondary dropdown-toggle" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false" :disabled="disabled"
+                title="Automatc Refresh">
+            {{text}}
+        </button>
+        <ul class="dropdown-menu">
+            <li class="dropdown-item" @click="$emit('set-refresh', 0)">Off</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 1)">1s</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 2)">2s</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 5)">5s</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 10)">10s</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 30)">30s</li>
+            <li class="dropdown-item" @click="$emit('set-refresh', 60)">1min</li>
+        </ul>
+    </div>
+</div>

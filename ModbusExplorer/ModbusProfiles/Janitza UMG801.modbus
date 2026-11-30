@@ -1,0 +1,2006 @@
+Name: Janitza UMG801
+ProductUrl: https://www.janitza.com/de-de/produkte/umg-801
+OrderNumber: UMG 801
+Units:
+  - Id: 1
+    Name: UMG 801
+    Items:
+      - Group: Basic device
+        Name: Name
+        Address: 4100
+        Function: 3
+        DataType: string
+        Size: 32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Basic device
+        Name: Firmware Version
+        Address: 4132
+        Function: 3
+        DataType: string
+        Size: 32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Basic device
+        Name: Hardware Version
+        Address: 4164
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: State
+        Address: 4168
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          unavailable: 0
+          initializing_device: 1
+          initializing_modules: 2
+          operating: 3
+          error: 4
+      - Group: Basic device
+        Name: Device Type
+        Address: 4169
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          5A: 0
+          undefined: 1
+      - Group: Basic device
+        Name: Product Number
+        Address: 4170
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: Serial Number
+        Address: 4174
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: L1 Voltage L-N (RMS)
+        Address: 19000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: L2 Voltage L-N (RMS)
+        Address: 19002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: L3 Voltage L-N (RMS)
+        Address: 19004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: L1-L2 Voltage L-L (RMS)
+        Address: 19006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: L2-L3 Voltage L-L (RMS)
+        Address: 19008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: L3-L1 Voltage L-L (RMS)
+        Address: 19010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L1 Voltage L-N (RMS)
+        Address: 8000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L2 Voltage L-N (RMS)
+        Address: 8002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L3 Voltage L-N (RMS)
+        Address: 8004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L1-L2 Voltage L-L (RMS)
+        Address: 8006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L2-L3 Voltage L-L (RMS)
+        Address: 8008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Min L3-L1 Voltage L-L (RMS)
+        Address: 8010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L1 Voltage L-N (RMS)
+        Address: 13600
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L2 Voltage L-N (RMS)
+        Address: 13602
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L3 Voltage L-N (RMS)
+        Address: 13604
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L1-L2 Voltage L-L (RMS)
+        Address: 13606
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L2-L3 Voltage L-L (RMS)
+        Address: 13608
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Max L3-L1 Voltage L-L (RMS)
+        Address: 13610
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L1 Voltage L-N (RMS)
+        Address: 5000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L2 Voltage L-N (RMS)
+        Address: 5002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L3 Voltage L-N (RMS)
+        Address: 5004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L1-L2 Voltage L-L (RMS)
+        Address: 5006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L2-L3 Voltage L-L (RMS)
+        Address: 5008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Avg L3-L1 Voltage L-L (RMS)
+        Address: 5010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device
+        Name: Frequency
+        Address: 19050
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Basic device
+        Name: Rotary field
+        Address: 19052
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          none: 0
+          right: 1
+          left: 2
+      - Group: Basic device measuring group 01
+        Name: L1 Current (RMS)
+        Address: 19012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: L2 Current (RMS)
+        Address: 19014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: L3 Current (RMS)
+        Address: 19016
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Sum Current (RMS)
+        Address: 24668
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: L1 Active Power
+        Address: 19020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: L2 Active Power
+        Address: 19022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: L3 Active Power
+        Address: 19024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Sum Active Power
+        Address: 19026
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: L1 Reactive Power
+        Address: 22248
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: L2 Reactive Power
+        Address: 22250
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: L3 Reactive Power
+        Address: 22252
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Sum Reactive Power
+        Address: 21451
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: L1 Apparent Power
+        Address: 19028
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: L2 Apparent Power
+        Address: 19030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: L3 Apparent Power
+        Address: 19032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Sum Apparent Power
+        Address: 19034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Active energy W1..W3, total
+        Address: 19060
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 01
+        Name: Active energy W1..W3, purchased, tariff 1
+        Address: 19068
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 01
+        Name: Active energy W1..W3, supplied
+        Address: 19076
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 01
+        Name: Apparent energy WS1..WS3
+        Address: 19084
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Basic device measuring group 01
+        Name: Reactive energy WQ1..WQ3, total
+        Address: 19092
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 01
+        Name: Reactive energy WQ1..WQ3, inductive
+        Address: 19100
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 01
+        Name: Reactive energy WQ1..WQ3, capacitive
+        Address: 19108
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 01
+        Name: Min L1 Current (RMS)
+        Address: 8012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Min L2 Current (RMS)
+        Address: 8014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Min L3 Current (RMS)
+        Address: 8016
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Min Sum Current (RMS)
+        Address: 8020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Min L1 Active Power
+        Address: 8022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Min L2 Active Power
+        Address: 8024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Min L3 Active Power
+        Address: 8026
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Min Sum Active Power
+        Address: 8030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Min L1 Reactive Power
+        Address: 8032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Min L2 Reactive Power
+        Address: 8034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Min L3 Reactive Power
+        Address: 8036
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Min Sum Reactive Power
+        Address: 8040
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Min L1 Apparent Power
+        Address: 8042
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Min L2 Apparent Power
+        Address: 8044
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Min L3 Apparent Power
+        Address: 8046
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Min Sum Apparent Power
+        Address: 8050
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Max L1 Current (RMS)
+        Address: 13612
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Max L2 Current (RMS)
+        Address: 13614
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Max L3 Current (RMS)
+        Address: 13616
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Max Sum Current (RMS)
+        Address: 13620
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Max L1 Active Power
+        Address: 13622
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Max L2 Active Power
+        Address: 13624
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Max L3 Active Power
+        Address: 13626
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Max Sum Active Power
+        Address: 13630
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Max L1 Reactive Power
+        Address: 13632
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Max L2 Reactive Power
+        Address: 13634
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Max L3 Reactive Power
+        Address: 13636
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Max Sum Reactive Power
+        Address: 13640
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Max L1 Apparent Power
+        Address: 13642
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Max L2 Apparent Power
+        Address: 13644
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Max L3 Apparent Power
+        Address: 13646
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Max Sum Apparent Power
+        Address: 13650
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Avg L1 Current (RMS)
+        Address: 5012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Avg L2 Current (RMS)
+        Address: 5014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Avg L3 Current (RMS)
+        Address: 5016
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Avg Sum Current (RMS)
+        Address: 5020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 01
+        Name: Avg L1 Active Power
+        Address: 5022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Avg L2 Active Power
+        Address: 5024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Avg L3 Active Power
+        Address: 5026
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Avg Sum Active Power
+        Address: 5030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 01
+        Name: Avg L1 Reactive Power
+        Address: 5032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Avg L2 Reactive Power
+        Address: 5034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Avg L3 Reactive Power
+        Address: 5036
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Avg Sum Reactive Power
+        Address: 5040
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 01
+        Name: Avg L1 Apparent Power
+        Address: 5042
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Avg L2 Apparent Power
+        Address: 5044
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Avg L3 Apparent Power
+        Address: 5046
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: Avg Sum Apparent Power
+        Address: 5050
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 01
+        Name: CosPhi IG1
+        Address: 21469
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Description: Grundschwingungsleistungsfaktor (CosPhi) Systemsumme IG1 (IG1/PF1). Nur im Modus 'System' verfügbar.
+      - Group: Basic device measuring group 02
+        Name: L1 Current (RMS)
+        Address: 19200
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: L2 Current (RMS)
+        Address: 19202
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: L3 Current (RMS)
+        Address: 19204
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Sum Current (RMS)
+        Address: 24670
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: L1 Active Power
+        Address: 19208
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: L2 Active Power
+        Address: 19210
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: L3 Active Power
+        Address: 19212
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Sum Active Power
+        Address: 19214
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: L1 Reactive Power
+        Address: 22320
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: L2 Reactive Power
+        Address: 22322
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: L3 Reactive Power
+        Address: 22324
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Sum Reactive Power
+        Address: 21453
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: L1 Apparent Power
+        Address: 19216
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: L2 Apparent Power
+        Address: 19218
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: L3 Apparent Power
+        Address: 19220
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Sum Apparent Power
+        Address: 19222
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Active energy W1..W3, total
+        Address: 19244
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 02
+        Name: Active energy W1..W3, purchased, tariff 1
+        Address: 19252
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 02
+        Name: Active energy W1..W3, supplied
+        Address: 19260
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 02
+        Name: Apparent energy WS1..WS3
+        Address: 19268
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Basic device measuring group 02
+        Name: Reactive energy WQ1..WQ3, total
+        Address: 19276
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 02
+        Name: Reactive energy WQ1..WQ3, inductive
+        Address: 19284
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 02
+        Name: Reactive energy WQ1..WQ3, capacitive
+        Address: 19292
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 02
+        Name: Min L1 Current (RMS)
+        Address: 8264
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Min L2 Current (RMS)
+        Address: 8266
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Min L3 Current (RMS)
+        Address: 8268
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Min Sum Current (RMS)
+        Address: 8272
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Min L1 Active Power
+        Address: 8274
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Min L2 Active Power
+        Address: 8276
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Min L3 Active Power
+        Address: 8278
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Min Sum Active Power
+        Address: 8282
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Min L1 Reactive Power
+        Address: 8284
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Min L2 Reactive Power
+        Address: 8286
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Min L3 Reactive Power
+        Address: 8288
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Min Sum Reactive Power
+        Address: 8292
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Min L1 Apparent Power
+        Address: 8294
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Min L2 Apparent Power
+        Address: 8296
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Min L3 Apparent Power
+        Address: 8298
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Min Sum Apparent Power
+        Address: 8302
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Max L1 Current (RMS)
+        Address: 13864
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Max L2 Current (RMS)
+        Address: 13866
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Max L3 Current (RMS)
+        Address: 13868
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Max Sum Current (RMS)
+        Address: 13872
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Max L1 Active Power
+        Address: 13874
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Max L2 Active Power
+        Address: 13876
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Max L3 Active Power
+        Address: 13878
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Max Sum Active Power
+        Address: 13882
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Max L1 Reactive Power
+        Address: 13884
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Max L2 Reactive Power
+        Address: 13886
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Max L3 Reactive Power
+        Address: 13888
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Max Sum Reactive Power
+        Address: 13892
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Max L1 Apparent Power
+        Address: 13894
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Max L2 Apparent Power
+        Address: 13896
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Max L3 Apparent Power
+        Address: 13898
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Max Sum Apparent Power
+        Address: 13902
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Avg L1 Current (RMS)
+        Address: 5132
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Avg L2 Current (RMS)
+        Address: 5134
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Avg L3 Current (RMS)
+        Address: 5136
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Avg Sum Current (RMS)
+        Address: 5140
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 02
+        Name: Avg L1 Active Power
+        Address: 5142
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Avg L2 Active Power
+        Address: 5144
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Avg L3 Active Power
+        Address: 5146
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Avg Sum Active Power
+        Address: 5150
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 02
+        Name: Avg L1 Reactive Power
+        Address: 5152
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Avg L2 Reactive Power
+        Address: 5154
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Avg L3 Reactive Power
+        Address: 5156
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Avg Sum Reactive Power
+        Address: 5160
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 02
+        Name: Avg L1 Apparent Power
+        Address: 5162
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Avg L2 Apparent Power
+        Address: 5164
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Avg L3 Apparent Power
+        Address: 5166
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: Avg Sum Apparent Power
+        Address: 5170
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 02
+        Name: CosPhi IG2
+        Address: 21471
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Description: Grundschwingungsleistungsfaktor (CosPhi) Systemsumme IG2 (IG2/PF1). Nur im Modus 'System' verfügbar.
+      - Group: Basic device measuring group 03
+        Name: L1 Current (RMS)
+        Address: 19300
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: L2 Current (RMS)
+        Address: 19302
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: L3 Current (RMS)
+        Address: 19304
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Sum Current (RMS)
+        Address: 24672
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: L1 Active Power
+        Address: 19308
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: L2 Active Power
+        Address: 19310
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: L3 Active Power
+        Address: 19312
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Sum Active Power
+        Address: 19314
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: L1 Reactive Power
+        Address: 22392
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: L2 Reactive Power
+        Address: 22394
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: L3 Reactive Power
+        Address: 22396
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Sum Reactive Power
+        Address: 21455
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: L1 Apparent Power
+        Address: 19316
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: L2 Apparent Power
+        Address: 19318
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: L3 Apparent Power
+        Address: 19320
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Sum Apparent Power
+        Address: 19322
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Active energy W1..W3, total
+        Address: 19344
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 03
+        Name: Active energy W1..W3, purchased, tariff 1
+        Address: 19352
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 03
+        Name: Active energy W1..W3, supplied
+        Address: 19360
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Basic device measuring group 03
+        Name: Apparent energy WS1..WS3
+        Address: 19368
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Basic device measuring group 03
+        Name: Reactive energy WQ1..WQ3, total
+        Address: 19376
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 03
+        Name: Reactive energy WQ1..WQ3, inductive
+        Address: 19384
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 03
+        Name: Reactive energy WQ1..WQ3, capacitive
+        Address: 19392
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Basic device measuring group 03
+        Name: Min L1 Current (RMS)
+        Address: 47000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Min L2 Current (RMS)
+        Address: 47002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Min L3 Current (RMS)
+        Address: 47004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Min Sum Current (RMS)
+        Address: 47008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Min L1 Active Power
+        Address: 47010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Min L2 Active Power
+        Address: 47012
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Min L3 Active Power
+        Address: 47014
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Min Sum Active Power
+        Address: 47018
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Min L1 Reactive Power
+        Address: 47020
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Min L2 Reactive Power
+        Address: 47022
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Min L3 Reactive Power
+        Address: 47024
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Min Sum Reactive Power
+        Address: 47028
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Min L1 Apparent Power
+        Address: 47030
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Min L2 Apparent Power
+        Address: 47032
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Min L3 Apparent Power
+        Address: 47034
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Min Sum Apparent Power
+        Address: 47038
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Max L1 Current (RMS)
+        Address: 47250
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Max L2 Current (RMS)
+        Address: 47252
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Max L3 Current (RMS)
+        Address: 47254
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Max Sum Current (RMS)
+        Address: 47258
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Max L1 Active Power
+        Address: 47260
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Max L2 Active Power
+        Address: 47262
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Max L3 Active Power
+        Address: 47264
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Max Sum Active Power
+        Address: 47268
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Max L1 Reactive Power
+        Address: 47270
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Max L2 Reactive Power
+        Address: 47272
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Max L3 Reactive Power
+        Address: 47274
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Max Sum Reactive Power
+        Address: 47278
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Max L1 Apparent Power
+        Address: 47280
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Max L2 Apparent Power
+        Address: 47282
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Max L3 Apparent Power
+        Address: 47284
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Max Sum Apparent Power
+        Address: 47288
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Avg L1 Current (RMS)
+        Address: 7652
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Avg L2 Current (RMS)
+        Address: 7654
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Avg L3 Current (RMS)
+        Address: 7656
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Avg Sum Current (RMS)
+        Address: 7660
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Basic device measuring group 03
+        Name: Avg L1 Active Power
+        Address: 7662
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Avg L2 Active Power
+        Address: 7664
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Avg L3 Active Power
+        Address: 7666
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Avg Sum Active Power
+        Address: 7670
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Basic device measuring group 03
+        Name: Avg L1 Reactive Power
+        Address: 7672
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Avg L2 Reactive Power
+        Address: 7674
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Avg L3 Reactive Power
+        Address: 7676
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Avg Sum Reactive Power
+        Address: 7680
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Basic device measuring group 03
+        Name: Avg L1 Apparent Power
+        Address: 7682
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Avg L2 Apparent Power
+        Address: 7684
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Avg L3 Apparent Power
+        Address: 7686
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: Avg Sum Apparent Power
+        Address: 7690
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Basic device measuring group 03
+        Name: CosPhi IG3
+        Address: 21473
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Description: Grundschwingungsleistungsfaktor (CosPhi) Systemsumme IG3 (IG3/PF1). Nur im Modus 'System' verfügbar.

@@ -1,0 +1,4 @@
+Name: Generic Modbus Device
+Units:
+  - Id: 1
+    Name: Default Unit

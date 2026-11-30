@@ -1,0 +1,36 @@
+Name: Siemens SENTRON PAC1200 (Basic)
+ProductUrl: https://www.sma.de/produkte/monitoring-control/data-manager-m.html
+OrderNumber: 7KTPAC1200
+DocumentationUrl: chrome-extension://oemmndcbldboiebfnladdacbdfmadadm/https://support.industry.siemens.com/cs/attachments/109483442/MAN_2514374102-04_de_de-DE.pdf
+Units:
+  - Id: 1
+    Name: Messgrößen
+    Items:
+      - Name: Wirkleistung +
+        Address: 0
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Name: Wirkleistung -
+        Address: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Name: Blindleistung +
+        Address: 4
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Name: Blindleistung -
+        Address: 6
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var

@@ -1,0 +1,89 @@
+<!--CustomElement:deviceName,unitId,unitName,unitProfile,newUnitProfiles,unitOffset,newUnitIdChanged -->
+<div class="app-dialog">
+    
+    <div class="app-dlg-caption">
+        Add New Unit to {{deviceName}}
+        <div class="app-dlg-close" @click="$emit('cancel')">
+            &nbsp;🗙&nbsp;
+        </div>
+    </div>
+    
+    <div style="margin: 2em;">
+        <table class="prop-table" style="width: 100%;">
+            <tr>
+                <td>
+                    Name
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="unitName"
+                               style="width: 30em; display: inline;"
+                               @keyup.esc="$emit('cancel')">
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    &nbsp;
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    Enter unit id to add (1..255)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Unit ID
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="unitId"
+                               style="width: 5em; display: inline;" v-select
+                               @keyup.esc="$emit('cancel')"
+                               @change="$emit('newUnitIdChanged', [unitId])">
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    OR select from one of the following known profiles
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Unit Profile
+                </td>
+                <td>
+                    <label>
+                        <select class="form-select" v-model="unitProfile"
+                                style="width: 30em; display: inline;" @keyup.esc="$emit('cancel')">
+                            <option v-for="up in newUnitProfiles" :value="up">{{up}}</option>
+                        </select>
+                    </label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Data Offset
+                </td>
+                <td>
+                    <label>
+                        <input class="form-control" v-model="unitOffset"
+                               style="width: 5em; display: inline;"
+                               @keyup.esc="$emit('cancel')">
+                    </label>
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div style="text-align: right;">
+        <button class="btn btn-primary" @click="$emit('cancel')" style="margin: 1em;">
+            &nbsp;&nbsp;Abbrechen&nbsp;&nbsp;
+        </button>
+        &nbsp;
+        <button class="btn btn-primary" @click="$emit('ok', [unitId, unitName, unitProfile])" style="margin: 1em;">
+            &nbsp;&nbsp;OK&nbsp;&nbsp;
+        </button>
+    </div>
+</div>

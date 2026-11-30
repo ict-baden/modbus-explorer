@@ -1,0 +1,242 @@
+Name: Janitza UMG800
+ProductUrl: https://www.janitza.com/de-de/produkte/umg-800
+OrderNumber: UMG 800
+Units:
+  - Id: 1
+    Name: UMG 800
+    Items:
+      - Group: Basic device
+        Name: Name
+        Id: Name
+        Address: 0
+        Function: 3
+        DataType: string
+        Size: 32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Basic device
+        Name: Firmware Version
+        Id: SoftwareVersionString
+        Address: 32
+        Function: 3
+        DataType: string
+        Size: 8
+        DataFormat: UTF8
+        Access: RO
+      - Group: Basic device
+        Name: Hardware Version
+        Id: HardwareVersion
+        Address: 40
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: State
+        Id: State
+        Address: 44
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          unavailable: 0
+          initializing_device: 1
+          initializing_modules: 2
+          operating: 3
+          error: 4
+      - Group: Basic device
+        Name: Device Type
+        Id: Kind
+        Address: 45
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: Product Number
+        Id: ProductionNumber
+        Address: 46
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device
+        Name: Serial Number
+        Id: SerialNumber
+        Address: 50
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Module 1
+        Name: Name
+        Address: 54
+        Function: 3
+        DataType: string
+        Size: 32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Module 1
+        Name: Software Version
+        Address: 86
+        Function: 3
+        DataType: string
+        Size: 8
+        DataFormat: UTF8
+        Access: RO
+      - Group: Module 1
+        Name: Hardware Version
+        Address: 94
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Module 1
+        Name: State
+        Address: 98
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          uninitialized: 0
+          initializing: 1
+          operating: 2
+          error: 3
+          missing: 4
+      - Group: Module 1
+        Name: Device Type
+        Address: 99
+        Function: 3
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Module 1
+        Name: Product Number
+        Address: 100
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Module 1
+        Name: Serial Number
+        Address: 104
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+      - Group: Module 1
+        Name: ID
+        Address: 108
+        Function: 3
+        DataType: U32
+        DataFormat: RAW
+        Access: RO
+      - Group: Basic device measurements
+        Name: Average Value L1 Voltage L-N (RMS)
+        Address: 1000
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device measurements
+        Name: Average Value L2 Voltage L-N (RMS)
+        Address: 1002
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device measurements
+        Name: Average Value L3 Voltage L-N (RMS)
+        Address: 1004
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device measurements
+        Name: Average Value L1-L2 Voltage L-L (RMS)
+        Address: 1006
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device measurements
+        Name: Average Value L2-L3 Voltage L-L (RMS)
+        Address: 1008
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Basic device measurements
+        Name: Average Value L3-L1 Voltage L-L (RMS)
+        Address: 1010
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Virtual device measurements 1
+        Name: Frequency
+        Address: 1054
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Virtual device measurements 1
+        Name: Rotary field
+        Address: 1056
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          none: 0
+          right: 1
+          left: 2
+      - Group: Virtual device measurements 1
+        Name: Active energy W1..W3, purchased, tariff 1
+        Address: 1072
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Virtual device measurements 1
+        Name: Active energy W1..W3, supplied
+        Address: 1080
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Virtual device measurements 1
+        Name: Apparent energy WS1..WS3
+        Address: 1088
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAh
+      - Group: Virtual device measurements 1
+        Name: Reactive energy WQ1..WQ3, inductive
+        Address: 1104
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Virtual device measurements 1
+        Name: Reactive energy WQ1..WQ3, capacitive
+        Address: 1112
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh

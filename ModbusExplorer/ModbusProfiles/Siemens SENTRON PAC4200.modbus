@@ -1,0 +1,343 @@
+Name: Siemens SENTRON PAC4200
+ProductUrl: https://cache.industry.siemens.com/dl/files/595/34261595/att_951630/v1/manual_pac4200_en-US_en-US.pdf
+OrderNumber: 7KM4212-0BA00-3AA0
+Version: Modbus Register Map gemäß System Manual 05/2019 (A5E02316180B-05)
+Units:
+  - Id: 1
+    Name: Main
+    Items:
+      - Group: Counters
+        Name: Universalzähler 2
+        Description: Universal counter 2.
+        Address: 371
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 0
+        Description: Pulse counter 0.
+        Address: 373
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 02
+        Description: Pulse counter 02.
+        Address: 375
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 03
+        Description: Pulse counter 03.
+        Address: 377
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 04
+        Description: Pulse counter 04.
+        Address: 379
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 05
+        Description: Pulse counter 05.
+        Address: 381
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 06
+        Description: Pulse counter 06.
+        Address: 383
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 07
+        Description: Pulse counter 07.
+        Address: 385
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 08
+        Description: Pulse counter 08.
+        Address: 387
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 09
+        Description: Pulse counter 09.
+        Address: 389
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Counters
+        Name: Impulszähler 10
+        Description: Pulse counter 10.
+        Address: 391
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Power
+        Name: Gesamt-Wirkleistung
+        Description: Summe der Wirkleistung über alle Phasen.
+        Address: 65
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Power
+        Name: Gesamt-Blindleistung (Qn)
+        Description: Summe der Blindleistung (Budeanu, Qn) über alle Phasen.
+        Address: 67
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAR
+      - Group: Power
+        Name: Gesamt-Scheinleistung
+        Description: Summe der Scheinleistung über alle Phasen.
+        Address: 63
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: PowerFactor
+        Name: Gesamt-Leistungsfaktor
+        Description: Leistungsfaktor gesamt über alle Phasen.
+        Address: 69
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Energy
+        Name: Wirkenergie Import (Tarif 1)
+        Description: Wirkenergie Import, Tarif 1 (Active Energy Import Tariff 1).
+        Address: 801
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Energy
+        Name: Wirkenergie Export (Tarif 1)
+        Description: Wirkenergie Export, Tarif 1 (Active Energy Export Tariff 1).
+        Address: 809
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Energy
+        Name: Blindenergie Import (Tarif 1)
+        Description: Blindenergie Import, Tarif 1 (Reactive Energy Import Tariff 1).
+        Address: 817
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: VARh
+      - Group: Energy
+        Name: Blindenergie Export (Tarif 1)
+        Description: Blindenergie Export, Tarif 1 (Reactive Energy Export Tariff 1).
+        Address: 825
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: VARh
+      - Group: Frequency
+        Name: Netzfrequenz
+        Description: Momentanwert der Netzfrequenz.
+        Address: 55
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Power
+        Name: Scheinleistung L1
+        Description: Momentanwert der Scheinleistung in Phase L1.
+        Address: 19
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Power
+        Name: Scheinleistung L2
+        Description: Momentanwert der Scheinleistung in Phase L2.
+        Address: 21
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Power
+        Name: Scheinleistung L3
+        Description: Momentanwert der Scheinleistung in Phase L3.
+        Address: 23
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Power
+        Name: Wirkleistung L1
+        Description: Momentanwert der Wirkleistung in Phase L1.
+        Address: 25
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Power
+        Name: Wirkleistung L2
+        Description: Momentanwert der Wirkleistung in Phase L2.
+        Address: 27
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Power
+        Name: Wirkleistung L3
+        Description: Momentanwert der Wirkleistung in Phase L3.
+        Address: 29
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Power
+        Name: Blindleistung L1 (Qn)
+        Description: Momentanwert der Blindleistung (Budeanu, Qn) in Phase L1.
+        Address: 31
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAR
+      - Group: Power
+        Name: Blindleistung L2 (Qn)
+        Description: Momentanwert der Blindleistung (Budeanu, Qn) in Phase L2.
+        Address: 33
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAR
+      - Group: Power
+        Name: Blindleistung L3 (Qn)
+        Description: Momentanwert der Blindleistung (Budeanu, Qn) in Phase L3.
+        Address: 35
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VAR
+      - Group: Voltage
+        Name: Spannung L1-N
+        Description: Momentanwert der Spannung zwischen Phase L1 und Neutralleiter.
+        Address: 1
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Voltage
+        Name: Spannung L2-N
+        Description: Momentanwert der Spannung zwischen Phase L2 und Neutralleiter.
+        Address: 3
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Voltage
+        Name: Spannung L3-N
+        Description: Momentanwert der Spannung zwischen Phase L3 und Neutralleiter.
+        Address: 5
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Current
+        Name: Strom L1
+        Description: Momentanwert des Stroms in Phase L1.
+        Address: 13
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Current
+        Name: Strom L2
+        Description: Momentanwert des Stroms in Phase L2.
+        Address: 15
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Current
+        Name: Strom L3
+        Description: Momentanwert des Stroms in Phase L3.
+        Address: 17
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: PowerFactor
+        Name: Leistungsfaktor L1
+        Description: Momentaner Leistungsfaktor (Power factor) in Phase L1.
+        Address: 37
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: PowerFactor
+        Name: Leistungsfaktor L2
+        Description: Momentaner Leistungsfaktor (Power factor) in Phase L2.
+        Address: 39
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: PowerFactor
+        Name: Leistungsfaktor L3
+        Description: Momentaner Leistungsfaktor (Power factor) in Phase L3.
+        Address: 41
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Counters
+        Name: Universalzähler
+        Description: Universal counter (Zähler 32-bit).
+        Address: 215
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO

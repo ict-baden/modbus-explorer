@@ -1,0 +1,340 @@
+Name: DaheimLader (Smart, Touch, Smart PRO, Touch PRO)
+ProductUrl: DHL Modbus Entwurf.pdf
+OrderNumber: ""
+Version: Modbus/TCP 04.11.2025
+Units:
+  - Id: 1
+    Name: EVSE
+    Items:
+      - Group: Information
+        Name: Ladezustand
+        Description: Systemstatus (Standby, Verbunden, Startbereit, Laden, Fehler, Upgrade usw.)
+        Address: 0
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Unbekannt: 0
+          Standby: 1
+          Verbunden: 2
+          Startbereit: 3
+          Laden: 4
+          Startfehler: 5
+          Ladeende: 6
+          Systemfehler: 7
+          Terminladung: 8
+          Firmware-Upgrade: 9
+          Einschalten: 10
+      - Group: Information
+        Name: Kabelstatus
+        Description: Status der Fahrzeugverbindung (abhängig von Betriebsmodus B/C).
+        Address: 2
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          NichtVerbunden: 0
+          Verbunden: 1
+      - Group: Information
+        Name: Fehlercode
+        Description: Aktueller Fehlerzustand der Ladestation.
+        Address: 4
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          KeinFehler: 0
+          CPSpannungsfehler: 11
+          NotAusGedrueckt: 12
+          Unterspannung: 13
+          Ueberspannung: 14
+          Uebertemperatur: 15
+          Zaehlerfehler: 16
+          FehlerhafteErdungOderLeckage: 17
+          Ausgangskurzschluss: 18
+          Ueberstrom: 19
+          FahrzeugLaedtNicht: 21
+          FahrzeugNichtErkannt: 22
+          RelaisKlebt: 23
+          LeckagepruefgeraetDefekt: 24
+          PEFehler: 25
+          StartFehlgeschlagen: 26
+      - Group: Messwerte
+        Name: Strom_L1
+        Description: Echtzeit-Ladestrom Phase L1.
+        Address: 6
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Messwerte
+        Name: Strom_L2
+        Description: Echtzeit-Ladestrom Phase L2.
+        Address: 8
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Messwerte
+        Name: Strom_L3
+        Description: Echtzeit-Ladestrom Phase L3.
+        Address: 10
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Messwerte
+        Name: Gesamtleistung
+        Description: Aktive Ladeleistung gesamt (32-Bit-Wert über 2 Register).
+        Address: 12
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Messwerte
+        Name: Leistung_L1
+        Description: Aktive Ladeleistung Phase L1 (32-Bit-Wert über 2 Register).
+        Address: 16
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Messwerte
+        Name: Leistung_L2
+        Description: Aktive Ladeleistung Phase L2 (32-Bit-Wert über 2 Register).
+        Address: 20
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Messwerte
+        Name: Leistung_L3
+        Description: Aktive Ladeleistung Phase L3 (32-Bit-Wert über 2 Register).
+        Address: 24
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Energie
+        Name: Zaehlerstand
+        Description: Gesamtverbrauch der Ladestation.
+        Address: 28
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Group: Konfiguration
+        Name: MaxStrom_EVSE
+        Description: Maximaler Strom der Ladestation.
+        Address: 32
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Konfiguration
+        Name: MinStrom_EVSE
+        Description: Minimaler Strom der Ladestation.
+        Address: 34
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Konfiguration
+        Name: Kabel_MaxStrom
+        Description: Maximaler zulässiger Strom des angeschlossenen Kabels.
+        Address: 36
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: A
+      - Group: Information
+        Name: Seriennummer_EVSE
+        Description: Seriennummer der Ladestation (16 Register, Kodierung herstellerspezifisch).
+        Address: 38
+        Function: 3
+        DataType: U16
+        DataFormat: UTF8
+        Access: RO
+      - Group: Authentifizierung
+        Name: KartenID
+        Description: RFID-Kartennummer, nur gültig bei Ladezustand Verbunden; wird nach ca. 20 Sekunden gelöscht (16 Register).
+        Address: 54
+        Function: 3
+        DataType: U16
+        DataFormat: UTF8
+        Access: RO
+      - Group: Energie
+        Name: Geladene_Energie
+        Description: Energie der aktuellen oder letzten Ladung.
+        Address: 72
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: kWh
+      - Group: Energie
+        Name: Startzeit
+        Description: Startzeit der aktuellen Ladung im Format hhmmss (3 Register).
+        Address: 74
+        Function: 3
+        DataType: U16
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Energie
+        Name: Ladezeit
+        Description: Dauer der Ladung in Sekunden (32-Bit-Wert).
+        Address: 78
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: s
+      - Group: Energie
+        Name: Endzeit
+        Description: Endzeit der Ladung im Format hhmmss (3 Register).
+        Address: 82
+        Function: 3
+        DataType: U16
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Konfiguration
+        Name: Ausfall_Strom
+        Description: Strombegrenzung bei Kommunikationsunterbrechung (sicherer Strom).
+        Address: 87
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: A
+      - Group: Konfiguration
+        Name: Timeout
+        Description: Timeout bei Kommunikationsunterbrechung in Sekunden (max. 65535).
+        Address: 89
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: s
+      - Group: Konfiguration
+        Name: Strombegrenzung
+        Description: Begrenzung des Ladestroms; im Ladezustand sofort wirksam, ansonsten Startwert der nächsten Ladung.
+        Address: 91
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RW
+        Unit: A
+      - Group: Konfiguration
+        Name: Lademodus
+        Description: Lademodus der Ladestation.
+        Address: 93
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          PlugAndPlay: 0
+          Authentifizierung: 1
+          Deaktiviert: 2
+      - Group: Konfiguration
+        Name: Ladebefehl
+        Description: Ladebefehl; nur aktiv im Lademodus Authentifizierung.
+        Address: 95
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          Start: 1
+          Stopp: 2
+      - Group: Konfiguration
+        Name: Echtzeit
+        Description: Datum/Uhrzeit der Ladestation im Format YYMMDDhhmmss (mehrere Register).
+        Address: 97
+        Function: 3
+        DataType: U32
+        DataFormat: DATE_TIME
+        Access: RW
+      - Group: Messwerte
+        Name: Spannung_L1
+        Description: Echtzeitspannung Phase L1.
+        Address: 109
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Messwerte
+        Name: Spannung_L2
+        Description: Echtzeitspannung Phase L2.
+        Address: 111
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Messwerte
+        Name: Spannung_L3
+        Description: Echtzeitspannung Phase L3.
+        Address: 113
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Konfiguration
+        Name: Hinweistext
+        Description: Textanzeige bei deaktivierter Ladestation (64 Register).
+        Address: 115
+        Function: 3
+        DataType: U16
+        DataFormat: UTF8
+        Access: RW
+      - Group: PRO
+        Name: Phasenstatus
+        Description: Aktueller Phasenstatus der Ladung (nur PRO-Serie).
+        Address: 184
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Einphasig: 1
+          Dreiphasig: 3
+      - Group: PRO
+        Name: Phasenwechsel_Befehl
+        Description: Befehl zum Wechsel der Phasenzahl (nur PRO-Serie).
+        Address: 186
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          WechselZu1Phase: 1
+          WechselZu3Phasen: 3
+      - Group: PRO
+        Name: Phasenwechsel_Status
+        Description: Status des Phasenwechsels (nur PRO-Serie).
+        Address: 188
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Standby: 0
+          WechselAktiv: 1
+          WechselAbgeschlossen: 2

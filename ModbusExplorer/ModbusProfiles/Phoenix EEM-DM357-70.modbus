@@ -1,0 +1,254 @@
+Name: Phoenix EEM-DM357-70
+ProductUrl: https://www.phoenixcontact.com/de-de/produkte/energiezaehler-eem-dm357-70-1219095
+OrderNumber: "1219095"
+Units:
+  - Id: 5
+    Name: Process values
+    Items:
+      - Name: Operating hours counter
+        Group: Instantaneous values
+        Address: 50512
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: h
+      - Name: Conductor voltage (N-1)
+        Group: Instantaneous values
+        Address: 4096
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Conductor voltage (N-2)
+        Group: Instantaneous values
+        Address: 4098
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Conductor voltage (N-3)
+        Group: Instantaneous values
+        Address: 4100
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Conductor voltage (1-2)
+        Group: Instantaneous values
+        Address: 4102
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Conductor voltage (2-3)
+        Group: Instantaneous values
+        Address: 4104
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Conductor voltage (3-1)
+        Group: Instantaneous values
+        Address: 4106
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: External conductor voltage system
+        Group: Instantaneous values
+        Address: 4108
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Name: Current 1
+        Group: Instantaneous values
+        Address: 4110
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Current 2
+        Group: Instantaneous values
+        Address: 4112
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Current 3
+        Group: Instantaneous values
+        Address: 4114
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Neutral conductor current
+        Group: Instantaneous values
+        Address: 4116
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: System current
+        Group: Instantaneous values
+        Address: 4118
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Name: Power factor phase 1 +/-
+        Group: Instantaneous values
+        Address: 4120
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: Power factor phase 2 +/-
+        Group: Instantaneous values
+        Address: 4122
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: Power factor phase 3 +/-
+        Group: Instantaneous values
+        Address: 4124
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: System power factor
+        Group: Instantaneous values
+        Address: 4126
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Name: Active power phase 1 +/-
+        Group: Instantaneous values
+        Address: 4128
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Active power phase 2 +/-
+        Group: Instantaneous values
+        Address: 4130
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Active power phase 3 +/-
+        Group: Instantaneous values
+        Address: 4132
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Total active power
+        Group: Instantaneous values
+        Address: 4134
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Name: Apparent power phase 1 +/-
+        Group: Instantaneous values
+        Address: 4136
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Apparent power phase 2 +/-
+        Group: Instantaneous values
+        Address: 4138
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Apparent power phase 3 +/-
+        Group: Instantaneous values
+        Address: 4140
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Total apparent power
+        Group: Instantaneous values
+        Address: 4142
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Name: Reactive power phase 1 +/-
+        Group: Instantaneous values
+        Address: 4144
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Reactive power phase 2 +/-
+        Group: Instantaneous values
+        Address: 4146
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Reactive power phase 3 +/-
+        Group: Instantaneous values
+        Address: 4148
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Total reactive power
+        Group: Instantaneous values
+        Address: 4150
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Name: Frequency
+        Group: Instantaneous values
+        Address: 4152
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Name: Phase sequence
+        Group: Instantaneous values
+        Address: 82
+        Function: 3
+        DataType: U32
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          '123 (CCW: counterclockwise)': 0
+          '132 (CW: clockwise)': 1
+          Not Available: 2

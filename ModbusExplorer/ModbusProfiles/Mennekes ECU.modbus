@@ -1,0 +1,693 @@
+Name: Mennekes ECU - AMEDIO / AMTRON
+ProductUrl: https://www.mennekes.de/emobility
+OrderNumber: Software version ≥ 5.22
+Version: "1.07"
+Units:
+  - Id: 1
+    Name: Charge-Controller
+    Items:
+      - Group: Information
+        Name: FIRMWARE_VERSION
+        Description: ECU application version number
+        Address: 100
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: OCPP_CP_STATUS
+        Address: 104
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Available: 0
+          Occupied: 1
+          Reserved: 2
+          Unavailable: 3
+          Faulted: 4
+          Preparing: 5
+          Charging: 6
+          Suspend-edEVSE: 7
+          SuspendedEV: 8
+          Finishing: 9
+      - Group: Information
+        Name: ERROR_CODES_1
+        Address: 105
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Information
+        Name: ERROR_CODES_2
+        Address: 107
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Information
+        Name: ERROR_CODES_3
+        Address: 109
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+      - Group: Information
+        Name: ERROR_CODES_4
+        Address: 111
+        Function: 3
+        DataType: U32
+        DataFormat: FLAGS
+        Access: RO
+        Values:
+          ERR_RCMB_TRIGGERED - Residual current detected via sensor: 0
+          ERR_VEHICLE_STATE_E - Vehicle signals error: 1
+          ERR_MODE3_DIODE_CHECK - Vehicle diode check failed - tamper detection: 2
+          ERR_MCB_TYPE2_TRIGGERED - MCB of type 2 socket triggered: 3
+          ERR_MCB_SCHUKO_TRIGGERED - MCB of domestic socket triggered: 4
+          ERR_RCD_TRIGGERED - RCD triggered: 5
+          ERR_CONTACTOR_WELD - Contactor welded: 6
+          ERR_BACKEND_DISCONNECTED - Backend disconnected: 7
+          ERR_ACTUATOR_LOCKING_FAILED - Plug locking failed: 8
+          ERR_ACTUATOR_LOCKING_WITHOUT_PLUG_FAILED - Locking without plug error: 9
+          ERR_ACTUATOR_STUCK - Actuator stuck cannot unlock: 10
+          ERR_ACTUATOR_DETECTION_FAILED - Actuator detection failed: 11
+          ERR_FW_UPDATE_RUN-NING - FW Update in progress: 12
+          ERR_TILT - The charge point is tilted: 13
+          ERR_WRONG_CP_PR_WIRING - CP/PR wiring issue: 14
+          ERR_TYPE2_OVER-LOAD_THR_2 - Car current overload, charging stopped: 15
+          ERR_ACTUATOR_UN-LOCKED_WHILE_CHARGING - Actuator unlocked while charging: 16
+          ERR_TILT_PREVENT_CHARGING_UNTIL_REBOOT - The charge point was tilted and it is not allowed to charge until the charge point is rebooted: 17
+          ERR_PIC24 - PIC24 error: 18
+          ERR_USB_STICK_HANDLING - USB stick handling in progress: 19
+          ERR_INCORRECT_PHASE_INSTALLATION - Incorrect phase rotation direction detected: 20
+          ERR_NO_POWER - No power on mains detected: 21
+      - Group: Information
+        Name: PROTOCOL_VERSION
+        Description: ECU Modbus protocol version number
+        Address: 120
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: VEHICLE_STATE
+        Description: Control Pilot vehicle state in decimal format
+        Address: 122
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          "0": 0
+          A: 1
+          B: 2
+          C: 3
+          D: 4
+          E: 5
+      - Group: Information
+        Name: CP_AVAILABILITY
+        Description: Read or set the Charge Point availability
+        Address: 124
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RW
+        Values:
+          unavailable: 0
+          available: 1
+      - Group: Information
+        Name: MODBUS_ADDRESS_OFFSET
+        Description: Indicates an offset for the register numbers specified in this document. This register has the value 0 by default.
+        Address: 130
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+      - Group: Information
+        Name: SAFE_CURRENT
+        Description: Max. charge current under communication failure with the Modbus Master
+        Address: 131
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Information
+        Name: COMM_TIMEOUT
+        Description: Communication timeout with Modbus Master after which the Slave will fall back to the current limit specified in the SAFE_CURRENT register
+        Address: 132
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: sec
+      - Group: Information
+        Name: OPERATOR_CURRENT_LIMIT
+        Description: Operator Current limit in Amps
+        Address: 134
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Information
+        Name: CHARGEPOINT_MODEL_1
+        Description: Identifies the model of the Charge Point as set by the manufacturer Value starting with ICC1622 -> AMEDIO, CC612 -> AMTRON Prof,  _CC -> AMTRON Charge Control
+        Address: 142
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: CHARGEPOINT_MODEL_2
+        Address: 144
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: CHARGEPOINT_MODEL_3
+        Address: 146
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: CHARGEPOINT_MODEL_4
+        Address: 148
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: CHARGEPOINT_MODEL_5
+        Address: 150
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Information
+        Name: PLUG_LOCK_STATUS
+        Description: Status of plug lock detection
+        Address: 152
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Unlocked: 0
+          Locked: 1
+      - Group: Meter Values
+        Name: METER_ENERG_L1
+        Description: Energy in Wh (phase 1) from primary meter
+        Address: 200
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Meter Values
+        Name: METER_ENERG_L2
+        Description: Energy in Wh (phase 2) from primary meter
+        Address: 202
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Meter Values
+        Name: METER_ENERG_L3
+        Description: Energy in Wh (phase 3) from primary meter
+        Address: 204
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Meter Values
+        Name: METER_POW_L1
+        Description: Power in W (phase 1) from primary meter
+        Address: 206
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Meter Values
+        Name: METER_POW_L2
+        Description: Power in W (phase 2) from primary meter
+        Address: 208
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Meter Values
+        Name: METER_POW_L3
+        Description: Power in W (phase 3) from primary meter
+        Address: 210
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Meter Values
+        Name: METER_CUR_L1
+        Description: Current in mA (phase 1) from primary meter
+        Address: 212
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: mA
+      - Group: Meter Values
+        Name: METER_CUR_L2
+        Description: Current in mA (phase 2) from primary meter
+        Address: 214
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: mA
+      - Group: Meter Values
+        Name: METER_CUR_L3
+        Description: Current in mA (phase 3) from primary meter
+        Address: 216
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: mA
+      - Group: Meter Values
+        Name: METER_TOTAL_ENERG
+        Description: Total energy in Wh from primary meter
+        Address: 218
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Meter Values
+        Name: METER_TOTAL_POW
+        Description: Total power in W from primary meter
+        Address: 220
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Meter Values
+        Name: METER_VOL_L1
+        Description: Voltage in V (phase 1) from primary meter
+        Address: 222
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Meter Values
+        Name: METER_VOL_L2
+        Description: Voltage in V (phase 2) from primary meter
+        Address: 224
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Meter Values
+        Name: METER_VOL_L3
+        Description: Voltage in V (phase 3) from primary meter
+        Address: 226
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Dynamic Load Management
+        Name: DLM_MODE
+        Description: Indicates the DLM mode configured for this device
+        Address: 600
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Disabled: 0
+          DLM Master (With inter-nal DLM-Slave): 1
+          DLM Master (Standalone): 2
+          DLM Slave (Master-Auto-Discovery): 3
+          DLM Slave (Master-Fixed-IP): 4
+      - Group: Dynamic Load Management
+        Name: DLM_EVSE_SUB_DISTRIBUTION_LIMIT_L1
+        Description: Overall current limit for DLM available for distribution to EVs
+        Address: 610
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_EVSE_SUB_DISTRIBUTION_LIMIT_L2
+        Description: Overall current limit for DLM available for distribution to EVs
+        Address: 611
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_EVSE_SUB_DISTRIBUTION_LIMIT_L3
+        Description: Overall current limit for DLM available for distribution to EVs
+        Address: 612
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OPERATOR_EVSE_SUB_DISTRIBUTION_LIMIT_L1
+        Description: Operator current limit for DLM available for distribution to EVs. The 'Operator EVSE Sub-Distribution Limit' is equal or smaller than the 'EVSE Sub-Distribution Limit'
+        Address: 613
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OPERATOR_EVSE_SUB_DISTRIBUTION_LIMIT_L2
+        Description: Operator current limit for DLM available for distribution to EVs. The 'Operator EVSE Sub-Distribution Limit' is equal or smaller than the 'EVSE Sub-Distribution Limit'
+        Address: 614
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OPERATOR_EVSE_SUB_DISTRIBUTION_LIMIT_L3
+        Description: Operator current limit for DLM available for distribution to EVs. The 'Operator EVSE Sub-Distribution Limit' is equal or smaller than the 'EVSE Sub-Distribution Limit'
+        Address: 615
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_EXTERNAL_ME-TER_SUPPORT
+        Description: If enabled, an external, secondary meter allows to also consider the power consump-tion of additional load. The power available for charging EVs will be adjusted accordingly. Please make sure, 'Meter configuration (Second)' is configured, preferably to a 3-phase, phase aware meter
+        Address: 620
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          disabled: 0
+          enabled: 1
+      - Group: Dynamic Load Management
+        Name: DLM_NUM_SLAVES_CONNECTED
+        Description: The number of DLM Slaves connected to this Master device
+        Address: 621
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_APPLIED_L1
+        Description: Overall Current the DLM Master is currently applying (sum of current distributed among the slaves)
+        Address: 630
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_APPLIED_L2
+        Description: Overall Current the DLM Master is currently applying (sum of current distributed among the slaves)
+        Address: 631
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_APPLIED_L3
+        Description: Overall Current the DLM Master is currently applying (sum of current distributed among the slaves)
+        Address: 632
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_AVAILABLE_L1
+        Description: Overall Current the DLM Master has available to distribute among the slaves
+        Address: 633
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_AVAILABLE_L2
+        Description: Overall Current the DLM Master has available to distribute among the slaves
+        Address: 634
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Dynamic Load Management
+        Name: DLM_OVERALL_CURRENT_AVAILABLE_L3
+        Description: Overall Current the DLM Master has available to distribute among the slaves
+        Address: 635
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Charge Process
+        Name: REQ_ENERGY_15118
+        Description: EV Required Energy – 15118 only
+        Address: 700
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+      - Group: Charge Process
+        Name: SCHED_DEP_TIME_15118
+        Description: Scheduled departure time (format is `hhmmss` in big-endian packed BCD with left zero padding) – 15118 only
+        Address: 701
+        Function: 3
+        DataType: BCD32
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Charge Process
+        Name: SCHED_DEP_DATE_15118
+        Description: Scheduled departure time (format is `ddmmyy` in big-endian packed BCD with left zero padding) – 15118 only
+        Address: 703
+        Function: 3
+        DataType: BCD32
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Charge Process
+        Name: CHARGED_ENERGY
+        Description: Sum of charged energy for the current session (Wh). The amount of charged energy will stay at its maximum until the next session is started
+        Address: 705
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Charge Process
+        Name: SIGNALED_CURRENT
+        Description: The maximum current that’s being signalled to the EV for charging
+        Address: 706
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Charge Process
+        Name: START_TIME
+        Description: Format is the same as in SCHED_DEP_TIME_15118
+        Address: 707
+        Function: 3
+        DataType: BCD32
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Charge Process
+        Name: CHARGE_DURATION
+        Description: Duration of the charging process in seconds
+        Address: 709
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: sec
+      - Group: Charge Process
+        Name: END_TIME
+        Description: Format is the same as in SCHED_DEP_TIME_15118
+        Address: 707
+        Function: 3
+        DataType: BCD32
+        DataFormat: TIME_DE
+        Access: RO
+      - Group: Charge Process
+        Name: MINIMUM_CUR_LIMIT
+        Description: Minimum current limit for charging
+        Address: 712
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Charge Process
+        Name: REQ_ENERGY_15118
+        Description: EV Required Energy – 15118 only
+        Address: 713
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Charge Process
+        Name: MAX_CUR_EV
+        Description: This is the maximum current with which the EV can charge. It may come from the cable's PR value in analog vehicles, or from the maximum reported by the vehicle via 15118, whichever is lower
+        Address: 715
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Charge Process
+        Name: CHARGED_ENERGY
+        Description: Sum of charged energy for the current session (Wh). The amount of charged energy will stay at its maximum until the next session is started. Identical as register 705, except that it allows for larger (32-bit) value
+        Address: 716
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Charge Process
+        Name: CHARGE_DURATION
+        Description: Duration of the charging process in seconds. Identical as register 709, except that it allows for a larger (32-Bit) value
+        Address: 718
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: sec
+      - Group: Charge Process
+        Name: IDTAG_1
+        Description: OCPP IdTag. This is a non-null terminated string with a max. length of 20 bytes, represented here in five 32-bit registers (or ten consecutive 16-bit regs.). The string is padded with blank-space characters on the left, or completely filled with blank-space characters when no IdTag is present.
+        Address: 720
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: IDTAG_2
+        Description: OCPP IdTag. This is a non-null terminated string with a max. length of 20 bytes, represented here in five 32-bit registers (or ten consecutive 16-bit regs.). The string is padded with blank-space characters on the left, or completely filled with blank-space characters when no IdTag is present.
+        Address: 722
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: IDTAG_3
+        Description: OCPP IdTag. This is a non-null terminated string with a max. length of 20 bytes, represented here in five 32-bit registers (or ten consecutive 16-bit regs.). The string is padded with blank-space characters on the left, or completely filled with blank-space characters when no IdTag is present.
+        Address: 724
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: IDTAG_4
+        Description: OCPP IdTag. This is a non-null terminated string with a max. length of 20 bytes, represented here in five 32-bit registers (or ten consecutive 16-bit regs.). The string is padded with blank-space characters on the left, or completely filled with blank-space characters when no IdTag is present.
+        Address: 726
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: IDTAG_5
+        Description: OCPP IdTag. This is a non-null terminated string with a max. length of 20 bytes, represented here in five 32-bit registers (or ten consecutive 16-bit regs.). The string is padded with blank-space characters on the left, or completely filled with blank-space characters when no IdTag is present.
+        Address: 728
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: EVCCID_15118_1
+        Description: ASCII representation of Hex. Values corresponding to the EVCCID. The EVCCID value is 6 bytes, so the ASCII Hex. representation of it has a length of exactly 12 bytes. This is a non-null terminated string. Values are all zero when no vehicle is connected, or when the vehicle is not a 15118-capable smart vehicle.
+        Address: 741
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: EVCCID_15118_2
+        Description: ASCII representation of Hex. Values corresponding to the EVCCID. The EVCCID value is 6 bytes, so the ASCII Hex. representation of it has a length of exactly 12 bytes. This is a non-null terminated string. Values are all zero when no vehicle is connected, or when the vehicle is not a 15118-capable smart vehicle.
+        Address: 743
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: EVCCID_15118_3
+        Description: ASCII representation of Hex. Values corresponding to the EVCCID. The EVCCID value is 6 bytes, so the ASCII Hex. representation of it has a length of exactly 12 bytes. This is a non-null terminated string. Values are all zero when no vehicle is connected, or when the vehicle is not a 15118-capable smart vehicle.
+        Address: 745
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: RO
+      - Group: Charge Process
+        Name: HEMS_CURRENT_LIMIT
+        Description: Current limit of the HEMS module in Amps. This register is intended to be modified by an Energy Manager. If the charge session shall be paused, the register needs to be set to “0”; Default value changed from 6 to 32
+        Address: 1000
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RW
+        Unit: A
+      - Group: Authorization with IDTag
+        Name: WRITE_IDTAG_1
+        Description: Same format as registers 720-729. If the IdTag string is fewer than 20 characters, it must be padded on the left (the lowermost registers) with blank-space ASCII characters.
+        Address: 1110
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: WO
+      - Group: Authorization with IDTag
+        Name: WRITE_IDTAG_2
+        Description: Same format as registers 720-729. If the IdTag string is fewer than 20 characters, it must be padded on the left (the lowermost registers) with blank-space ASCII characters.
+        Address: 1112
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: WO
+      - Group: Authorization with IDTag
+        Name: WRITE_IDTAG_3
+        Description: Same format as registers 720-729. If the IdTag string is fewer than 20 characters, it must be padded on the left (the lowermost registers) with blank-space ASCII characters.
+        Address: 1114
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: WO
+      - Group: Authorization with IDTag
+        Name: WRITE_IDTAG_4
+        Description: Same format as registers 720-729. If the IdTag string is fewer than 20 characters, it must be padded on the left (the lowermost registers) with blank-space ASCII characters.
+        Address: 1116
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: WO
+      - Group: Authorization with IDTag
+        Name: WRITE_IDTAG_5
+        Description: Same format as registers 720-729. If the IdTag string is fewer than 20 characters, it must be padded on the left (the lowermost registers) with blank-space ASCII characters.
+        Address: 1118
+        Function: 3
+        DataType: U32
+        DataFormat: UTF8
+        Access: WO
