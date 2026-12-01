@@ -1,114 +1,234 @@
+/* ModbusExplorer – appearance.
+   Dark by default, light when the system is set to light (prefers-color-scheme).
+   Colours live in the --mx-* variables; the older variable names below are kept
+   so that existing references (e.g. var(--accent-color)) keep working.
+   Amber is reserved for the main action, the selection and writable values. */
 
 :root {
-    --nav-background: #797989;
-    --content-background: #2F4F58;
-    --text-color: silver;
-    --accent-color: #FCC000;
-    --accent-color-hover: #FFE020;
-    --accent-color-025: rgba(254, 189, 28, 0.25);
-    --accent-color-010: rgba(254, 189, 28, 0.10);
-    --accent-color2: #F49500;
-    --accent-color3: #03A239;
-    --accent-color-text: #1192CF;
-    --dlg-background: gray;
+    color-scheme: dark light;
+
+    --mx-bg: #14292a;
+    --mx-surface: #1a3233;
+    --mx-surface-2: #213c3d;
+    --mx-inset: #0f2122;
+    --mx-line: rgb(255 255 255 / 0.11);
+    --mx-line-strong: rgb(255 255 255 / 0.22);
+    --mx-ink: #eaf1ef;
+    --mx-ink-2: #b4c5c2;
+    --mx-ink-3: #8097a0;
+    --mx-amber: #fcc000;
+    --mx-amber-hover: #ffd23d;
+    --mx-amber-active: #e6af00;
+    --mx-amber-ink: #fcc000;
+    --mx-on-amber: #14211f;
+    --mx-select: rgb(252 192 0 / 0.13);
+    --mx-warn: #ffb020;
+    --mx-nav: #0e1f20;
+    --mx-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mx-mono: "SF Mono", SFMono-Regular, Menlo, "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace;
+
+    /* names used by earlier versions of this file */
+    --nav-background: var(--mx-nav);
+    --content-background: var(--mx-bg);
+    --text-color: var(--mx-ink-2);
+    --accent-color: var(--mx-amber);
+    --accent-color-hover: var(--mx-amber-hover);
+    --accent-color-025: rgb(252 192 0 / 0.25);
+    --accent-color-010: rgb(252 192 0 / 0.10);
+    --accent-color2: #f49500;
+    --accent-color3: #03a239;
+    --accent-color-text: #1192cf;
+    --dlg-background: var(--mx-surface);
 }
 
+@media (prefers-color-scheme: light) {
+    :root {
+        --mx-bg: #eef2f1;
+        --mx-surface: #ffffff;
+        --mx-surface-2: #f4f7f6;
+        --mx-inset: #ffffff;
+        --mx-line: rgb(20 33 31 / 0.13);
+        --mx-line-strong: rgb(20 33 31 / 0.3);
+        --mx-ink: #14211f;
+        --mx-ink-2: #3c4f4c;
+        --mx-ink-3: #64777a;
+        --mx-amber-ink: #8a5a00;
+        --mx-select: rgb(252 192 0 / 0.22);
+        --mx-warn: #a15c00;
+        --mx-nav: #2f4f4f;
+    }
+}
+
+/* ---------- Base ---------- */
+
 html, body {
-    color: var(--text-color);
-    accent-color: var(--accent-color);
-    background-color: var(--content-background);
+    color: var(--mx-ink-2);
+    accent-color: var(--mx-amber);
+    background-color: var(--mx-bg);
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
     height: 100%;
     overflow: hidden;
     cursor: default;
     user-select: none;
 }
 
-h1, h2, h3, h4 {
-    color: var(--accent-color);
-}
+h1, h2, h3, h4 { color: var(--mx-ink); }
+h4 { font-size: 1.3rem; font-weight: 650; letter-spacing: -0.005em; margin-bottom: 0.3rem; }
+hr { border-color: var(--mx-line); opacity: 1; margin: 0.9rem 0 0.4rem; }
+a { color: var(--mx-amber-ink); }
 
-p {
-    display: flex;
-}
+p { display: flex; }
+#app > p { margin: 1rem 1.25rem; }
 
-#app p {
-    margin: 1em;
-}
-
-div:focus{
-    outline: none !important;
-}
+div:focus { outline: none !important; }
 
 pre {
-    background-color: var(--dlg-background);
+    background: var(--mx-inset);
+    color: var(--mx-ink-2);
+    border: 1px solid var(--mx-line);
+    border-radius: 4px;
     width: 50%;
 }
 
-.form-check-input {
-    border-color: transparent;
-}
-.form-check-input:checked {
-    border-color: var(--accent-color2);
-    background-color: var(--accent-color);
-}
-.form-check-input:focus {
-    border-color: var(--accent-color2);
-    outline: 0;
-    box-shadow: 0 0 0 0.25rem var(--accent-color-025);
-}
+/* ---------- Header bar (navbar comes from Stonehenge) ---------- */
 
-.st-drop-edit:focus-within {
-    outline: 0;
-    box-shadow: 0 0 0 0.25rem var(--accent-color-025);
-    border-radius: var(--bs-border-radius);
-}
-.st-drop-edit .form-control:focus {
-    box-shadow: none;
-}
-
-.form-switch .form-check-input {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 254, 189, 28, 1 %29'/%3e%3c/svg%3e");
-}
-.form-switch .form-check-input:focus {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 254, 189, 28, 1 %29'/%3e%3c/svg%3e");
-}
-.form-switch .form-check-input:checked {
-    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 191, 114, 0, 1 %29'/%3e%3c/svg%3e");
-}
-
+#st-nav.navbar,
 .bg-info {
-    background-color: var(--nav-background) !important;
+    background: var(--mx-nav) !important;
 }
-
-.navbar-brand {
-    background: url("/images/modbus-logo.svg");
-    background-size: 120px;
-    max-width: 120px;
-    margin-top: -4px;
+#st-nav.navbar {
+    padding: 0 1.25rem;
+    min-height: 3.25rem;
+    border-bottom: 1px solid var(--mx-line);
+    gap: 1.5rem;
+}
+#st-nav .navbar-brand {
+    background: #fff url("/images/modbus-logo.svg") no-repeat center / 86px auto;
+    width: 108px;
+    max-width: none;
+    height: 2rem;
+    margin: 0;
+    padding: 0;
+    border-radius: 4px;
     color: transparent !important;
-    font-weight: bold;
+}
+#st-nav .navbar-nav { gap: 0.25rem; }
+#st-nav .nav-link {
+    color: rgb(255 255 255 / 0.72) !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.95rem 0.8rem;
+    border-bottom: 2px solid transparent;
+    text-shadow: none !important;
+}
+#st-nav .nav-link:hover { color: #fff !important; }
+#st-nav .nav-link.router-link-active {
+    color: #fff !important;
+    border-bottom-color: var(--mx-amber);
+}
+/* the first route is an empty link to #/explorer */
+#st-nav .nav-item:first-child { display: none; }
+
+/* "A product of ICT Baden" – added by scripts/product-of.js */
+.mx-product-of {
+    margin-left: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    height: 2.1rem;
+    padding: 0 0.2rem 0 0.8rem;
+    border: 1px solid rgb(255 255 255 / 0.2);
+    border-radius: 4px;
+    background: rgb(0 0 0 / 0.22);
+    color: rgb(255 255 255 / 0.78) !important;
+    font: 600 0.66rem var(--mx-mono);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.mx-product-of:hover { border-color: rgb(255 255 255 / 0.45); color: #fff !important; }
+.mx-product-of img { height: 1.65rem; width: auto; display: block; }
+
+/* ---------- Buttons ---------- */
+
+.btn { font-weight: 600; border-radius: 5px; box-shadow: none !important; }
+.btn-sm { padding: 0.36rem 0.75rem; font-size: 0.87rem; }
+.btn i { opacity: 0.8; }
+
+.btn-secondary,
+.btn-primary {
+    --bs-btn-bg: transparent;
+    --bs-btn-color: var(--mx-ink);
+    --bs-btn-border-color: var(--mx-line-strong);
+    --bs-btn-hover-bg: var(--mx-surface-2);
+    --bs-btn-hover-color: var(--mx-ink);
+    --bs-btn-hover-border-color: var(--mx-line-strong);
+    --bs-btn-active-bg: var(--mx-surface-2);
+    --bs-btn-active-color: var(--mx-ink);
+    --bs-btn-active-border-color: var(--mx-ink-3);
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-color: var(--mx-ink-3);
+    --bs-btn-disabled-border-color: var(--mx-line);
+    --bs-btn-disabled-opacity: 0.7;
+}
+.btn-primary { min-width: 6.5rem; }
+
+/* main action: filled amber */
+.mx-primary,
+.app-dialog .btn-primary:last-of-type {
+    --bs-btn-bg: var(--mx-amber);
+    --bs-btn-color: var(--mx-on-amber);
+    --bs-btn-border-color: var(--mx-amber);
+    --bs-btn-hover-bg: var(--mx-amber-hover);
+    --bs-btn-hover-color: var(--mx-on-amber);
+    --bs-btn-hover-border-color: var(--mx-amber-hover);
+    --bs-btn-active-bg: var(--mx-amber-active);
+    --bs-btn-active-color: var(--mx-on-amber);
+    --bs-btn-active-border-color: var(--mx-amber-active);
+}
+.mx-primary i { opacity: 1; }
+
+.dropdown-menu {
+    --bs-dropdown-bg: var(--mx-surface-2);
+    --bs-dropdown-color: var(--mx-ink);
+    --bs-dropdown-border-color: var(--mx-line-strong);
+    --bs-dropdown-link-color: var(--mx-ink);
+    --bs-dropdown-link-hover-bg: var(--mx-select);
+    --bs-dropdown-link-hover-color: var(--mx-ink);
+    font-size: 0.9rem;
 }
 
-.nav-link {
-    color: black !important;
-    font-size: 130%;
-}
-.router-link-active {
-    color: var(--accent-color) !important;
-    font-weight: bold;
-}
-.nav-link:hover {
-    color: var(--accent-color-hover) !important;
-    text-shadow: 0 0 .2em var(--accent-color-hover);
-}
+/* ---------- Panes: device tree and data ---------- */
 
-.tree-expand {
-    color: var(--accent-color);
+.mx-pane {
+    border: 1px solid var(--mx-line) !important;
+    border-radius: 6px;
+    background: var(--mx-surface);
 }
-.tree-selected {
-    color: var(--accent-color);
-    background-color: dimgray;
+.mx-tree { padding: 0.75rem !important; }
+.mx-data { padding: 1.1rem 1.4rem 0.5rem !important; }
+.st-splitter-col { background: transparent !important; }
+
+/* tree */
+.mx-tree ul li > div {
+    padding: 0.28rem 0.5rem;
+    border-radius: 4px;
+    border-left: 3px solid transparent;
+    color: var(--mx-ink-2);
 }
+.mx-tree ul li > div:hover { background: var(--mx-surface-2); }
+.tree-expand { color: var(--mx-ink-3); }
+.tree-selected,
+.item-selected {
+    background: var(--mx-select) !important;
+    color: var(--mx-ink) !important;
+    border-left-color: var(--mx-amber) !important;
+    font-weight: 600;
+}
+.tree-selected .fa-solid,
+.tree-selected .fab { color: var(--mx-amber-ink); }
 
 .modbus-star {
     width: 1.5em;
@@ -116,75 +236,185 @@ pre {
     background-image: url('/images/modbus-star.svg');
     background-repeat: no-repeat;
     background-position-y: center;
-}}
-
-.item-selected {
-    color: white;
-    background-color: dimgray;
 }
 
-.value_nan {
-    color: gray;
+/* timestamp above the register table */
+.mx-stamp { font: 500 0.82rem var(--mx-mono); color: var(--mx-ink-3); }
+
+/* ---------- Register table ---------- */
+
+.mx-registers th {
+    font-size: 0.72rem;
+    font-weight: 650;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--mx-ink-3);
+    padding: 0.55rem 0.9rem 0.55rem 0;
+    border-bottom: 1px solid var(--mx-line-strong);
+    position: sticky;
+    top: 0;
+    background: var(--mx-surface);
+    z-index: 1;
 }
-
-
-.app-dialog {
-    color: darkslategray;
-    background-color: silver;
+.mx-registers td {
+    padding: 0.3rem 0.9rem 0.3rem 0;
+    border-bottom: 1px solid var(--mx-line);
 }
+.mx-registers tr { vertical-align: middle !important; }
+.mx-registers tr:hover td { background: var(--mx-surface-2); }
+.mx-registers tr:has(.drop-flags > input:checked) { vertical-align: top !important; }
 
-.app-dlg-caption {
-    color: silver;
-    background-color: darkslategray;
+.mx-registers .c-name { color: var(--mx-ink); }
+.mx-registers .c-fn,
+.mx-registers .c-addr,
+.mx-registers .c-access,
+.mx-registers .c-type,
+.mx-registers .c-format { font: 500 0.85rem var(--mx-mono); color: var(--mx-ink-3); }
+.mx-registers .c-addr { color: var(--mx-ink-2); }
+.mx-registers .c-access.is-rw { color: var(--mx-amber-ink); font-weight: 700; }
+.mx-registers .c-value {
+    font: 600 0.88rem var(--mx-mono);
+    color: var(--mx-ink);
+    font-variant-numeric: tabular-nums;
 }
+.mx-registers .c-value span { color: var(--mx-ink-3); font-weight: 500; }
 
-
-.hi-lite {
-    color: var(--accent-color);
+/* value inputs and SET */
+.mx-registers .c-value label > input:not([type]),
+.mx-registers .c-value select {
+    background-color: var(--mx-inset);
+    color: var(--mx-ink);
+    border: 1px solid var(--mx-line-strong);
+    border-radius: 4px;
+    padding: 0.16rem 0.5rem;
+    font: 600 0.88rem var(--mx-mono);
 }
-
-.st-drop-edit:focus-within {
+.mx-registers .c-value label > input:not([type]) { width: 9.5rem; }
+.mx-registers .c-value label > input:focus,
+.mx-registers .c-value select:focus {
+    border-color: var(--mx-amber);
+    box-shadow: 0 0 0 2px var(--mx-select);
     outline: 0;
-    box-shadow: 0 0 0 0.25rem var(--accent-color);
-    border-radius: var(--bs-border-radius);
 }
-.st-drop-edit .form-control:focus {
+.mx-set {
+    padding: 0.28rem 0.6rem !important;
+    font: 700 0.72rem var(--mx-sans) !important;
+    letter-spacing: 0.06em;
+    line-height: 1 !important;
+    margin-top: 0 !important;
+    --bs-btn-hover-bg: var(--mx-amber);
+    --bs-btn-hover-color: var(--mx-on-amber);
+    --bs-btn-hover-border-color: var(--mx-amber);
+}
+
+.value_nan { color: var(--mx-ink-3); }
+.hi-lite { color: var(--mx-amber-ink); font-weight: 800; }
+
+/* ---------- Bit flags ---------- */
+
+.drop-flags input[type=checkbox] { display: none; }
+.drop-flags input[type=checkbox] ~ ul { display: none; }
+.drop-flags input[type=checkbox]:checked ~ ul { display: block; }
+.drop-flags > span { letter-spacing: -0.02em; }
+.drop-flags label { color: var(--mx-ink-3); }
+.drop-flags ul {
+    border: 1px solid var(--mx-line-strong) !important;
+    border-radius: 4px;
+    background: var(--mx-surface-2);
+    margin: 0.4rem 0 0;
+    padding: 0.5rem 0.9rem !important;
+    font: 500 0.85rem var(--mx-sans);
+    color: var(--mx-ink-2);
+}
+.drop-flags ul label { color: var(--mx-ink-2); }
+
+/* ---------- Form controls ---------- */
+
+input[type="checkbox"] { accent-color: var(--mx-amber); }
+
+.form-control,
+.form-select {
+    background-color: var(--mx-inset);
+    color: var(--mx-ink);
+    border: 1px solid var(--mx-line-strong);
+    border-radius: 4px;
+    padding: 0.4rem 0.65rem;
+    font: 500 0.95rem var(--mx-sans);
     box-shadow: none;
 }
-.st-drop-edit .btn {
-    background-color: var(--accent-color);
-    color: black;
-    border-color: transparent;
-}
-.st-drop-edit-item:hover {
-    background-color: var(--accent-color);
-}
-
-.form-control:focus, .form-select:focus {
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--mx-amber) !important;
+    box-shadow: 0 0 0 2px var(--mx-select) !important;
     outline: 0;
-    box-shadow: 0 0 0 0.25rem var(--accent-color);
-    border-radius: var(--bs-border-radius);
+    background-color: var(--mx-inset);
+    color: var(--mx-ink);
 }
 
-
-.drop-flags input[type=checkbox] {
-    display: none;
+.form-check-input { border-color: transparent; }
+.form-check-input:checked {
+    border-color: var(--accent-color2);
+    background-color: var(--mx-amber);
+}
+.form-check-input:focus {
+    border-color: var(--accent-color2);
+    outline: 0;
+    box-shadow: 0 0 0 0.25rem var(--accent-color-025);
+}
+.form-switch .form-check-input,
+.form-switch .form-check-input:focus {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 254, 189, 28, 1 %29'/%3e%3c/svg%3e");
+}
+.form-switch .form-check-input:checked {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='rgba%28 191, 114, 0, 1 %29'/%3e%3c/svg%3e");
 }
 
-.drop-flags input[type=checkbox] ~ ul {
-    display: none
+/* editable drop-down (Stonehenge) */
+.st-drop-edit:focus-within { outline: 0; box-shadow: none; border-radius: var(--bs-border-radius); }
+.st-drop-edit .form-control:focus { box-shadow: none; }
+.st-drop-edit .btn,
+.prop-table .btn-group > label.btn {
+    background: var(--mx-surface-2);
+    color: var(--mx-ink);
+    border: 1px solid var(--mx-line-strong);
+    border-left: 0;
+    border-radius: 0 4px 4px 0;
+    display: flex;
+    align-items: center;
+}
+.st-drop-edit-item:hover { background-color: var(--mx-select); }
+
+/* ---------- Dialogs ---------- */
+
+.app-dialog {
+    background: var(--mx-surface);
+    color: var(--mx-ink-2);
+    border: 1px solid var(--mx-line-strong);
+    border-radius: 8px;
+    box-shadow: 0 18px 50px rgb(0 0 0 / 0.35);
+    overflow: hidden !important;
+}
+.app-dlg-caption {
+    background: var(--mx-surface);
+    color: var(--mx-ink);
+    font-weight: 650;
+    font-size: 1.05rem;
+    border-bottom: 1px solid var(--mx-line);
 }
 
-.drop-flags input[type=checkbox]:checked ~ ul {
-    display: block
-}
-
-.prop-table tr th,td {
+.prop-table tr th,
+.prop-table td {
     white-space: nowrap !important;
     font-weight: normal;
-    padding: 0.25em;
+    padding: 0.3rem 0.5rem;
 }
-.prop-table tr th,td label {
-    align-items: baseline;
-}
+.prop-table td label { align-items: baseline; }
+.prop-table .btn-group { align-items: stretch; width: 30em !important; }
+.prop-table .btn-group > label:first-child > .form-control { border-radius: 4px 0 0 4px; height: 100%; }
+.prop-table td > label > .form-control,
+.prop-table td > label > .form-select { width: 30em !important; }
 
+/* ---------- About ---------- */
+
+/* language flags sit left of the "A product of" badge */
+.mx-lang { right: 14.5rem !important; top: 0.8rem !important; }

@@ -39,6 +39,10 @@
         <EmbeddedResource Include="app\images\modbus-logo.svg" />
         <None Remove="app\images\modbus-star.svg" />
         <EmbeddedResource Include="app\images\modbus-star.svg" />
+        <None Remove="app\images\ict-baden-logo.svg" />
+        <EmbeddedResource Include="app\images\ict-baden-logo.svg" />
+        <None Remove="app\scripts\product-of.js" />
+        <EmbeddedResource Include="app\scripts\product-of.js" />
         <None Remove="app\favicon.ico" />
         <EmbeddedResource Include="app\favicon.ico" />
         <None Remove="ViewModels\AvailableFormats.txt" />
