@@ -44,26 +44,17 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/registers-dark.png">
-        <img alt="Explorer view: a client connected to a MeanWell DRS-480-24 over TCP, with every register listed by name, function code, address, access, type, format and value – input voltage 230.4 V, output voltage 28.12 V, output current 12.46 A, temperature 41.5 °C – and writable registers with an input field and SET button." src="docs/assets/screenshots/registers-light.png" width="290">
-      </picture>
+      <img alt="Explorer view: a client connected to a MeanWell DRS-480-24 over TCP, with every register listed by name, function code, address, access, type, format and value – input voltage 230.4 V, output voltage 28.12 V, output current 12.46 A, temperature 41.5 °C – and writable registers with an input field and SET button." src="docs/assets/screenshots/registers-dark.png" width="290">
       <br><b>Every register, readable</b><br>
       Name, function code, address, access, type, format and the scaled value with its unit. Writable registers get an input field and <b>SET</b>; bit fields open as a list of flags.
     </td>
     <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/add-device-dark.png">
-        <img alt="Add New Device dialog: name, type TCP, IP address 127.0.0.1, port 1502, profile MeanWell DRS-480-24, offset 0, and the button Identify Device." src="docs/assets/screenshots/add-device-light.png" width="290">
-      </picture>
+      <img alt="Add New Device dialog: name, type TCP, IP address 127.0.0.1, port 1502, profile MeanWell DRS-480-24, offset 0, and the button Identify Device." src="docs/assets/screenshots/add-device-dark.png" width="290">
       <br><b>Connect in one dialog</b><br>
       TCP, UDP or a serial port, address, port and the profile of the device. <i>Identify Device</i> asks the device what it is.
     </td>
     <td width="33%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/assets/screenshots/server-dark.png">
-        <img alt="Server view: Modbus Explorer itself acts as a MeanWell DRS-480-24 on 127.0.0.1, with input fields for the values it serves." src="docs/assets/screenshots/server-light.png" width="290">
-      </picture>
+      <img alt="Server view: Modbus Explorer itself acts as a MeanWell DRS-480-24 on 127.0.0.1, with input fields for the values it serves." src="docs/assets/screenshots/server-dark.png" width="290">
       <br><b>Be the device yourself</b><br>
       <i>New Server</i> starts a Modbus server with any profile – to test a control system before the real device is on site.
     </td>
@@ -83,7 +74,7 @@
   </tr>
   <tr>
     <td valign="top"><b>REST API</b><br>Read and write values from other programs over HTTP, with an OpenAPI description (<a href="#rest-api">below</a>)</td>
-    <td valign="top"><b>Light and dark</b><br>The interface follows the light or dark setting of the system</td>
+    <td valign="top"><b>Command line</b><br><code>ModbusExplorer "Local Test Device"</code> opens a saved device right away</td>
   </tr>
 </table>
 

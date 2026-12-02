@@ -1,11 +1,11 @@
 /* ModbusExplorer – appearance.
-   Dark by default, light when the system is set to light (prefers-color-scheme).
+   Dark theme only, independent of the system setting.
    Colours live in the --mx-* variables; the older variable names below are kept
    so that existing references (e.g. var(--accent-color)) keep working.
    Amber is reserved for the main action, the selection and writable values. */
 
 :root {
-    color-scheme: dark light;
+    color-scheme: dark;
 
     --mx-bg: #14292a;
     --mx-surface: #1a3233;
@@ -41,23 +41,6 @@
     --dlg-background: var(--mx-surface);
 }
 
-@media (prefers-color-scheme: light) {
-    :root {
-        --mx-bg: #eef2f1;
-        --mx-surface: #ffffff;
-        --mx-surface-2: #f4f7f6;
-        --mx-inset: #ffffff;
-        --mx-line: rgb(20 33 31 / 0.13);
-        --mx-line-strong: rgb(20 33 31 / 0.3);
-        --mx-ink: #14211f;
-        --mx-ink-2: #3c4f4c;
-        --mx-ink-3: #64777a;
-        --mx-amber-ink: #8a5a00;
-        --mx-select: rgb(252 192 0 / 0.22);
-        --mx-warn: #a15c00;
-        --mx-nav: #2f4f4f;
-    }
-}
 
 /* ---------- Base ---------- */
 
