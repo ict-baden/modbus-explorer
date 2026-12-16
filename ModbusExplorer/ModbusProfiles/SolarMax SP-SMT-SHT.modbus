@@ -1,0 +1,212 @@
+Name: SolarMax SP / SMT / SHT
+ProductUrl: Modbus-Adressen.pdf
+Version: "05.07.2024"
+Units:
+  - Id: 1
+    Name: Wechselrichter
+    Items:
+      - Group: Status
+        Name: Inverter Mode
+        Address: 4125
+        Function: 3
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          Initial Mode: 0
+          Standby: 1
+          OnGrid: 3
+          Error: 5
+          Shutdown: 9
+      - Group: Total
+        Name: Active Power
+        Address: 4151
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Total
+        Name: Reactive Power
+        Address: 4153
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Total
+        Name: Energy Total
+        Address: 4129
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: kWh
+      - Group: L1
+        Name: Voltage L1-L2
+        Address: 4097
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: L1
+        Name: Current L1
+        Address: 4098
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: L1
+        Name: Power L1
+        Address: 4099
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: L1
+        Name: Frequency L1
+        Address: 4101
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: L2
+        Name: Voltage L2-L3
+        Address: 4102
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: L2
+        Name: Current L2
+        Address: 4103
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: L2
+        Name: Power L2
+        Address: 4104
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: L2
+        Name: Frequency L2
+        Address: 4106
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: L3
+        Name: Voltage L3-L1
+        Address: 4107
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: L3
+        Name: Current L3
+        Address: 4108
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: L3
+        Name: Power L3
+        Address: 4109
+        Function: 3
+        DataType: S32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: L3
+        Name: Frequency L3
+        Address: 4111
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: PV1
+        Name: Voltage PV1
+        Address: 4112
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: PV1
+        Name: Current PV1
+        Address: 4113
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: PV1
+        Name: Power PV1
+        Address: 4114
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: PV2
+        Name: Voltage PV2
+        Address: 4116
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: PV2
+        Name: Current PV2
+        Address: 4117
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: PV2
+        Name: Power PV2
+        Address: 4118
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: PV3
+        Name: Voltage PV3
+        Address: 4120
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: PV3
+        Name: Current PV3
+        Address: 4121
+        Function: 3
+        DataType: U16
+        DataFormat: FIX2
+        Access: RO
+        Unit: A
+      - Group: PV3
+        Name: Power PV3
+        Address: 4122
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
