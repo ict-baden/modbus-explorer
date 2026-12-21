@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<bom xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" serialNumber="urn:uuid:e686643b-016c-46da-a18f-38edf12366b8" version="1" xmlns="http://cyclonedx.org/schema/bom/1.7">
+<bom xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" serialNumber="urn:uuid:df52a3ac-bbb3-436d-bee2-8adb26935124" version="1" xmlns="http://cyclonedx.org/schema/bom/1.7">
   <metadata>
-    <timestamp>2026-12-21T14:41:16.1575477Z</timestamp>
+    <timestamp>2026-12-21T15:55:09.0636755Z</timestamp>
     <tools>
       <components>
         <component type="application">
