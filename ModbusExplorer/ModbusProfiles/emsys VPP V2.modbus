@@ -126,6 +126,7 @@ Units:
         Unit: Hz
       - Group: Measurements
         Name: Setpoint Feedback
+        Id: SetpointFeedback
         Description: feedback of set point from holding register 0
         Address: 31
         Function: 4
