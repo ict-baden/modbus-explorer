@@ -2,11 +2,12 @@ Name: emsys VPP V2
 Version: '1.4'
 Units:
   - Id: 1
-    Name: VPP
+    Name: Anlage
     Items:
     
       - Group: Setpoints
         Name: Setpoint
+        Id: Setpoint
         Description: active Power set point from VPP (positive value := feed-in/discharge)
         Address: 0
         Function: 3
@@ -16,6 +17,7 @@ Units:
         Unit: kW
       - Group: Setpoints
         Name: Watchdog
+        Id: Watchdog
         Description: keepalive (VPP -> plant). Following a connection interruption of five minutes, the asset must transition into autonomous mode.
         Address: 2
         Function: 3
@@ -25,6 +27,7 @@ Units:
         
       - Group: Measurements
         Name: Availability State
+        Id: AvailabilityState
         Description: 0 = not available (e.g., maintenance, outage); 1 = available and ready for control (fully or partially)
         Address: 10
         Function: 4
@@ -36,6 +39,7 @@ Units:
           available: 1
       - Group: Measurements
         Name: Active Power
+        Id: ActivePower
         Description: active power at grid connection point
         Address: 11
         Function: 4
@@ -45,6 +49,7 @@ Units:
         Unit: kW
       - Group: Measurements
         Name: Possible Power
+        Id: PossiblePower
         Description: Maximum active power a plant could feed into the grid under ideal conditions, based on meteorological data
         Address: 13
         Function: 4
@@ -54,6 +59,7 @@ Units:
         Unit: kW
       - Group: Measurements
         Name: Possible Power Reducts
+        Id: PossiblePowerReducts
         Description: Maximum active power a plant can actually feed into the grid under current conditions, considering all types of unavailability and operational restrictions (e.g. outages, maintenance, curtailment)
         Address: 15
         Function: 4
@@ -63,6 +69,7 @@ Units:
         Unit: kW
       - Group: Measurements
         Name: Active Power Generation
+        Id: ActivePowerGeneration
         Description: active power production
         Address: 17
         Function: 4
@@ -72,6 +79,7 @@ Units:
         Unit: kW
       - Group: Measurements
         Name: Humidity
+        Id: Humidity
         Description: relative humidity
         Address: 19
         Function: 4
@@ -81,6 +89,7 @@ Units:
         Unit: '%'
       - Group: Measurements
         Name: Temperature
+        Id: Temperature
         Description: ambient temperature
         Address: 21
         Function: 4
@@ -90,6 +99,7 @@ Units:
         Unit: °C
       - Group: Measurements
         Name: External Curtailment
+        Id: ExternalCurtailment
         Description: set point for down regulation from grid operator
         Address: 23
         Function: 4
@@ -99,6 +109,7 @@ Units:
         Unit: '%'
       - Group: Measurements
         Name: Reactive Power
+        Id: ReactivePower
         Description: reactive power
         Address: 25
         Function: 4
@@ -108,6 +119,7 @@ Units:
         Unit: kvar
       - Group: Measurements
         Name: Voltage
+        Id: Voltage
         Description: voltage
         Address: 27
         Function: 4
@@ -117,6 +129,7 @@ Units:
         Unit: V
       - Group: Measurements
         Name: Frequency
+        Id: Frequency
         Description: measured grid frequency (required for FCR)
         Address: 29
         Function: 4
@@ -137,6 +150,7 @@ Units:
         
       - Group: Flex Market Control
         Name: relative aFRR set point
+        Id: FlexMarketRelativeAfrrSetPoint
         Description: relative aFRR set point
         Address: 40
         Function: 3
@@ -146,6 +160,7 @@ Units:
         Unit: kW
       - Group: Flex Market Control
         Name: relative mFRR set point
+        Id: FlexMarketRelativeMfrrSetPoint
         Description: relative mFRR set point
         Address: 42
         Function: 3
@@ -155,6 +170,7 @@ Units:
         Unit: kW
       - Group: Flex Market Control
         Name: FCR Activation
+        Id: FlexMarketFcrActivation
         Description: FCR active, 0 = not active, 1 = active
         Address: 44
         Function: 3
@@ -166,6 +182,7 @@ Units:
           active: 1
       - Group: Flex Market Control
         Name: FCR Positive
+        Id: FlexMarketFcrPositive
         Description: positive FCR to be provided
         Address: 45
         Function: 3
@@ -175,6 +192,7 @@ Units:
         Unit: kW
       - Group: Flex Market Control
         Name: FCR Negative
+        Id: FlexMarketFcrNegative
         Description: negative FCR to be provided
         Address: 47
         Function: 3
@@ -185,6 +203,7 @@ Units:
         
       - Group: Flex Market Measurements
         Name: Operating Point
+        Id: FlexMarketOperatingPoint
         Description: current scheduled power of the asset, excluding any balancing signals.
         Address: 50
         Function: 4
@@ -194,6 +213,7 @@ Units:
         Unit: kW
       - Group: Flex Market Measurements
         Name: 5-M Operating Point
+        Id: FlexMarket5MOperatingPoint
         Description: operating point for 5 minutes ahead - scheduled power of the asset at t+5min, excluding any balancing signals.
         Address: 52
         Function: 4
@@ -203,6 +223,7 @@ Units:
         Unit: kW
       - Group: Flex Market Measurements
         Name: Positive Flexibility
+        Id: FlexMarketPositiveFlexibility
         Description: potential power feed in increase relative from operating point
         Address: 54
         Function: 4
@@ -212,6 +233,7 @@ Units:
         Unit: kW
       - Group: Flex Market Measurements
         Name: Negative Flexibility
+        Id: FlexMarketNegativeFlexibility
         Description: potential power feed in decrease relative from operating point
         Address: 56
         Function: 4
@@ -222,6 +244,7 @@ Units:
         
       - Group: Solar
         Name: Solar Irradiance
+        Id: SolarIrradiance
         Description: solar irradiance
         Address: 80
         Function: 4
@@ -231,6 +254,7 @@ Units:
         Unit: W/m²
       - Group: Solar
         Name: PV Module Temperature
+        Id: SolarTemperature
         Description: solar panel temperature
         Address: 82
         Function: 4
@@ -241,6 +265,7 @@ Units:
         
       - Group: Wind
         Name: Wind Speed
+        Id: WindSpeed
         Description: wind speed
         Address: 100
         Function: 4
@@ -250,6 +275,7 @@ Units:
         Unit: m/s
       - Group: Wind
         Name: Wind Direction
+        Id: WindDirection
         Description: wind direction
         Address: 102
         Function: 4
@@ -260,6 +286,7 @@ Units:
         
       - Group: Battery
         Name: SoC
+        Id: BatterySoc
         Description: state of charge
         Address: 120
         Function: 4
@@ -269,6 +296,7 @@ Units:
         Unit: '%'
       - Group: Battery
         Name: Stored Energy
+        Id: BatteryStoredEnergy
         Description: state of charge as an energy value
         Address: 122
         Function: 4
@@ -278,6 +306,7 @@ Units:
         Unit: kWh
       - Group: Battery
         Name: Remaining Charge Energy
+        Id: BatteryRemainingChargeEnergy
         Description: Remaining charge as an energy value (SOC(100%)-SOC in kWh)
         Address: 124
         Function: 4
@@ -287,6 +316,7 @@ Units:
         Unit: kWh
       - Group: Battery
         Name: Maximum Charge Power
+        Id: BatteryMaximumChargePower
         Description: Current maximum charge power of the battery
         Address: 126
         Function: 4
@@ -296,6 +326,7 @@ Units:
         Unit: kW
       - Group: Battery
         Name: Maximum Discharge Power
+        Id: BatteryMaximumDischargePower
         Description: Current maximum discharge power of the battery
         Address: 128
         Function: 4
@@ -306,6 +337,7 @@ Units:
         
       - Group: Sub Power Plants
         Name: Sub Power Plant 1 Availability
+        Id: SubPowerPlant1Availability
         Description: Current connectivity status plant 1
         Address: 500
         Function: 4
@@ -317,6 +349,7 @@ Units:
           available: 1
       - Group: Sub Power Plants
         Name: Sub Power Plant 2 Availability
+        Id: SubPowerPlant2Availability
         Description: Current connectivity status plant 2
         Address: 501
         Function: 4
@@ -328,8 +361,21 @@ Units:
           available: 1
       - Group: Sub Power Plants
         Name: Sub Power Plant 3 Availability
+        Id: SubPowerPlant3Availability
         Description: Current connectivity status plant 3
         Address: 502
+        Function: 4
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          not available: 0
+          available: 1
+      - Group: Sub Power Plants
+        Name: Sub Power Plant 4 Availability
+        Id: SubPowerPlant4Availability
+        Description: Current connectivity status plant 4
+        Address: 503
         Function: 4
         DataType: U16
         DataFormat: ENUM
@@ -340,6 +386,7 @@ Units:
           
       - Group: Sub Power Plants
         Name: Sub Power Plant 1 Active Power
+        Id: SubPowerPlant1ActivePower
         Description: Active power sub power plant 1
         Address: 600
         Function: 4
@@ -349,6 +396,7 @@ Units:
         Unit: kW
       - Group: Sub Power Plants
         Name: Sub Power Plant 2 Active Power
+        Id: SubPowerPlant2ActivePower
         Description: Active power sub power plant 2
         Address: 602
         Function: 4
@@ -358,8 +406,19 @@ Units:
         Unit: kW
       - Group: Sub Power Plants
         Name: Sub Power Plant 3 Active Power
+        Id: SubPowerPlant3ActivePower
         Description: Active power sub power plant 3
         Address: 604
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kW
+      - Group: Sub Power Plants
+        Name: Sub Power Plant 4 Active Power
+        Id: SubPowerPlant4ActivePower
+        Description: Active power sub power plant 4
+        Address: 605
         Function: 4
         DataType: FLOAT
         DataFormat: FLOAT
@@ -368,6 +427,7 @@ Units:
         
       - Group: Sub Power Plants
         Name: Turbine 1 Wind Speed
+        Id: SubPowerPlant1WindSpeed
         Description: Wind Speed sub power plant 1
         Address: 700
         Function: 4
@@ -377,6 +437,7 @@ Units:
         Unit: m/s
       - Group: Sub Power Plants
         Name: Turbine 2 Wind Speed
+        Id: SubPowerPlant2WindSpeed
         Description: Wind Speed sub power plant 2
         Address: 702
         Function: 4
@@ -386,8 +447,19 @@ Units:
         Unit: m/s
       - Group: Sub Power Plants
         Name: Turbine 3 Wind Speed
+        Id: SubPowerPlant3WindSpeed
         Description: Wind Speed sub power plant 3
         Address: 704
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: m/s
+      - Group: Sub Power Plants
+        Name: Turbine 4 Wind Speed
+        Id: SubPowerPlant4WindSpeed
+        Description: Wind Speed sub power plant 4
+        Address: 705
         Function: 4
         DataType: FLOAT
         DataFormat: FLOAT
@@ -396,6 +468,7 @@ Units:
         
       - Group: Sub Power Plants
         Name: Turbine 1 Wind Direction
+        Id: SubPowerPlant1WindDirection
         Description: Wind direction sub power plant 1
         Address: 800
         Function: 4
@@ -405,6 +478,7 @@ Units:
         Unit: °
       - Group: Sub Power Plants
         Name: Turbine 2 Wind Direction
+        Id: SubPowerPlant2WindDirection
         Description: Wind direction sub power plant 2
         Address: 802
         Function: 4
@@ -414,8 +488,19 @@ Units:
         Unit: °
       - Group: Sub Power Plants
         Name: Turbine 3 Wind Direction
+        Id: SubPowerPlant3WindDirection
         Description: Wind direction sub power plant 3
         Address: 804
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: °
+      - Group: Sub Power Plants
+        Name: Turbine 4 Wind Direction
+        Id: SubPowerPlant4WindDirection
+        Description: Wind direction sub power plant 4
+        Address: 805
         Function: 4
         DataType: FLOAT
         DataFormat: FLOAT
@@ -424,6 +509,7 @@ Units:
         
       - Group: Sub Power Plants
         Name: Turbine 1 Icing
+        Id: SubPowerPlant1Icing
         Description: icing sub power plant 1
         Address: 900
         Function: 4
@@ -432,6 +518,7 @@ Units:
         Access: RO
       - Group: Sub Power Plants
         Name: Turbine 2 Icing
+        Id: SubPowerPlant2Icing
         Description: icing sub power plant 2
         Address: 902
         Function: 4
@@ -440,8 +527,18 @@ Units:
         Access: RO
       - Group: Sub Power Plants
         Name: Turbine 3 Icing
+        Id: SubPowerPlant3Icing
         Description: icing sub power plant 3
         Address: 904
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Sub Power Plants
+        Name: Turbine 4 Icing
+        Id: SubPowerPlant4Icing
+        Description: icing sub power plant 4
+        Address: 905
         Function: 4
         DataType: FLOAT
         DataFormat: FLOAT

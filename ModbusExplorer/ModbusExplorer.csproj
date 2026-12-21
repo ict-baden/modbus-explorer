@@ -620,6 +620,14 @@
         <Content Include="ModbusProfiles\emsys VPP V2.modbus">
           <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </Content>
+        <None Remove="ModbusProfiles\SolarMax MAX.STORAGE.modbus" />
+        <Content Include="ModbusProfiles\SolarMax MAX.STORAGE.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SolarMax SP-SMT-SHT.modbus" />
+        <Content Include="ModbusProfiles\SolarMax SP-SMT-SHT.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
     </ItemGroup>
 
     <ItemGroup>

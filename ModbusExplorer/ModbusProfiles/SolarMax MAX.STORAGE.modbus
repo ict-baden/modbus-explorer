@@ -1,0 +1,143 @@
+Name: SolarMax MAX.STORAGE / MAX.STORAGE Ultimate
+ProductUrl: MAX.STORAGE ModbusTCP Datenpunktliste 3.4.3.pdf
+Version: "3.4.3"
+Units:
+  - Id: 1
+    Name: MAX.STORAGE
+    Items:
+      - Group: Information
+        Name: Seriennummer
+        Description: Seriennummer der Steuerungseinheit
+        Address: 100
+        Function: 4
+        DataType: leU32
+        DataFormat: RAW
+        Access: RO
+      - Group: Information
+        Name: Firmware Version
+        Description: Firmware Version der Steuerungseinheit (z.B. "390" = "3.9.0")
+        Address: 102
+        Function: 4
+        DataType: U16
+        DataFormat: RAW
+        Access: RO
+      - Group: Information
+        Name: Device-Status
+        Address: 103
+        Function: 4
+        DataType: U16
+        DataFormat: ENUM
+        Access: RO
+        Values:
+          unknown: 0
+          okay: 1
+          warning: 2
+          error: 3
+      - Group: Information
+        Name: Nominale Wirkleistung
+        Description: Nominale AC-Leistung des MAX.STORAGE
+        Address: 105
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: PV-Leistung MAX.STORAGE
+        Description: DC Leistung des MAX.STORAGE Wechselrichters
+        Address: 110
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: PV-Leistung PV-Anlage
+        Description: DC Leistung der kompletten PV-Anlage (Alle angeschlossenen Wechselrichter und Schwarm-Geräte)
+        Address: 112
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Batterie-Leistung
+        Description: Lade- (positiv) und Entladeleistung (negativ) der Batterie
+        Address: 114
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Eigenverbrauchsleistung
+        Description: Eigenverbrauchs-Leistung
+        Address: 116
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Einspeise-/Bezugsleistung
+        Description: Leistung die ins Netz eingespeist (positiv) bzw. bezogen (negativ) wird
+        Address: 118
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: AC-Leistung PV-Anlage
+        Description: AC Leistung der kompletten PV-Anlage
+        Address: 120
+        Function: 4
+        DataType: leS32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Batterie
+        Name: Batterie SoC
+        Description: Ladezustand der Batterie in Prozent
+        Address: 122
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: '%'
+      - Group: Batterie
+        Name: Batterie-Kapazität
+        Description: Maximale Kapazität aller nutzbaren Batterien
+        Address: 123
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kWh
+      - Group: Batterie
+        Name: Batterie-Energie
+        Description: Aktueller Energieinhalt aller nutzbaren Batterien
+        Address: 124
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kWh
+      - Group: PV
+        Name: PV-Leistung MPPT #1
+        Description: Leistung des MPPT Trackers #1
+        Address: 125
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
+      - Group: PV
+        Name: PV-Leistung MPPT #2
+        Description: Leistung des MPPT Trackers #2
+        Address: 126
+        Function: 4
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
