@@ -116,7 +116,7 @@ pre {
     background-image: url('/images/modbus-star.svg');
     background-repeat: no-repeat;
     background-position-y: center;
-}}
+}
 
 .item-selected {
     color: white;
