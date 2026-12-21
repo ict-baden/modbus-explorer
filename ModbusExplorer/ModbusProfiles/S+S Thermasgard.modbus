@@ -1,0 +1,19 @@
+Name: S+S Thermasgard
+ProductUrl: "https://www.spluss.de"
+OrderNumber: Thermasgard
+Version: Modbus Input Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Umgebung
+        Name: Temperatur
+        Id: TEMPERATURE
+        Description: Temperaturmesswert.
+        Address: 1
+        Size: 1
+        Function: 4
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: °C

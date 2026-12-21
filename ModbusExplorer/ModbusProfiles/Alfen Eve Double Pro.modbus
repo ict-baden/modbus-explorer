@@ -1,0 +1,129 @@
+Name: Alfen Eve Double Pro-line
+ProductUrl: "https://alfen.com/en/ev-chargers/eve-double-pro-line"
+OrderNumber: Eve Double Pro-line
+Version: "Modbus TCP NG9xx, Socket-Register"
+Units:
+  - Id: 1
+    Name: Socket 1
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 344
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1.
+        Address: 338
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2.
+        Address: 340
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3.
+        Address: 342
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 306
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 308
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 310
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 320
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 322
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 324
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom Neutralleiter
+        Id: N_I
+        Description: Strom im Neutralleiter.
+        Address: 1210
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A

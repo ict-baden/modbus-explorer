@@ -628,6 +628,311 @@
         <Content Include="ModbusProfiles\SolarMax SP-SMT-SHT.modbus">
           <CopyToOutputDirectory>Always</CopyToOutputDirectory>
         </Content>
+        <None Remove="ModbusProfiles\Alfen Eve Double Pro.modbus" />
+        <Content Include="ModbusProfiles\Alfen Eve Double Pro.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Alfen Eve Single Pro.modbus" />
+        <Content Include="ModbusProfiles\Alfen Eve Single Pro.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Beluk EMM54.modbus" />
+        <Content Include="ModbusProfiles\Beluk EMM54.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Bender CC613.modbus" />
+        <Content Include="ModbusProfiles\Bender CC613.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Berg BME 461_462.modbus" />
+        <Content Include="ModbusProfiles\Berg BME 461_462.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Berg UBN 40(1).modbus" />
+        <Content Include="ModbusProfiles\Berg UBN 40(1).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Berg UBN 40.modbus" />
+        <Content Include="ModbusProfiles\Berg UBN 40.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa ECM6.modbus" />
+        <Content Include="ModbusProfiles\Celsa ECM6.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa TNM160.modbus" />
+        <Content Include="ModbusProfiles\Celsa TNM160.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa TNM230.modbus" />
+        <Content Include="ModbusProfiles\Celsa TNM230.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa TNM300.modbus" />
+        <Content Include="ModbusProfiles\Celsa TNM300.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa TNM96-ETN-I.modbus" />
+        <Content Include="ModbusProfiles\Celsa TNM96-ETN-I.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Celsa TNM96-ETN-II.modbus" />
+        <Content Include="ModbusProfiles\Celsa TNM96-ETN-II.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Comet T3610.modbus" />
+        <Content Include="ModbusProfiles\Comet T3610.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA500.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA500.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA520.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA520.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA521.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA521.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA525.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA525.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA550.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA550.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\CS Instruments VA570.modbus" />
+        <Content Include="ModbusProfiles\CS Instruments VA570.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\econ sens3.modbus" />
+        <Content Include="ModbusProfiles\econ sens3.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\egnite querx.modbus" />
+        <Content Include="ModbusProfiles\egnite querx.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\ESKAP EM24.modbus" />
+        <Content Include="ModbusProfiles\ESKAP EM24.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Gude ESB.modbus" />
+        <Content Include="ModbusProfiles\Gude ESB.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Hager SM102E.modbus" />
+        <Content Include="ModbusProfiles\Hager SM102E.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza B24-312-10.modbus" />
+        <Content Include="ModbusProfiles\Janitza B24-312-10.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG 512.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG 512.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG 96 RM.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG 96 RM.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG 96S.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG 96S.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG103-CBM.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG103-CBM.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG508.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG508.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG509 Pro.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG509 Pro.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG604.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG604.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG96PA.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG96PA.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG96PQ.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG96PQ.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Janitza UMG96RM-E ENIT.modbus" />
+        <Content Include="ModbusProfiles\Janitza UMG96RM-E ENIT.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Kamstrup Multical603.modbus" />
+        <Content Include="ModbusProfiles\Kamstrup Multical603.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Kamstrup Multical803.modbus" />
+        <Content Include="ModbusProfiles\Kamstrup Multical803.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\KBR Multimess.modbus" />
+        <Content Include="ModbusProfiles\KBR Multimess.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Mennekes Amtron Professional.modbus" />
+        <Content Include="ModbusProfiles\Mennekes Amtron Professional.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\PQ Plus MMI_MMU.modbus" />
+        <Content Include="ModbusProfiles\PQ Plus MMI_MMU.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\S+S Thermasgard.modbus" />
+        <Content Include="ModbusProfiles\S+S Thermasgard.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric iEM3455_3255.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric iEM3455_3255.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM2120.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM2120.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM5100.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM5100.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM5300.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM5300.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM5500.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM5500.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM710.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM710.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Schneider Electric PM800.modbus" />
+        <Content Include="ModbusProfiles\Schneider Electric PM800.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens PAC1020.modbus" />
+        <Content Include="ModbusProfiles\Siemens PAC1020.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens PAC2200.modbus" />
+        <Content Include="ModbusProfiles\Siemens PAC2200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens PAC3100.modbus" />
+        <Content Include="ModbusProfiles\Siemens PAC3100.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens PAC3120.modbus" />
+        <Content Include="ModbusProfiles\Siemens PAC3120.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens PAC5200.modbus" />
+        <Content Include="ModbusProfiles\Siemens PAC5200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC1200.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC1200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC2200 CLP.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC2200 CLP.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC2200 ENIT.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC2200 ENIT.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC3200.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC3200.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC3220.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC3220.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Siemens Sentron PAC4200 ENIT.modbus" />
+        <Content Include="ModbusProfiles\Siemens Sentron PAC4200 ENIT.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\SMA EDMX.modbus" />
+        <Content Include="ModbusProfiles\SMA EDMX.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Countis E23.modbus" />
+        <Content Include="ModbusProfiles\Socomec Countis E23.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Countis E44.modbus" />
+        <Content Include="ModbusProfiles\Socomec Countis E44.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris A14_17.modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris A14_17.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris A40_41.modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris A40_41.modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware B-30 (Last #4).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware B-30 (Last #4).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #1).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #1).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #2).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #2).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #3).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware B-30_I-35 (Last #3).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #1).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #1).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #2).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #2).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #3)(1).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #3)(1).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #3).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #3).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #4)(1).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #4)(1).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #4).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #4).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+        <None Remove="ModbusProfiles\Socomec Diris Digiware I-61 (Last #5).modbus" />
+        <Content Include="ModbusProfiles\Socomec Diris Digiware I-61 (Last #5).modbus">
+          <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+        </Content>
+
     </ItemGroup>
 
     <ItemGroup>

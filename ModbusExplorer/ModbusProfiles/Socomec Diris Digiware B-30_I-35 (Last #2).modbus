@@ -1,0 +1,345 @@
+Name: "Socomec DIRIS Digiware B-30/I-35 Last #2"
+ProductUrl: "https://emea.socomec.com/sites/default/files/2025-02/DIRIS-B-30-RS-485-MODBUS---MULTIFUNCTION-METER_COMMUNICATION-TABLE_2025-02_CMT-1.10.0_EN.html"
+OrderNumber: DIRIS B-30 / I-35
+Version: Communication table CMT 1.10.0
+Units:
+  - Id: 1
+    Name: Last 2
+    Items:
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 20490
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: Hz
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 20492
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 20494
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 20496
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L1-L2
+        Id: ULL_20500
+        Description: Spannung L1-L2 laut DIRIS-B-30 Kommunikationstabelle.
+        Address: 20500
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-L3
+        Id: ULL_20502
+        Description: Spannung L2-L3 laut DIRIS-B-30 Kommunikationstabelle.
+        Address: 20502
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-L1
+        Id: ULL_20504
+        Description: Spannung L3-L1 laut DIRIS-B-30 Kommunikationstabelle.
+        Address: 20504
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 20506
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 20508
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 20510
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom Neutralleiter
+        Id: N_I
+        Description: Strom im Neutralleiter.
+        Address: 20512
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 20524
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen.
+        Address: 20526
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen.
+        Address: 20532
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 20534
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1.
+        Address: 20536
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2.
+        Address: 20538
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3.
+        Address: 20540
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: Blindleistung Phase L1.
+        Address: 20542
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: Blindleistung Phase L2.
+        Address: 20544
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: Blindleistung Phase L3.
+        Address: 20546
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: Scheinleistung Phase L1.
+        Address: 20560
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: Scheinleistung Phase L2.
+        Address: 20562
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: Scheinleistung Phase L3.
+        Address: 20564
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Leistungsfaktor L1
+        Id: L1_LAMBDA
+        Description: Leistungsfaktor Phase L1.
+        Address: 20566
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L2
+        Id: L2_LAMBDA
+        Description: Leistungsfaktor Phase L2.
+        Address: 20567
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L3
+        Id: L3_LAMBDA
+        Description: Leistungsfaktor Phase L3.
+        Address: 20568
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 21891
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 21894
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 21897
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 21900
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh

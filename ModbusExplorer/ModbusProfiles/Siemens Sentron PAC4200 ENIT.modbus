@@ -1,0 +1,421 @@
+Name: Siemens SENTRON PAC4200
+ProductUrl: "https://cache.industry.siemens.com/dl/files/595/34261595/att_951630/v1/manual_pac4200_en-US_en-US.pdf"
+OrderNumber: 7KM4212-0BA00-3AA0
+Version: System Manual 05/2019
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Zaehler
+        Name: Universalzaehler 2
+        Id: CNT_371
+        Description: Universalzaehler 2
+        Address: 371
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 0
+        Id: CNT_373
+        Description: Impulszaehler 0
+        Address: 373
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 02
+        Id: CNT_375
+        Description: Impulszaehler 02
+        Address: 375
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 03
+        Id: CNT_377
+        Description: Impulszaehler 03
+        Address: 377
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 04
+        Id: CNT_379
+        Description: Impulszaehler 04
+        Address: 379
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 05
+        Id: CNT_381
+        Description: Impulszaehler 05
+        Address: 381
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 06
+        Id: CNT_383
+        Description: Impulszaehler 06
+        Address: 383
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 07
+        Id: CNT_385
+        Description: Impulszaehler 07
+        Address: 385
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 08
+        Id: CNT_387
+        Description: Impulszaehler 08
+        Address: 387
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 09
+        Id: CNT_389
+        Description: Impulszaehler 09
+        Address: 389
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Zaehler
+        Name: Impulszaehler 10
+        Id: CNT_391
+        Description: Impulszaehler 10
+        Address: 391
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 65
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen.
+        Address: 67
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen.
+        Address: 63
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 69
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie.
+        Address: 801
+        Size: 4
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie.
+        Address: 809
+        Size: 4
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie.
+        Address: 817
+        Size: 4
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie.
+        Address: 825
+        Size: 4
+        Function: 4
+        DataType: DOUBLE
+        DataFormat: DOUBLE
+        Access: RO
+        Unit: varh
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 55
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: Scheinleistung Phase L1.
+        Address: 19
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: Scheinleistung Phase L2.
+        Address: 21
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: Scheinleistung Phase L3.
+        Address: 23
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1.
+        Address: 25
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2.
+        Address: 27
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3.
+        Address: 29
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: Blindleistung Phase L1.
+        Address: 31
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: Blindleistung Phase L2.
+        Address: 33
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: Blindleistung Phase L3.
+        Address: 35
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 1
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 3
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 5
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 13
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 15
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 17
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Leistungsfaktor L1
+        Id: L1_LAMBDA
+        Description: Leistungsfaktor Phase L1.
+        Address: 37
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L2
+        Id: L2_LAMBDA
+        Description: Leistungsfaktor Phase L2.
+        Address: 39
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L3
+        Id: L3_LAMBDA
+        Description: Leistungsfaktor Phase L3.
+        Address: 41
+        Size: 2
+        Function: 4
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Zaehler
+        Name: Universalzaehler
+        Id: UNIVERSAL_COUNTER
+        Description: Konfigurierbarer Universalzaehler.
+        Address: 215
+        Size: 2
+        Function: 4
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
