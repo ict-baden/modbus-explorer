@@ -10,7 +10,6 @@ public class ItemsController : ControllerBase
     // ReSharper disable once NotAccessedField.Local
     private readonly ILogger _logger;
 
-    /// <inheritdoc />
     public ItemsController(ILogger logger)
     {
         _logger = logger;

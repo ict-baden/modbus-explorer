@@ -89,20 +89,21 @@
 
     <ItemGroup>
         <PackageReference Include="IctBaden.Dialogs" Version="10.0.0" />
-        <PackageReference Include="IctBaden.Framework" Version="10.0.0" />
-        <PackageReference Include="IctBaden.Modbus" Version="10.3.3" />
-        <PackageReference Include="IctBaden.Stonehenge4" Version="10.3.6" />
+        <PackageReference Include="IctBaden.Framework" Version="10.1.0" />
+        <PackageReference Include="IctBaden.Modbus" Version="10.5.0" />
+        <PackageReference Include="IctBaden.Stonehenge4" Version="10.3.9" />
         <PackageReference Include="IDisposableAnalyzers" Version="4.0.8">
             <PrivateAssets>all</PrivateAssets>
             <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Meziantou.Analyzer" Version="3.0.294">
+        <PackageReference Include="Meziantou.Analyzer" Version="3.0.359">
           <PrivateAssets>all</PrivateAssets>
           <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
         </PackageReference>
-        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.0" />
-        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.0" />
-        <PackageReference Include="YamlDotNet" Version="18.1.0" />
+        <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.1" />
+        <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
     </ItemGroup>
 
     <ItemGroup>

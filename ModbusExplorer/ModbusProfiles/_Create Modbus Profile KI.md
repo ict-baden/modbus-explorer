@@ -1,5 +1,5 @@
 
-Gib mir diese Spezifikation gemäß dem folgenden JSON Format als YAML
+Gib mir diese Spezifikation gemäß dem folgenden Format als YAML
 
 {
   "Name": "Name des Gerätes",

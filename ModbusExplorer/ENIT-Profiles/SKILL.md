@@ -3,6 +3,8 @@ Erzeuge aus der CSV Datei ein Modbus Profil gemäß folgender Spezifikation,
 Schlage im Internet die Beschreibung des im Dateinamen angegebenen Typs nach
 und verwende auch diese Informationen.
 
+Gib mir diese Spezifikation gemäß dem folgenden Format als YAML
+
 {
   "Name": "Name des Gerätes",
   "ProductUrl": "URL bzw. Dateiname der Dokumentation",
@@ -172,5 +174,3 @@ TIME_DE = 22,   // hh:mm:ss
 DATE_TIME = 23, // dd.mm.yyyy hh:mm:ss
 SUNSSF = 24,    //  SunSpec scale factor (exponents of a power of ten)
 PAD = 25
-
-

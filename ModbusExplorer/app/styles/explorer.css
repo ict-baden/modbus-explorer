@@ -286,7 +286,7 @@ pre {
 .mx-registers .c-addr { color: var(--mx-ink-2); }
 .mx-registers .c-access.is-rw { color: var(--mx-amber-ink); font-weight: 700; }
 .mx-registers .c-value {
-    font: 600 0.88rem var(--mx-mono);
+    font: 600 1rem var(--mx-mono);
     color: var(--mx-ink);
     font-variant-numeric: tabular-nums;
 }
@@ -300,7 +300,7 @@ pre {
     border: 1px solid var(--mx-line-strong);
     border-radius: 4px;
     padding: 0.16rem 0.5rem;
-    font: 600 0.88rem var(--mx-mono);
+    font: 600 1rem var(--mx-mono);
 }
 .mx-registers .c-value label > input:not([type]) { width: 9.5rem; }
 .mx-registers .c-value label > input:focus,
