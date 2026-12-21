@@ -41,6 +41,16 @@
         <EmbeddedResource Include="app\images\modbus-star.svg" />
         <None Remove="app\images\ict-baden-logo.svg" />
         <EmbeddedResource Include="app\images\ict-baden-logo.svg" />
+        <None Remove="app\fonts\JetBrainsMono-Regular.woff2" />
+        <EmbeddedResource Include="app\fonts\JetBrainsMono-Regular.woff2" />
+        <None Remove="app\fonts\JetBrainsMono-Medium.woff2" />
+        <EmbeddedResource Include="app\fonts\JetBrainsMono-Medium.woff2" />
+        <None Remove="app\fonts\JetBrainsMono-SemiBold.woff2" />
+        <EmbeddedResource Include="app\fonts\JetBrainsMono-SemiBold.woff2" />
+        <None Remove="app\fonts\JetBrainsMono-Bold.woff2" />
+        <EmbeddedResource Include="app\fonts\JetBrainsMono-Bold.woff2" />
+        <None Remove="app\fonts\JetBrainsMono-OFL.txt" />
+        <EmbeddedResource Include="app\fonts\JetBrainsMono-OFL.txt" />
         <None Remove="app\scripts\product-of.js" />
         <EmbeddedResource Include="app\scripts\product-of.js" />
         <None Remove="app\favicon.ico" />

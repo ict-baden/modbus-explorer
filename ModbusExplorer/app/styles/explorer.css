@@ -4,6 +4,36 @@
    so that existing references (e.g. var(--accent-color)) keep working.
    Amber is reserved for the main action, the selection and writable values. */
 
+/* JetBrains Mono, embedded – SIL Open Font License, see /fonts/JetBrainsMono-OFL.txt */
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/JetBrainsMono-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/JetBrainsMono-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/JetBrainsMono-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("/fonts/JetBrainsMono-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     color-scheme: dark;
 
@@ -25,7 +55,7 @@
     --mx-warn: #ffb020;
     --mx-nav: #0e1f20;
     --mx-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    --mx-mono: "SF Mono", SFMono-Regular, Menlo, "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace;
+    --mx-mono: "JetBrains Mono", "SF Mono", SFMono-Regular, Menlo, "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace;
 
     /* names used by earlier versions of this file */
     --nav-background: var(--mx-nav);
@@ -87,7 +117,7 @@ pre {
     gap: 1.5rem;
 }
 #st-nav .navbar-brand {
-    background: #fff url("/images/modbus-logo.svg") no-repeat center / 86px auto;
+    background: url("/images/modbus-logo.svg") no-repeat center / 86px auto;
     width: 108px;
     max-width: none;
     height: 2rem;
@@ -378,7 +408,7 @@ input[type="checkbox"] { accent-color: var(--mx-amber); }
     overflow: hidden !important;
 }
 .app-dlg-caption {
-    background: var(--mx-surface);
+    background: var(--mx-inset);
     color: var(--mx-ink);
     font-weight: 650;
     font-size: 1.05rem;
