@@ -1,0 +1,52 @@
+Name: Kamstrup MULTICAL 603
+ProductUrl: "https://kamstrup-delivery.sitecorecontenthub.cloud/api/public/content/61072-downloadOriginal?v=10de6c70"
+OrderNumber: MULTICAL 603
+Version: Modbus Datagram xx-yy-300
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Wärme
+        Name: Wasservolumen
+        Id: WATER_IMPORT
+        Description: Volume V1 laut MULTICAL-Modbus-Datagramm xx-yy-300.
+        Address: 52
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: m³
+      - Group: Wärme
+        Name: Wärmeenergie
+        Id: HEAT_IMPORT
+        Description: "Heat energy E1. ENIT-Skalierung 1000000, Registerwert in MWh-aehnlicher Einheit des Moduls. ENIT-Skalierungsfaktor 1000000."
+        Address: 20
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Durchfluss
+        Name: Volumenstrom
+        Id: VOLUME_FLOW
+        Description: Flow V1 actual. ENIT-Skalierung 0.001. ENIT-Skalierungsfaktor 0.001.
+        Address: 0
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: m³/h
+      - Group: Wärme
+        Name: Wärmeleistung
+        Id: THERMAL_POWER
+        Description: Actual Power. ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000.
+        Address: 4
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W

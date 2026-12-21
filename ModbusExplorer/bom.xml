@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<bom xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" serialNumber="urn:uuid:52d49a0c-3237-4a65-ba7f-05c14e76cf9a" version="1" xmlns="http://cyclonedx.org/schema/bom/1.7">
+<bom xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" serialNumber="urn:uuid:df52a3ac-bbb3-436d-bee2-8adb26935124" version="1" xmlns="http://cyclonedx.org/schema/bom/1.7">
   <metadata>
-    <timestamp>2026-08-31T12:09:59.0676569Z</timestamp>
+    <timestamp>2026-12-21T15:55:09.0636755Z</timestamp>
     <tools>
       <components>
         <component type="application">
@@ -11,7 +11,7 @@
             </author>
           </authors>
           <name>CycloneDX module for .NET</name>
-          <version>6.2.0.0</version>
+          <version>6.3.2.0</version>
           <externalReferences>
             <reference type="website">
               <url>https://github.com/CycloneDX/cyclonedx-dotnet</url>
@@ -20,9 +20,9 @@
         </component>
       </components>
     </tools>
-    <component type="application" bom-ref="ModbusExplorer@10.1.1">
+    <component type="application" bom-ref="ModbusExplorer@10.3.0">
       <name>ModbusExplorer</name>
-      <version>10.1.1</version>
+      <version>10.3.0</version>
     </component>
   </metadata>
   <components>
@@ -55,18 +55,18 @@
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/HttpMultipartParser@10.0.0">
+    <component type="library" bom-ref="pkg:nuget/HttpMultipartParser@10.0.1">
       <authors>
         <author>
           <name>Jake Woods, Jeremie Desautels</name>
         </author>
       </authors>
       <name>HttpMultipartParser</name>
-      <version>10.0.0</version>
+      <version>10.0.1</version>
       <description>A C# Http Multipart/form-data parser that works correctly on binary data and very large files.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">E0C809FFF74F169D754E825A8A37D555D434E43344175DDA79715905A129CB607818D8056373963BDC627221988AB058E584A3CFBE22011B5788A4AB6C69D3FB</hash>
+        <hash alg="SHA-512">0D7A11F35CED1474F8385FEA7583400506D8CC35E5D8557E65EB3CA97198B7386406615C7F292C75C60335FBB5B333488A5B3F1504EB5B99F1C65FB5100C9A8B</hash>
       </hashes>
       <licenses>
         <license>
@@ -74,7 +74,7 @@
         </license>
       </licenses>
       <copyright>Copyright © Jake Woods and contributors 2013 - Present</copyright>
-      <purl>pkg:nuget/HttpMultipartParser@10.0.0</purl>
+      <purl>pkg:nuget/HttpMultipartParser@10.0.1</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/Http-Multipart-Data-Parser/Http-Multipart-Data-Parser</url>
@@ -100,50 +100,50 @@
       <copyright>Copyright ©2021-2025 ICT Baden GmbH</copyright>
       <purl>pkg:nuget/IctBaden.Dialogs@10.0.0</purl>
     </component>
-    <component type="library" bom-ref="pkg:nuget/IctBaden.Framework@10.0.0">
+    <component type="library" bom-ref="pkg:nuget/IctBaden.Framework@10.1.0">
       <authors>
         <author>
           <name>Frank Pfattheicher</name>
         </author>
       </authors>
       <name>IctBaden.Framework</name>
-      <version>10.0.0</version>
+      <version>10.1.0</version>
       <description>Things you will need in your project</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">B55E30D75D3139225E575C13113F50554D73DAEB893D1583F34870AF0C3509142CAAF4594362061940EF45089B32A45D507AEAEA399197EF9886D7E51A31635C</hash>
+        <hash alg="SHA-512">7DBC5A928C0FD530EA2425E9258AF026A29E94F464D1C6E85124476183B661BE1AB2635F4C1332CB79C145D08D8579EB7D7932495DD7D1C35A8754329E2B0E02</hash>
       </hashes>
       <copyright>(C) 2009-2026 ICT Baden GmbH</copyright>
-      <purl>pkg:nuget/IctBaden.Framework@10.0.0</purl>
+      <purl>pkg:nuget/IctBaden.Framework@10.1.0</purl>
     </component>
-    <component type="library" bom-ref="pkg:nuget/IctBaden.Modbus@10.3.3">
+    <component type="library" bom-ref="pkg:nuget/IctBaden.Modbus@10.5.0">
       <authors>
         <author>
           <name>Frank Pfattheicher</name>
         </author>
       </authors>
       <name>IctBaden.Modbus</name>
-      <version>10.3.3</version>
+      <version>10.5.0</version>
       <description>Modbus Library</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">5F2B3B456BDE682A2983D30DD8FF1B25256DB48EDAAF45EB0AF7079973E7C7D8F60D3998A6507888BAE0A86520B994A74BAB70FADCBE73F592E52C3AD1C02851</hash>
+        <hash alg="SHA-512">7900E3F15A6F380D97AB242F10DBC01E77BAD475BE7A21C9BF869C26DC3F510010797BD49ADDB8FF77D01746709295A1BFF6A9426C86ACBE075A1FF851D54B09</hash>
       </hashes>
       <copyright>Copyright ICT Baden GmbH 2013-2026</copyright>
-      <purl>pkg:nuget/IctBaden.Modbus@10.3.3</purl>
+      <purl>pkg:nuget/IctBaden.Modbus@10.5.0</purl>
     </component>
-    <component type="library" bom-ref="pkg:nuget/IctBaden.Stonehenge4@10.3.1">
+    <component type="library" bom-ref="pkg:nuget/IctBaden.Stonehenge4@10.3.9">
       <authors>
         <author>
           <name>Frank Pfattheicher</name>
         </author>
       </authors>
       <name>IctBaden.Stonehenge4</name>
-      <version>10.3.1</version>
+      <version>10.3.9</version>
       <description>X-Platform Web MVVM Application Framework</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">2179A2088381D752223EE87288F803DE86646B4396554C65C6AE89806976C619268E4909AD0D9FF9C6742137E00B3BCD3788C79FF53EECDB412B6AC55D8E4092</hash>
+        <hash alg="SHA-512">4BACEE97669772311CB0D8656F12BC77EE9C8339B3F0C8C597B2BCAA2B834B09F91FB027AA93C76B79A6CB99A87EA7E51F8B5491D887ABF995E5D3F23124F736</hash>
       </hashes>
       <licenses>
         <license>
@@ -151,27 +151,27 @@
         </license>
       </licenses>
       <copyright>Copyright ICT Baden GmbH 2013-2026</copyright>
-      <purl>pkg:nuget/IctBaden.Stonehenge4@10.3.1</purl>
+      <purl>pkg:nuget/IctBaden.Stonehenge4@10.3.9</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/FrankPfattheicher/Stonehenge4</url>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.12">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.AspNetCore.Authentication.JwtBearer</name>
-      <version>10.0.11</version>
+      <version>10.0.12</version>
       <description>ASP.NET Core middleware that enables an application to receive an OpenID Connect bearer token.
 
-This package was built from the source code at https://github.com/dotnet/dotnet/tree/e2f47b0110ed922f21a1522da67279133ce28f32</description>
+This package was built from the source code at https://github.com/dotnet/dotnet/tree/95017c711e6afc1085133d440e42b4bd78155701</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">05A7369CB8FCDE65485BD94684A254E3A4C45C538D5A50CCBF05BF7A6F1BA94CBA9A2D2EE07C766D73122D402A206ACD388BB33ED961B7D320AB391907B3C30D</hash>
+        <hash alg="SHA-512">0BBFD102B519E44C2CE8B61B1A251F9D38B99D095AEB96D4E1A4C63A34190D13FB468FD6855CF1E6A5702E785A845136DB99882DB6D355AB412B5F5C42B84096</hash>
       </hashes>
       <licenses>
         <license>
@@ -179,7 +179,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.11</purl>
+      <purl>pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.12</purl>
       <externalReferences>
         <reference type="website">
           <url>https://asp.net/</url>
@@ -189,18 +189,18 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Bcl.Cryptography</name>
-      <version>10.0.2</version>
+      <version>10.0.16</version>
       <description>Provides support for some cryptographic primitives for .NET Framework and .NET Standard.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">ADB3FF92B45D5D7546D74432587D2B59AE7ED2A3F94686FC5590CA9E8F75D241E70DC987F577456C1B5D79D3B9A55565A40D72D8C5D6C77EB4CCB2CD2DCB49F9</hash>
+        <hash alg="SHA-512">5063759FF00818EFD431826B74353F5808893118D250602D27E6B76E59ACFCF9306CF2C29F721F262B081A751BE68B4F9904C8BDF9934833E9245B54D0A35A8A</hash>
       </hashes>
       <licenses>
         <license>
@@ -208,7 +208,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2</purl>
+      <purl>pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -377,18 +377,18 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Configuration</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Implementation of key-value pair based configuration for Microsoft.Extensions.Configuration. Includes the memory configuration provider.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">B394CF264F462D69C41AC972DECC306A30B770EABA4D1803DEED463EF583D95CCFCF5623E31BE0403DCAF7F8EBD2F1E59A3290AA7D6DECF96E78D0CFC1906C87</hash>
+        <hash alg="SHA-512">0AD45F158F2798C8A20193FEA88D2192BB953DE66CEDD5B315AE1A755C2A92F164F96E4465C074728DAC6D631929161C84DD4B1990FE35A9E2BB9B0A0992D493</hash>
       </hashes>
       <licenses>
         <license>
@@ -396,7 +396,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Configuration@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -406,18 +406,18 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Configuration.Abstractions</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides abstractions of key-value pair based configuration. Interfaces defined in this package are implemented by classes in Microsoft.Extensions.Configuration and other configuration packages.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">C11AC27564D41AA45614567572D1F8C226EBBF2DACBE9845489A60E94B6F81AF2FB91F2DE5A2663D8FB5197359621C0201272ED0EFA05F2337FCE85AB2425CEB</hash>
+        <hash alg="SHA-512">85993EEF1F7AA05A1ABEB73787024D232F00CE7642D4F999629957A979BE1366AC38C0F1BE027411A7C5D5957DD584381D84290519162D88DA3BEA256B709866</hash>
       </hashes>
       <licenses>
         <license>
@@ -425,7 +425,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -435,18 +435,18 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Configuration.Binder</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides the functionality to bind an object to data in configuration providers for Microsoft.Extensions.Configuration. This package enables you to represent the configuration data as strongly-typed classes defined in the application code. To bind a configuration, use the Microsoft.Extensions.Configuration.ConfigurationBinder.Get extension method on the IConfiguration object. To use this package, you also need to install a package for the configuration provider, for example, Microsoft.Extensions.Configuration.Json for the JSON provider.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">BE8AAEB64945BCD5490713E6D2B5B3BA4D0FA8D6834B1DF9D757C1E0543CF75B1796560A161CDD576A880F7AB13978E25C6CD5F72794B4AD00CF0631E2221C97</hash>
+        <hash alg="SHA-512">8DA8A55322FA2D697D1474EDDB52E1243EDD57D8CD7670C927F1B564F014B9DF2567B52276E09A4FACC5472ED07154DAE38A3907DE0B5C49695C66822CB5859A</hash>
       </hashes>
       <licenses>
         <license>
@@ -454,7 +454,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -464,18 +464,18 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.DependencyInjection</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Default implementation of dependency injection for Microsoft.Extensions.DependencyInjection.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">3DAA3B18B324E817742920AEF4A9F0B3BBC95241B481C650E860A6E8B185525766612ACF4A8C68CBB7DD240026C6A2834E32442509723B6BC04EDDD7FE328CF0</hash>
+        <hash alg="SHA-512">78713F643D7FBCC0C2EFD789455CBD38F7E1D769631348BCFC13DB7763E22380E537123EDB7703E46A15CD307D87DBC764484ACC875F6AC5B9BDEBAFB4E6FCDF</hash>
       </hashes>
       <licenses>
         <license>
@@ -483,7 +483,7 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -493,21 +493,21 @@ This package was built from the source code at https://github.com/dotnet/dotnet/
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.DependencyInjection.Abstractions</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Abstractions for dependency injection.
 
 Commonly Used Types:
 Microsoft.Extensions.DependencyInjection.IServiceCollection</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">5418D667E22F5492E831FC93E8BDC313A86925090BB2A5C6349EF44AE2A45A4D488F1DA4D7D2FCE2B8396469291F5D1F7740D30DDF1B3A0985D074E286F6F0BB</hash>
+        <hash alg="SHA-512">308FC3CB41DB89FF19B95826C93D20A56AAAD92E06A58EBEB0964034F89FEFF0D8249122AFD4AB90C33CA523845FC38656CB195D738B19D124FEBC15ED3DE8DC</hash>
       </hashes>
       <licenses>
         <license>
@@ -515,7 +515,7 @@ Microsoft.Extensions.DependencyInjection.IServiceCollection</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -525,18 +525,18 @@ Microsoft.Extensions.DependencyInjection.IServiceCollection</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Logging</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Logging infrastructure default implementation for Microsoft.Extensions.Logging.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">34C0AAE43623E2AF51B7B1592914F59E830B79A04BC8126FF18053421F9B32463083A5B4EEB70B72E2C529941A75210209A8AE60CCF20A4C9EC9FFA835864128</hash>
+        <hash alg="SHA-512">6E899D2D354510790F4913976E082720638FD6929D964522D644CF274C17E4BBCF15F33F39BC093A15997536A59188C408AF3DFC3FA34F9281F87ED41608A178</hash>
       </hashes>
       <licenses>
         <license>
@@ -544,7 +544,7 @@ Microsoft.Extensions.DependencyInjection.IServiceCollection</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Logging@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -554,14 +554,14 @@ Microsoft.Extensions.DependencyInjection.IServiceCollection</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Logging.Abstractions</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Logging abstractions for Microsoft.Extensions.Logging.
 
 Commonly Used Types:
@@ -574,7 +574,7 @@ Microsoft.Extensions.Logging.LoggerMessage
 Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">EB8FFB3AF8F33EF7C3EF186D14074C003853A72DD689750D0D513CFA734F434AD64BAF45C6C08F9837946EBFAA9988F549062B800752661E4E39CEA52888E3D0</hash>
+        <hash alg="SHA-512">FBE1CDFAB9F1CB2407E68509B3A60515B4A5F1AFBDE33291717567B8C9B6D9402AB43BC58FE2B2D5299B8AAF21F6F805AC640F620C1A2B7069F8BBBD589CED17</hash>
       </hashes>
       <licenses>
         <license>
@@ -582,7 +582,7 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -592,18 +592,18 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Logging.Configuration</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Configuration support for Microsoft.Extensions.Logging.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">8B9D9E5A26DC9DF75FF312BE096E47C7B3A6E2839EB65BF4AA4F23912E823DACDD031658F6703AEBA4A441D261D2A6DC88D2DB0C59CCBA95918E7AD500DA4145</hash>
+        <hash alg="SHA-512">E52B8A46A10B7B8F196F0965DED7A1AE015ADAA28554EFCDF17060EC370E0CBA0D07B0D1D7ECA662E8C6407C05A496B4E04F817F8433439B9958C5930008AC58</hash>
       </hashes>
       <licenses>
         <license>
@@ -611,7 +611,7 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -621,18 +621,18 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Logging.Console</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Console logger provider implementation for Microsoft.Extensions.Logging.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">18D7C4AFF418B26824377209CD0F9383DE1FE550B2150F3736648ACEEDE3A5D8BC9644A158CFB02AA44E98E1AA23334C7B3A41AD2590232D5B20EE259AC1A5E1</hash>
+        <hash alg="SHA-512">06CD39001D6701705F7E6585F83397980AE39ED001695B6A5B73BA4FB00D15FB4AC8C9360556FE2967C04FC23FEC62695AAD7DD4C7A1DA2A649823A0A9A0137B</hash>
       </hashes>
       <licenses>
         <license>
@@ -640,7 +640,7 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -650,18 +650,18 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Options</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides a strongly typed way of specifying and accessing settings using dependency injection.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">0D6315C66C94CBEC6A812C0C4405DDEE935ADE9B656DBF73E126C4BE62ADAB6F9EB34C8658F26FDF89E5BFE5FD1CBB1E8DEDD9CB8CEECF3A82ACCC6A1C7C521F</hash>
+        <hash alg="SHA-512">C4DDD33BF03E5C21A5BC527DBEEB684366D3127F0EACE4CDA066E5422E57E3BACAE0853A36C0E0D78CD0369D42A2167A450CC89A36A088BB56E09C913D3692A5</hash>
       </hashes>
       <licenses>
         <license>
@@ -669,7 +669,7 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Options@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Options@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -679,18 +679,18 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Options.ConfigurationExtensions</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides additional configuration specific functionality related to Options.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">4D85CFF627B241BC03B18680446CE9CB0E71B81017FE68C007F0EA1AD4551355A4C8CA537FD72539249C310FBE19E82DB3D727A97BD344FC1F274CC4772FD14A</hash>
+        <hash alg="SHA-512">1BB29B5EEEA84612CECAA7334B2CACEE5ABFDD98FD3D4294CC600CD17279A4017A49AF2496193EEDAC905302F1B27E7BE7062AFB0F436C10550EC7C291FBCBB9</hash>
       </hashes>
       <licenses>
         <license>
@@ -698,7 +698,7 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -708,14 +708,14 @@ Microsoft.Extensions.Logging.Abstractions.NullLogger</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Extensions.Primitives</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Primitives shared by framework extensions. Commonly used types include:
 
 Commonly Used Types:
@@ -724,7 +724,7 @@ Microsoft.Extensions.Primitives.StringValues
 Microsoft.Extensions.Primitives.StringSegment</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">41F2293DA787620806BA5351A517E4142E3A8BA354F3CA983F237676420DFF3833E58FD784D5537656841495CF3CDBA441B2CA18E73B3C577F350A97C5212464</hash>
+        <hash alg="SHA-512">62FE8FA2C8D920745AF959F0753A32CADD242B20D5A29177BCAF1682C0BE2E2D436B88C5BE59491A43DBF67C33FC779E8EED85B111C8BD8AFB022E81680A8075</hash>
       </hashes>
       <licenses>
         <license>
@@ -732,7 +732,7 @@ Microsoft.Extensions.Primitives.StringSegment</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Extensions.Primitives@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Extensions.Primitives@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -974,21 +974,21 @@ Microsoft.Extensions.Primitives.StringSegment</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>Microsoft.Win32.SystemEvents</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides access to Windows system event notifications.
 
 Commonly Used Types:
 Microsoft.Win32.SystemEvents</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">5D521DA0C9C7CE952E0C8008E58A5B558EC367A691B45C8EB363E03A157CFA58A2F78D68DBC1FFF64931C25D70B6E12033CB9D4B0A2E176D4A1CF86BBA3B349A</hash>
+        <hash alg="SHA-512">441CEE887F2EFC7BFC50714F6638FEC0999FEE0CE3608DED1D54359C54C7FCD5A6DD56D65082FE308711B09C6909BA9A1BF46168EB78B285479A6DE256FD3F93</hash>
       </hashes>
       <licenses>
         <license>
@@ -996,7 +996,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/Microsoft.Win32.SystemEvents@10.0.5</purl>
+      <purl>pkg:nuget/Microsoft.Win32.SystemEvents@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1006,18 +1006,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.android-arm.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">08F437B7A58E6284B64845264EE1EF733305F1B8C869AEB20B7168D73CE764273B34E2609356285D7A8B6DD5F41410C872DD0B66B32CD414122A4B2BE4DEAA9E</hash>
+        <hash alg="SHA-512">0F6E66ED36D065DE5910429E314162BBCA62F2F2F2838AC38E22F1F10F55DE36AF14B785984C1EEE2E3B42754146EEF3678347040F3E14C21D99D2160B73E135</hash>
       </hashes>
       <licenses>
         <license>
@@ -1025,7 +1025,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1035,18 +1035,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.android-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">3393923DA6D18C6C1B697908A22B21664338DAF6C2BF47B69F9579A04EBD34D6CBAF3870F6DE4E8725506CE7E1A0E7B95A18BE511A287311CD81C44F853E1E0B</hash>
+        <hash alg="SHA-512">E71D88A57FAB64FDC61AC82A678FA62937008044CDDF6704203E6E70F7798562897C3BC518B23809D3499C881A9789B3635B7AA118D5096F75615B38334B4FD1</hash>
       </hashes>
       <licenses>
         <license>
@@ -1054,7 +1054,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1064,18 +1064,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.android-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">99BE10B1AE874C2283DC07A15912B87CBB19950DAAFCE7E6CE365D2780BDCE390BBFE860353832B6FF67B2BC4E292FD5A78D3752E281C84E2CDDA724422249CA</hash>
+        <hash alg="SHA-512">B6B954F1DE4979F2A8BB3B917DF68E9A8FD7879144106CE0DFC4130A229C3E5726C307F4F31EF223F4E74D9366DE9013F54DFFC2AE4F2C56AD3DD51A9E234E96</hash>
       </hashes>
       <licenses>
         <license>
@@ -1083,7 +1083,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1093,18 +1093,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.android-x86.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">127C6D7DFB1EA26938BCC0A82DA6526355F4A562F7EC22A506BC91E7BAA419BFFD3739708572566D89567AD8795AB618584DB32816911502C1C4720986D4325B</hash>
+        <hash alg="SHA-512">1BC46D8EB0E96B5BD66315C1BFF60579A87B4DB780C2EDF58203C06421210C27A2B4E179CAC48A6DAFA82EC689E2DEF82E3E0F45346C49D6FFB71A2113F614D7</hash>
       </hashes>
       <licenses>
         <license>
@@ -1112,7 +1112,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1122,18 +1122,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-arm.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">62BBC609AD54AACB1132FFBA70CD616B347546B5D52F7BCB72F0AA056856CC15894A6AAF7ADCD086D4E52EDF7CC6414B06FE75739E8BC0A1F26879A684709CA1</hash>
+        <hash alg="SHA-512">3D049225CB362E2A793F112AA36CA8F0A6EE327F0B83473A65BFEBCB5225C72619FAA56AA645D5F88B8E197E6337210A551391A559536363AC99E454F077EFBD</hash>
       </hashes>
       <licenses>
         <license>
@@ -1141,7 +1141,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1151,18 +1151,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">D2AA50C14E1429218155E616C7606BC15F9CB81B1D1C2AFC58BCBD5D3632B17E091FA87BBBBCACBE6E407B44EA7A33803D27AA2FE7DD7FC84F0E787335B71A80</hash>
+        <hash alg="SHA-512">41A664C965C2D83096B1460F914EB7C28206B7194EC2D07891321B0E869E5DC78DD644F3FDD83A2E6538675A69FDA2B95A96AC30211BD9B1EC57C2E838F9EFF4</hash>
       </hashes>
       <licenses>
         <license>
@@ -1170,7 +1170,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1180,18 +1180,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-bionic-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">F94B8C622D1D8BDBCBA83CE9BF1CD2139C442579DC260D7774C4DFEF5FEF48049BE87E26E11C84833EC1C5ECB4985E1758708DBD45C6741EDF61EF241999168B</hash>
+        <hash alg="SHA-512">57B40B1C905A3209B33AE52AA4351D5BD49ED79414F0158F31AD03F28EF618EED79B9E10A2B9F90E08C803D0CC3F5DEBC1CCA693CDE8DFBE95CAA9F566EDCEA0</hash>
       </hashes>
       <licenses>
         <license>
@@ -1199,7 +1199,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1209,18 +1209,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-bionic-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">519C6D74308C955F869965FB72DF9FB73421BB8424CD0F2A0166FD297CA82585B30F10EA6159EB10FFFB7B0D79D1B9C73A1195734718ED26C21078D4A4039F0A</hash>
+        <hash alg="SHA-512">5DF8754A87138E68A3DF109D649549DC8DFE2912636569596420DDDD9C08D627C9023D8CB2481771FBC6A078107F0942568DE120737E547D412C88F98A3D7781</hash>
       </hashes>
       <licenses>
         <license>
@@ -1228,7 +1228,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1238,18 +1238,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-musl-arm.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">435B6853999DFC6C0A75F6618229FD8AC2C0E5E2ACC7F4B8BA9770555879D06344E83180B5E37DB420300A21CD04B2B72FCF5ADF7E4C0B126845D0C7ADD4B0E4</hash>
+        <hash alg="SHA-512">A7CB0D65E11E279CF235822E0F62D675AA478C01A9204F68F5D47BCB32B07E5FAD8905381A62C8A320745F959A26FD79D68697119EDE5CDE100F2F942F9B68CD</hash>
       </hashes>
       <licenses>
         <license>
@@ -1257,7 +1257,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1267,18 +1267,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-musl-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">41CF618844AB0868FEC90B12777F2655EEB7EB7E1DF24D409102627E820CEE00C50569F3EED18E782C33AC87FEC1814B218A5DA3EF44E7DDB35670274BA81184</hash>
+        <hash alg="SHA-512">C13599A5DE50B2A6B76082E8E62BE772CC07B822508542CFF620A3E8C3BD6DF3E82D7ED5EC65E96CB8A0639D52D95860E3100AC7838C7009377015DB61FA67A1</hash>
       </hashes>
       <licenses>
         <license>
@@ -1286,7 +1286,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1296,18 +1296,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-musl-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">6880A8509F677AB0F1764CE3F95AF53C56B1E07E1D8F7EA3600237ECA120B6C986B7858D21C16E92DD0A56725590FE80379DEDF80213F33C1BA746CCE0A98FF6</hash>
+        <hash alg="SHA-512">F7602F04A8AB3F01050C440C60F7D85DDD05EE04FF5E7230AC54F2F274ADC4A8223DF9072ECF6B9DCD9CED5C07B88EE212E63A4E26DB91F3A96CB21F210A8DA1</hash>
       </hashes>
       <licenses>
         <license>
@@ -1315,7 +1315,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1325,18 +1325,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.linux-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">F3AB939D05636C2CA89286F5F14A8400E211714CCDFF307E8C2DDD602D003C214F7A109373CF48E0FC9263B2D5FFCAF34AB3E24BE939C74EAD5266989A373394</hash>
+        <hash alg="SHA-512">54A022FBFEDF33DE143CC6B64DF2DF0ECC90754D65EFA147D7643496D96CA58FF54643A627D8099D847CAF9EC8581A1156C99B9AB718EB5BBFB4BA95EDBDDEE5</hash>
       </hashes>
       <licenses>
         <license>
@@ -1344,7 +1344,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1354,18 +1354,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.maccatalyst-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">56242BB46C2F2E0D27122464302D33516BE1ED51393F6F122A598484030FC1FDB3A52A94836A26A5E62D34839E06FC05E057D5384BE043E34FF35BF0D8959D15</hash>
+        <hash alg="SHA-512">C454923F7ACAF199E22650C10AF981A5C775C0B99B8139113884C3C1C0DEB0DCBBA2175E49712ABEBD219072A968ACCD08F5FAF99AA8513E15B28967808AA583</hash>
       </hashes>
       <licenses>
         <license>
@@ -1373,7 +1373,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1383,18 +1383,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.maccatalyst-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">7C53AB1EAA715D42D8F23B2C49567CAB548F54154E276957028FFB3D1C13B2359DF4FD72C6EFEBAEFE3240BFA90E7BD9C1231A45ED903CB4587EE9CA81CAC0FD</hash>
+        <hash alg="SHA-512">0A69E3D7DE9476093B93A66269E680657E4CAE929AB182FA0119190226C5A5B36F350B692B2A4DEF71A368F31A7687E0A40D1E6AE7181FF29323F1DB42B1E9B3</hash>
       </hashes>
       <licenses>
         <license>
@@ -1402,7 +1402,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1412,18 +1412,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">1DDB9B629ADD2FD696BD2D96D0B60B1D8149C086F68CBFC9BBAF04B5663AF1A391476F3E17BA257CD21B7F2BD02F9C2482926FDEF592D7F7AF39623D26A267BF</hash>
+        <hash alg="SHA-512">0897F6AB57CEDFA7EDF46A760FC229CB9F01FE4DABB4B9DE541A1E85852AA7E1C028AF967478047F92D6BA705D01F7ED103508E4E2EBA23D504A0F08083A2777</hash>
       </hashes>
       <licenses>
         <license>
@@ -1431,7 +1431,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1441,18 +1441,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.osx-arm64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">5EA44A220697ED3B51538D5156F49412B4D099C1A2EAFB0DA22905F0DD558E1873475C70D4B22BB0A8199A57C145B468770C1BBC7F8D96B7000FBE17C0CC9B8E</hash>
+        <hash alg="SHA-512">2D7B292751A4C564A976E1F9FFEEBD9090EE03520390E3BF924F371F17A2DCAB479F54915EDE2D30DFB740A8D6CD1FB945E11432254395D95F677D524C870B44</hash>
       </hashes>
       <licenses>
         <license>
@@ -1460,7 +1460,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1470,18 +1470,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>runtime.osx-x64.runtime.native.System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Internal implementation package not meant for direct consumption. Please do not reference directly.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">40A92EDC419616D2D2430D21B4F88FF81BADEFF04ACF622690AB990B90F476FD0575E9C683EA737FF57D64C19AC85C9A27DB0BB2885D0D88FAC71DC6E8969DE6</hash>
+        <hash alg="SHA-512">7E588BDF3B7AD5405C0FE6754FCE759294D4859BA3E7D9F836D4D6D818BB32B636DDE77BF1BD8170167C5194C1ECE05E6A631BE7AD29ED5EEAB71062EC242991</hash>
       </hashes>
       <licenses>
         <license>
@@ -1489,7 +1489,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1499,18 +1499,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3">
+    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.3.1">
       <authors>
         <author>
           <name>domaindrivendev</name>
         </author>
       </authors>
       <name>Swashbuckle.AspNetCore.Swagger</name>
-      <version>10.2.3</version>
+      <version>10.3.1</version>
       <description>Middleware to expose Swagger JSON endpoints from APIs built on ASP.NET Core</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">9BA227C1E1AA2BB673665A8EC26DD83E55641F8B7769CE394AD4D4DB5BBA2901C39E649AD6F37DD2E191A8CC41B941B07D86CB1A85A39623408BB8AD71C2C37D</hash>
+        <hash alg="SHA-512">225BFBBCB54B5C4D55EA0DBE2A8A45C2EC2BA30B48DD96648D7265B740D410EB9E68C026534380B09E6BFB8BCFDC1E7D12ED1E99E66E5C5DD19AA7BF843D9F85</hash>
       </hashes>
       <licenses>
         <license>
@@ -1518,7 +1518,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>Copyright (c) 2016-2026 Richard Morris</copyright>
-      <purl>pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3</purl>
+      <purl>pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.3.1</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/domaindrivendev/Swashbuckle.AspNetCore</url>
@@ -1528,18 +1528,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3">
+    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.3.1">
       <authors>
         <author>
           <name>domaindrivendev</name>
         </author>
       </authors>
       <name>Swashbuckle.AspNetCore.SwaggerGen</name>
-      <version>10.2.3</version>
+      <version>10.3.1</version>
       <description>Swagger Generator for APIs built on ASP.NET Core</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">71322FE48BA37C1C77BE0292419E1F993C6E39819BEA0CABFB2FB83B930BE28ACED0300BE9D45ABE0FF410E43667509D7FFE83FCC175612F657729C716E2D833</hash>
+        <hash alg="SHA-512">7049DC1E962B4E6366321C49B12D47ADA52CB3ADEA55E20777D1504BBF4195DABFECA42F7E2A7565924EB3C573263B8957A57A272DC44A3250BEA18C5EC4C5CB</hash>
       </hashes>
       <licenses>
         <license>
@@ -1547,7 +1547,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>Copyright (c) 2016-2026 Richard Morris</copyright>
-      <purl>pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3</purl>
+      <purl>pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.3.1</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/domaindrivendev/Swashbuckle.AspNetCore</url>
@@ -1557,18 +1557,18 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3">
+    <component type="library" bom-ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.3.1">
       <authors>
         <author>
           <name>domaindrivendev</name>
         </author>
       </authors>
       <name>Swashbuckle.AspNetCore.SwaggerUI</name>
-      <version>10.2.3</version>
+      <version>10.3.1</version>
       <description>Middleware to expose an embedded version of the swagger-ui from an ASP.NET Core application</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">046AFDDFF3AAB45262915A4F839371DC9BA5D63C16AE894C721DF75E437F3AEAC03B7F688189B9D8E089ED215EBFB4CF28AAF6F77AE1A219CA79CA70B21E7976</hash>
+        <hash alg="SHA-512">D6BB5700F606270EE3629DAE36E90A53565EB9B8CF5841E2695A7789F8DD78C73B73D0B87F43A0217368B261655F7238F9F462B57D490174B43CA8CA4B9D0DFE</hash>
       </hashes>
       <licenses>
         <license>
@@ -1576,7 +1576,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>Copyright (c) 2016-2026 Richard Morris</copyright>
-      <purl>pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3</purl>
+      <purl>pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.3.1</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/domaindrivendev/Swashbuckle.AspNetCore</url>
@@ -1615,14 +1615,14 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/System.Drawing.Common@10.0.5">
+    <component type="library" bom-ref="pkg:nuget/System.Drawing.Common@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>System.Drawing.Common</name>
-      <version>10.0.5</version>
+      <version>10.0.16</version>
       <description>Provides access to GDI+ graphics functionality.
 
       Commonly Used Types:
@@ -1636,7 +1636,7 @@ Microsoft.Win32.SystemEvents</description>
       Since .NET 7, non-Windows platforms are not supported, even with the runtime configuration switch. See https://aka.ms/systemdrawingnonwindows for more information.</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">0DFDEF04964A64CC5A78071D17CA1E7E701758DCF6AF114D3A1DC91E2645696D5242425B369C32C1441BF1CB4BE3EE468AB727629EE47512F0449C39F5839276</hash>
+        <hash alg="SHA-512">C6DBBFCCDF14FB5E36AE394DB39CCDFA24E3122B4130D1E98398A1ED8D9694A4D8A73EC17DB51DBA7FBD95F909BDF4D69D510377E1B247C4826EAC14AB589660</hash>
       </hashes>
       <licenses>
         <license>
@@ -1644,7 +1644,7 @@ Microsoft.Win32.SystemEvents</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/System.Drawing.Common@10.0.5</purl>
+      <purl>pkg:nuget/System.Drawing.Common@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://github.com/dotnet/winforms</url>
@@ -1683,21 +1683,21 @@ Microsoft.Win32.SystemEvents</description>
         </reference>
       </externalReferences>
     </component>
-    <component type="library" bom-ref="pkg:nuget/System.IO.Ports@10.0.11">
+    <component type="library" bom-ref="pkg:nuget/System.IO.Ports@10.0.16">
       <authors>
         <author>
           <name>Microsoft</name>
         </author>
       </authors>
       <name>System.IO.Ports</name>
-      <version>10.0.11</version>
+      <version>10.0.16</version>
       <description>Provides classes for controlling serial ports.
 
 Commonly Used Types:
 System.IO.Ports.SerialPort</description>
       <scope>required</scope>
       <hashes>
-        <hash alg="SHA-512">2980F80E64DBE3B968A03F8CE66693212711C80A1897953F90B394DF2973937962FB18C20CB3DADE19843327540369332C1C5E1F646D4771A69CC15CFA651114</hash>
+        <hash alg="SHA-512">6E7D2857CBFB61C1F297AA82D33F02D6A7044DC9A44CD6B6E9FFC778DCBCFFDC995D4DFDEA56635B34CC6490BC8C61CDD050B762757029A5CBC3FF4DDEE4BC53</hash>
       </hashes>
       <licenses>
         <license>
@@ -1705,7 +1705,7 @@ System.IO.Ports.SerialPort</description>
         </license>
       </licenses>
       <copyright>© Microsoft Corporation. All rights reserved.</copyright>
-      <purl>pkg:nuget/System.IO.Ports@10.0.11</purl>
+      <purl>pkg:nuget/System.IO.Ports@10.0.16</purl>
       <externalReferences>
         <reference type="website">
           <url>https://dot.net/</url>
@@ -1749,39 +1749,72 @@ System.Management.SelectQuery</description>
         </reference>
       </externalReferences>
     </component>
+    <component type="library" bom-ref="pkg:nuget/YamlDotNet@18.1.2">
+      <authors>
+        <author>
+          <name>Antoine Aubry</name>
+        </author>
+      </authors>
+      <name>YamlDotNet</name>
+      <version>18.1.2</version>
+      <description>YamlDotNet is a .NET library for YAML. YamlDotNet provides low level parsing and emitting of YAML as well as a high level object model similar to XmlDocument. A serialization library is also included that allows to read and write objects from and to YAML streams.</description>
+      <scope>required</scope>
+      <hashes>
+        <hash alg="SHA-512">951D735FB1DB2A534CCA319767CDE8361A9D20187B1AC1B0ED3662D0EE924A652DCBF0044A2FB15A651E4CAAF25F4DD9580FA69709B4F9A3ECFE7738EBF25445</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <copyright>Copyright (c) Antoine Aubry and contributors</copyright>
+      <purl>pkg:nuget/YamlDotNet@18.1.2</purl>
+      <externalReferences>
+        <reference type="website">
+          <url>https://github.com/aaubry/YamlDotNet/wiki</url>
+        </reference>
+        <reference type="vcs">
+          <url>https://github.com/aaubry/YamlDotNet</url>
+        </reference>
+      </externalReferences>
+    </component>
   </components>
   <dependencies>
-    <dependency ref="ModbusExplorer@10.1.1">
+    <dependency ref="ModbusExplorer@10.3.0">
       <dependency ref="pkg:nuget/IctBaden.Dialogs@10.0.0" />
-      <dependency ref="pkg:nuget/IctBaden.Framework@10.0.0" />
-      <dependency ref="pkg:nuget/IctBaden.Modbus@10.3.3" />
-      <dependency ref="pkg:nuget/IctBaden.Stonehenge4@10.3.1" />
-      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3" />
-      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3" />
+      <dependency ref="pkg:nuget/IctBaden.Framework@10.1.0" />
+      <dependency ref="pkg:nuget/IctBaden.Modbus@10.5.0" />
+      <dependency ref="pkg:nuget/IctBaden.Stonehenge4@10.3.9" />
+      <dependency ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16" />
+      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.3.1" />
+      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.3.1" />
+      <dependency ref="pkg:nuget/YamlDotNet@18.1.2" />
     </dependency>
     <dependency ref="pkg:nuget/BCrypt.Net-Next@4.2.0" />
-    <dependency ref="pkg:nuget/HttpMultipartParser@10.0.0">
+    <dependency ref="pkg:nuget/HttpMultipartParser@10.0.1">
       <dependency ref="pkg:nuget/Microsoft.IO.RecyclableMemoryStream@3.0.1" />
     </dependency>
     <dependency ref="pkg:nuget/IctBaden.Dialogs@10.0.0" />
-    <dependency ref="pkg:nuget/IctBaden.Framework@10.0.0">
-      <dependency ref="pkg:nuget/System.Drawing.Common@10.0.5" />
+    <dependency ref="pkg:nuget/IctBaden.Framework@10.1.0">
+      <dependency ref="pkg:nuget/System.Drawing.Common@10.0.16" />
       <dependency ref="pkg:nuget/System.Management@10.0.5" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/IctBaden.Modbus@10.3.3">
-      <dependency ref="pkg:nuget/IctBaden.Framework@10.0.0" />
-      <dependency ref="pkg:nuget/System.IO.Ports@10.0.11" />
+    <dependency ref="pkg:nuget/IctBaden.Modbus@10.5.0">
+      <dependency ref="pkg:nuget/IctBaden.Framework@10.1.0" />
+      <dependency ref="pkg:nuget/System.IO.Ports@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/IctBaden.Stonehenge4@10.3.1">
+    <dependency ref="pkg:nuget/IctBaden.Stonehenge4@10.3.9">
       <dependency ref="pkg:nuget/BCrypt.Net-Next@4.2.0" />
-      <dependency ref="pkg:nuget/HttpMultipartParser@10.0.0" />
-      <dependency ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.11" />
+      <dependency ref="pkg:nuget/HttpMultipartParser@10.0.1" />
+      <dependency ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.12" />
       <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.CSharp.Scripting@5.9.0" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.11">
+    <dependency ref="pkg:nuget/Microsoft.AspNetCore.Authentication.JwtBearer@10.0.12">
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.Protocols.OpenIdConnect@8.19.2" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2" />
+    <dependency ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16" />
     <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0-1.26328.17" />
     <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.Common@5.9.0">
       <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0-1.26328.17" />
@@ -1800,58 +1833,58 @@ System.Management.SelectQuery</description>
       <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.Analyzers@5.9.0-1.26328.17" />
       <dependency ref="pkg:nuget/Microsoft.CodeAnalysis.Common@5.9.0" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
-    <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Console@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Configuration@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Logging@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Logging.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Options.ConfigurationExtensions@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Configuration.Binder@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.5" />
-      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Options@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Extensions.DependencyInjection.Abstractions@10.0.16" />
+      <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.5" />
+    <dependency ref="pkg:nuget/Microsoft.Extensions.Primitives@10.0.16" />
     <dependency ref="pkg:nuget/Microsoft.IdentityModel.Abstractions@8.19.2" />
     <dependency ref="pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2">
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2" />
@@ -1867,66 +1900,67 @@ System.Management.SelectQuery</description>
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2" />
     </dependency>
     <dependency ref="pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2">
-      <dependency ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.2" />
+      <dependency ref="pkg:nuget/Microsoft.Bcl.Cryptography@10.0.16" />
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.Logging@8.19.2" />
     </dependency>
     <dependency ref="pkg:nuget/Microsoft.IO.RecyclableMemoryStream@3.0.1" />
     <dependency ref="pkg:nuget/Microsoft.OpenApi@2.7.5" />
-    <dependency ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.5" />
-    <dependency ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.11">
-      <dependency ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.11" />
-      <dependency ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.11" />
+    <dependency ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.16">
+      <dependency ref="pkg:nuget/runtime.android-arm.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.android-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.android-x64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.android-x86.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-arm.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-bionic-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-bionic-x64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-musl-arm.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-musl-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-musl-x64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.linux-x64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.maccatalyst-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.maccatalyst-x64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.16" />
+      <dependency ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.16" />
     </dependency>
-    <dependency ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.11" />
-    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3">
+    <dependency ref="pkg:nuget/runtime.osx-arm64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/runtime.osx-x64.runtime.native.System.IO.Ports@10.0.16" />
+    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.3.1">
       <dependency ref="pkg:nuget/Microsoft.OpenApi@2.7.5" />
     </dependency>
-    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.2.3">
-      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.2.3" />
+    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerGen@10.3.1">
+      <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.Swagger@10.3.1" />
     </dependency>
-    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.2.3" />
+    <dependency ref="pkg:nuget/Swashbuckle.AspNetCore.SwaggerUI@10.3.1" />
     <dependency ref="pkg:nuget/System.CodeDom@10.0.5" />
-    <dependency ref="pkg:nuget/System.Drawing.Common@10.0.5">
-      <dependency ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.5" />
+    <dependency ref="pkg:nuget/System.Drawing.Common@10.0.16">
+      <dependency ref="pkg:nuget/Microsoft.Win32.SystemEvents@10.0.16" />
     </dependency>
     <dependency ref="pkg:nuget/System.IdentityModel.Tokens.Jwt@8.19.2">
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.JsonWebTokens@8.19.2" />
       <dependency ref="pkg:nuget/Microsoft.IdentityModel.Tokens@8.19.2" />
     </dependency>
-    <dependency ref="pkg:nuget/System.IO.Ports@10.0.11">
-      <dependency ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.11" />
+    <dependency ref="pkg:nuget/System.IO.Ports@10.0.16">
+      <dependency ref="pkg:nuget/runtime.native.System.IO.Ports@10.0.16" />
     </dependency>
     <dependency ref="pkg:nuget/System.Management@10.0.5">
       <dependency ref="pkg:nuget/System.CodeDom@10.0.5" />
     </dependency>
+    <dependency ref="pkg:nuget/YamlDotNet@18.1.2" />
   </dependencies>
 </bom>

@@ -1,0 +1,150 @@
+Name: Hager SM102E
+ProductUrl: "https://www.hager.com"
+OrderNumber: SM102E
+Version: Modbus
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 790
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen.
+        Address: 792
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen.
+        Address: 794
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 796
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 856
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 858
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 788
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 782
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 784
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 786
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX2
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 768
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 770
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 772
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A

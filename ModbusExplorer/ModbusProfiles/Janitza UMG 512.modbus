@@ -1,0 +1,4232 @@
+Name: Janitza UMG 512-PRO
+ProductUrl: "https://www.janitza.com/files/download/manuals/current/UMG512/janitza-mal-umg512-en.pdf"
+OrderNumber: UMG 512-PRO
+Version: Modbus-address and Formulary
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Harmonische
+        Name: "Harmonic I L1 0 (IL1)"
+        Id: UMG512_895
+        Description: "_FFT_IL1[0] Harmonic I L1"
+        Address: 895
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 1 (IL1)"
+        Id: UMG512_897
+        Description: "_FFT_IL1[1] Harmonic I L1"
+        Address: 897
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 2 (IL1)"
+        Id: UMG512_899
+        Description: "_FFT_IL1[2] Harmonic I L1"
+        Address: 899
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 3 (IL1)"
+        Id: UMG512_901
+        Description: "_FFT_IL1[3] Harmonic I L1"
+        Address: 901
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 4 (IL1)"
+        Id: UMG512_903
+        Description: "_FFT_IL1[4] Harmonic I L1"
+        Address: 903
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 5 (IL1)"
+        Id: UMG512_905
+        Description: "_FFT_IL1[5] Harmonic I L1"
+        Address: 905
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 6 (IL1)"
+        Id: UMG512_907
+        Description: "_FFT_IL1[6] Harmonic I L1"
+        Address: 907
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 7 (IL1)"
+        Id: UMG512_909
+        Description: "_FFT_IL1[7] Harmonic I L1"
+        Address: 909
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 8 (IL1)"
+        Id: UMG512_911
+        Description: "_FFT_IL1[8] Harmonic I L1"
+        Address: 911
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 9 (IL1)"
+        Id: UMG512_913
+        Description: "_FFT_IL1[9] Harmonic I L1"
+        Address: 913
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 10 (IL1)"
+        Id: UMG512_915
+        Description: "_FFT_IL1[10] Harmonic I L1"
+        Address: 915
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 11 (IL1)"
+        Id: UMG512_917
+        Description: "_FFT_IL1[11] Harmonic I L1"
+        Address: 917
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 12 (IL1)"
+        Id: UMG512_919
+        Description: "_FFT_IL1[12] Harmonic I L1"
+        Address: 919
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 13 (IL1)"
+        Id: UMG512_921
+        Description: "_FFT_IL1[13] Harmonic I L1"
+        Address: 921
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 14 (IL1)"
+        Id: UMG512_923
+        Description: "_FFT_IL1[14] Harmonic I L1"
+        Address: 923
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 15 (IL1)"
+        Id: UMG512_925
+        Description: "_FFT_IL1[15] Harmonic I L1"
+        Address: 925
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 16 (IL1)"
+        Id: UMG512_927
+        Description: "_FFT_IL1[16] Harmonic I L1"
+        Address: 927
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 17 (IL1)"
+        Id: UMG512_929
+        Description: "_FFT_IL1[17] Harmonic I L1"
+        Address: 929
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 18 (IL1)"
+        Id: UMG512_931
+        Description: "_FFT_IL1[18] Harmonic I L1"
+        Address: 931
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 19 (IL1)"
+        Id: UMG512_933
+        Description: "_FFT_IL1[19] Harmonic I L1"
+        Address: 933
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 20 (IL1)"
+        Id: UMG512_935
+        Description: "_FFT_IL1[20] Harmonic I L1"
+        Address: 935
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 21 (IL1)"
+        Id: UMG512_937
+        Description: "_FFT_IL1[21] Harmonic I L1"
+        Address: 937
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 22 (IL1)"
+        Id: UMG512_939
+        Description: "_FFT_IL1[22] Harmonic I L1"
+        Address: 939
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 23 (IL1)"
+        Id: UMG512_941
+        Description: "_FFT_IL1[23] Harmonic I L1"
+        Address: 941
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 24 (IL1)"
+        Id: UMG512_943
+        Description: "_FFT_IL1[24] Harmonic I L1"
+        Address: 943
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 25 (IL1)"
+        Id: UMG512_945
+        Description: "_FFT_IL1[25] Harmonic I L1"
+        Address: 945
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 26 (IL1)"
+        Id: UMG512_947
+        Description: "_FFT_IL1[26] Harmonic I L1"
+        Address: 947
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 27 (IL1)"
+        Id: UMG512_949
+        Description: "_FFT_IL1[27] Harmonic I L1"
+        Address: 949
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 28 (IL1)"
+        Id: UMG512_951
+        Description: "_FFT_IL1[28] Harmonic I L1"
+        Address: 951
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 29 (IL1)"
+        Id: UMG512_953
+        Description: "_FFT_IL1[29] Harmonic I L1"
+        Address: 953
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 30 (IL1)"
+        Id: UMG512_955
+        Description: "_FFT_IL1[30] Harmonic I L1"
+        Address: 955
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 31 (IL1)"
+        Id: UMG512_957
+        Description: "_FFT_IL1[31] Harmonic I L1"
+        Address: 957
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 32 (IL1)"
+        Id: UMG512_959
+        Description: "_FFT_IL1[32] Harmonic I L1"
+        Address: 959
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 33 (IL1)"
+        Id: UMG512_961
+        Description: "_FFT_IL1[33] Harmonic I L1"
+        Address: 961
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 34 (IL1)"
+        Id: UMG512_963
+        Description: "_FFT_IL1[34] Harmonic I L1"
+        Address: 963
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 35 (IL1)"
+        Id: UMG512_965
+        Description: "_FFT_IL1[35] Harmonic I L1"
+        Address: 965
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 36 (IL1)"
+        Id: UMG512_967
+        Description: "_FFT_IL1[36] Harmonic I L1"
+        Address: 967
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 37 (IL1)"
+        Id: UMG512_969
+        Description: "_FFT_IL1[37] Harmonic I L1"
+        Address: 969
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 38 (IL1)"
+        Id: UMG512_971
+        Description: "_FFT_IL1[38] Harmonic I L1"
+        Address: 971
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 39 (IL1)"
+        Id: UMG512_973
+        Description: "_FFT_IL1[39] Harmonic I L1"
+        Address: 973
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 40 (IL1)"
+        Id: UMG512_975
+        Description: "_FFT_IL1[40] Harmonic I L1"
+        Address: 975
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 41 (IL1)"
+        Id: UMG512_977
+        Description: "_FFT_IL1[41] Harmonic I L1"
+        Address: 977
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 42 (IL1)"
+        Id: UMG512_979
+        Description: "_FFT_IL1[42] Harmonic I L1"
+        Address: 979
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 43 (IL1)"
+        Id: UMG512_981
+        Description: "_FFT_IL1[43] Harmonic I L1"
+        Address: 981
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 44 (IL1)"
+        Id: UMG512_983
+        Description: "_FFT_IL1[44] Harmonic I L1"
+        Address: 983
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 45 (IL1)"
+        Id: UMG512_985
+        Description: "_FFT_IL1[45] Harmonic I L1"
+        Address: 985
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 46 (IL1)"
+        Id: UMG512_987
+        Description: "_FFT_IL1[46] Harmonic I L1"
+        Address: 987
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 47 (IL1)"
+        Id: UMG512_989
+        Description: "_FFT_IL1[47] Harmonic I L1"
+        Address: 989
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 48 (IL1)"
+        Id: UMG512_991
+        Description: "_FFT_IL1[48] Harmonic I L1"
+        Address: 991
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 49 (IL1)"
+        Id: UMG512_993
+        Description: "_FFT_IL1[49] Harmonic I L1"
+        Address: 993
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 50 (IL1)"
+        Id: UMG512_995
+        Description: "_FFT_IL1[50] Harmonic I L1"
+        Address: 995
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 51 (IL1)"
+        Id: UMG512_997
+        Description: "_FFT_IL1[51] Harmonic I L1"
+        Address: 997
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 52 (IL1)"
+        Id: UMG512_999
+        Description: "_FFT_IL1[52] Harmonic I L1"
+        Address: 999
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 53 (IL1)"
+        Id: UMG512_1001
+        Description: "_FFT_IL1[53] Harmonic I L1"
+        Address: 1001
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 54 (IL1)"
+        Id: UMG512_1003
+        Description: "_FFT_IL1[54] Harmonic I L1"
+        Address: 1003
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 55 (IL1)"
+        Id: UMG512_1005
+        Description: "_FFT_IL1[55] Harmonic I L1"
+        Address: 1005
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 56 (IL1)"
+        Id: UMG512_1007
+        Description: "_FFT_IL1[56] Harmonic I L1"
+        Address: 1007
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 57 (IL1)"
+        Id: UMG512_1009
+        Description: "_FFT_IL1[57] Harmonic I L1"
+        Address: 1009
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 58 (IL1)"
+        Id: UMG512_1011
+        Description: "_FFT_IL1[58] Harmonic I L1"
+        Address: 1011
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 59 (IL1)"
+        Id: UMG512_1013
+        Description: "_FFT_IL1[59] Harmonic I L1"
+        Address: 1013
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 60 (IL1)"
+        Id: UMG512_1015
+        Description: "_FFT_IL1[60] Harmonic I L1"
+        Address: 1015
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 61 (IL1)"
+        Id: UMG512_1017
+        Description: "_FFT_IL1[61] Harmonic I L1"
+        Address: 1017
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L1 62 (IL1)"
+        Id: UMG512_1019
+        Description: "_FFT_IL1[62] Harmonic I L1"
+        Address: 1019
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic, THD,U L1-N"
+        Id: UMG512_19110
+        Description: "_G_THD_ULN[0] Harmonic, THD,U L1-N"
+        Address: 19110
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic, THD,U L2-N"
+        Id: UMG512_19112
+        Description: "_G_THD_ULN[1] Harmonic, THD,U L2-N"
+        Address: 19112
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic, THD,U L3-N"
+        Id: UMG512_19114
+        Description: "_G_THD_ULN[2] Harmonic, THD,U L3-N"
+        Address: 19114
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic, THD,I L1"
+        Id: UMG512_19116
+        Description: "_G_THD_ILN[0] Harmonic, THD,I L1"
+        Address: 19116
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic, THD,I L2"
+        Id: UMG512_19118
+        Description: "_G_THD_ILN[1] Harmonic, THD,I L2"
+        Address: 19118
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic, THD,I L3"
+        Id: UMG512_19120
+        Description: "_G_THD_ILN[2] Harmonic, THD,I L3"
+        Address: 19120
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: "%"
+      - Group: Harmonische
+        Name: "Harmonic I L2 0 (IL2)"
+        Id: UMG512_1021
+        Description: "_FFT_IL2[0] Harmonic I L2"
+        Address: 1021
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 1 (IL2)"
+        Id: UMG512_1023
+        Description: "_FFT_IL2[1] Harmonic I L2"
+        Address: 1023
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 2 (IL2)"
+        Id: UMG512_1025
+        Description: "_FFT_IL2[2] Harmonic I L2"
+        Address: 1025
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 3 (IL2)"
+        Id: UMG512_1027
+        Description: "_FFT_IL2[3] Harmonic I L2"
+        Address: 1027
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 4 (IL2)"
+        Id: UMG512_1029
+        Description: "_FFT_IL2[4] Harmonic I L2"
+        Address: 1029
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 5 (IL2)"
+        Id: UMG512_1031
+        Description: "_FFT_IL2[5] Harmonic I L2"
+        Address: 1031
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 6 (IL2)"
+        Id: UMG512_1033
+        Description: "_FFT_IL2[6] Harmonic I L2"
+        Address: 1033
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 7 (IL2)"
+        Id: UMG512_1035
+        Description: "_FFT_IL2[7] Harmonic I L2"
+        Address: 1035
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 8 (IL2)"
+        Id: UMG512_1037
+        Description: "_FFT_IL2[8] Harmonic I L2"
+        Address: 1037
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 9 (IL2)"
+        Id: UMG512_1039
+        Description: "_FFT_IL2[9] Harmonic I L2"
+        Address: 1039
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 10 (IL2)"
+        Id: UMG512_1041
+        Description: "_FFT_IL2[10] Harmonic I L2"
+        Address: 1041
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 11 (IL2)"
+        Id: UMG512_1043
+        Description: "_FFT_IL2[11] Harmonic I L2"
+        Address: 1043
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 12 (IL2)"
+        Id: UMG512_1045
+        Description: "_FFT_IL2[12] Harmonic I L2"
+        Address: 1045
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 13 (IL2)"
+        Id: UMG512_1047
+        Description: "_FFT_IL2[13] Harmonic I L2"
+        Address: 1047
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 14 (IL2)"
+        Id: UMG512_1049
+        Description: "_FFT_IL2[14] Harmonic I L2"
+        Address: 1049
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 15 (IL2)"
+        Id: UMG512_1051
+        Description: "_FFT_IL2[15] Harmonic I L2"
+        Address: 1051
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 16 (IL2)"
+        Id: UMG512_1053
+        Description: "_FFT_IL2[16] Harmonic I L2"
+        Address: 1053
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 17 (IL2)"
+        Id: UMG512_1055
+        Description: "_FFT_IL2[17] Harmonic I L2"
+        Address: 1055
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 18 (IL2)"
+        Id: UMG512_1057
+        Description: "_FFT_IL2[18] Harmonic I L2"
+        Address: 1057
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 19 (IL2)"
+        Id: UMG512_1059
+        Description: "_FFT_IL2[19] Harmonic I L2"
+        Address: 1059
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 20 (IL2)"
+        Id: UMG512_1061
+        Description: "_FFT_IL2[20] Harmonic I L2"
+        Address: 1061
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 21 (IL2)"
+        Id: UMG512_1063
+        Description: "_FFT_IL2[21] Harmonic I L2"
+        Address: 1063
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 22 (IL2)"
+        Id: UMG512_1065
+        Description: "_FFT_IL2[22] Harmonic I L2"
+        Address: 1065
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 23 (IL2)"
+        Id: UMG512_1067
+        Description: "_FFT_IL2[23] Harmonic I L2"
+        Address: 1067
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 24 (IL2)"
+        Id: UMG512_1069
+        Description: "_FFT_IL2[24] Harmonic I L2"
+        Address: 1069
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 25 (IL2)"
+        Id: UMG512_1071
+        Description: "_FFT_IL2[25] Harmonic I L2"
+        Address: 1071
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 26 (IL2)"
+        Id: UMG512_1073
+        Description: "_FFT_IL2[26] Harmonic I L2"
+        Address: 1073
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 27 (IL2)"
+        Id: UMG512_1075
+        Description: "_FFT_IL2[27] Harmonic I L2"
+        Address: 1075
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 28 (IL2)"
+        Id: UMG512_1077
+        Description: "_FFT_IL2[28] Harmonic I L2"
+        Address: 1077
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 29 (IL2)"
+        Id: UMG512_1079
+        Description: "_FFT_IL2[29] Harmonic I L2"
+        Address: 1079
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 30 (IL2)"
+        Id: UMG512_1081
+        Description: "_FFT_IL2[30] Harmonic I L2"
+        Address: 1081
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 31 (IL2)"
+        Id: UMG512_1083
+        Description: "_FFT_IL2[31] Harmonic I L2"
+        Address: 1083
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 32 (IL2)"
+        Id: UMG512_1085
+        Description: "_FFT_IL2[32] Harmonic I L2"
+        Address: 1085
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 33 (IL2)"
+        Id: UMG512_1087
+        Description: "_FFT_IL2[33] Harmonic I L2"
+        Address: 1087
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 34 (IL2)"
+        Id: UMG512_1089
+        Description: "_FFT_IL2[34] Harmonic I L2"
+        Address: 1089
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 35 (IL2)"
+        Id: UMG512_1091
+        Description: "_FFT_IL2[35] Harmonic I L2"
+        Address: 1091
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 36 (IL2)"
+        Id: UMG512_1093
+        Description: "_FFT_IL2[36] Harmonic I L2"
+        Address: 1093
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 37 (IL2)"
+        Id: UMG512_1095
+        Description: "_FFT_IL2[37] Harmonic I L2"
+        Address: 1095
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 38 (IL2)"
+        Id: UMG512_1097
+        Description: "_FFT_IL2[38] Harmonic I L2"
+        Address: 1097
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 39 (IL2)"
+        Id: UMG512_1099
+        Description: "_FFT_IL2[39] Harmonic I L2"
+        Address: 1099
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 40 (IL2)"
+        Id: UMG512_1101
+        Description: "_FFT_IL2[40] Harmonic I L2"
+        Address: 1101
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 41 (IL2)"
+        Id: UMG512_1103
+        Description: "_FFT_IL2[41] Harmonic I L2"
+        Address: 1103
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 42 (IL2)"
+        Id: UMG512_1105
+        Description: "_FFT_IL2[42] Harmonic I L2"
+        Address: 1105
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 43 (IL2)"
+        Id: UMG512_1107
+        Description: "_FFT_IL2[43] Harmonic I L2"
+        Address: 1107
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 44 (IL2)"
+        Id: UMG512_1109
+        Description: "_FFT_IL2[44] Harmonic I L2"
+        Address: 1109
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 45 (IL2)"
+        Id: UMG512_1111
+        Description: "_FFT_IL2[45] Harmonic I L2"
+        Address: 1111
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 46 (IL2)"
+        Id: UMG512_1113
+        Description: "_FFT_IL2[46] Harmonic I L2"
+        Address: 1113
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 47 (IL2)"
+        Id: UMG512_1115
+        Description: "_FFT_IL2[47] Harmonic I L2"
+        Address: 1115
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 48 (IL2)"
+        Id: UMG512_1117
+        Description: "_FFT_IL2[48] Harmonic I L2"
+        Address: 1117
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 49 (IL2)"
+        Id: UMG512_1119
+        Description: "_FFT_IL2[49] Harmonic I L2"
+        Address: 1119
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 50 (IL2)"
+        Id: UMG512_1121
+        Description: "_FFT_IL2[50] Harmonic I L2"
+        Address: 1121
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 51 (IL2)"
+        Id: UMG512_1123
+        Description: "_FFT_IL2[51] Harmonic I L2"
+        Address: 1123
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 52 (IL2)"
+        Id: UMG512_1125
+        Description: "_FFT_IL2[52] Harmonic I L2"
+        Address: 1125
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 53 (IL2)"
+        Id: UMG512_1127
+        Description: "_FFT_IL2[53] Harmonic I L2"
+        Address: 1127
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 54 (IL2)"
+        Id: UMG512_1129
+        Description: "_FFT_IL2[54] Harmonic I L2"
+        Address: 1129
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 55 (IL2)"
+        Id: UMG512_1131
+        Description: "_FFT_IL2[55] Harmonic I L2"
+        Address: 1131
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 56 (IL2)"
+        Id: UMG512_1133
+        Description: "_FFT_IL2[56] Harmonic I L2"
+        Address: 1133
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 57 (IL2)"
+        Id: UMG512_1135
+        Description: "_FFT_IL2[57] Harmonic I L2"
+        Address: 1135
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 58 (IL2)"
+        Id: UMG512_1137
+        Description: "_FFT_IL2[58] Harmonic I L2"
+        Address: 1137
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 59 (IL2)"
+        Id: UMG512_1139
+        Description: "_FFT_IL2[59] Harmonic I L2"
+        Address: 1139
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 60 (IL2)"
+        Id: UMG512_1141
+        Description: "_FFT_IL2[60] Harmonic I L2"
+        Address: 1141
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 61 (IL2)"
+        Id: UMG512_1143
+        Description: "_FFT_IL2[61] Harmonic I L2"
+        Address: 1143
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L2 62 (IL2)"
+        Id: UMG512_1145
+        Description: "_FFT_IL2[62] Harmonic I L2"
+        Address: 1145
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 0 (IL3)"
+        Id: UMG512_1147
+        Description: "_FFT_IL3[0] Harmonic I L3"
+        Address: 1147
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 1 (IL3)"
+        Id: UMG512_1149
+        Description: "_FFT_IL3[1] Harmonic I L3"
+        Address: 1149
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 2 (IL3)"
+        Id: UMG512_1151
+        Description: "_FFT_IL3[2] Harmonic I L3"
+        Address: 1151
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 3 (IL3)"
+        Id: UMG512_1153
+        Description: "_FFT_IL3[3] Harmonic I L3"
+        Address: 1153
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 4 (IL3)"
+        Id: UMG512_1155
+        Description: "_FFT_IL3[4] Harmonic I L3"
+        Address: 1155
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 5 (IL3)"
+        Id: UMG512_1157
+        Description: "_FFT_IL3[5] Harmonic I L3"
+        Address: 1157
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 6 (IL3)"
+        Id: UMG512_1159
+        Description: "_FFT_IL3[6] Harmonic I L3"
+        Address: 1159
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 7 (IL3)"
+        Id: UMG512_1161
+        Description: "_FFT_IL3[7] Harmonic I L3"
+        Address: 1161
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 8 (IL3)"
+        Id: UMG512_1163
+        Description: "_FFT_IL3[8] Harmonic I L3"
+        Address: 1163
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 9 (IL3)"
+        Id: UMG512_1165
+        Description: "_FFT_IL3[9] Harmonic I L3"
+        Address: 1165
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 10 (IL3)"
+        Id: UMG512_1167
+        Description: "_FFT_IL3[10] Harmonic I L3"
+        Address: 1167
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 11 (IL3)"
+        Id: UMG512_1169
+        Description: "_FFT_IL3[11] Harmonic I L3"
+        Address: 1169
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 12 (IL3)"
+        Id: UMG512_1171
+        Description: "_FFT_IL3[12] Harmonic I L3"
+        Address: 1171
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 13 (IL3)"
+        Id: UMG512_1173
+        Description: "_FFT_IL3[13] Harmonic I L3"
+        Address: 1173
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 14 (IL3)"
+        Id: UMG512_1175
+        Description: "_FFT_IL3[14] Harmonic I L3"
+        Address: 1175
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 15 (IL3)"
+        Id: UMG512_1177
+        Description: "_FFT_IL3[15] Harmonic I L3"
+        Address: 1177
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 16 (IL3)"
+        Id: UMG512_1179
+        Description: "_FFT_IL3[16] Harmonic I L3"
+        Address: 1179
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 17 (IL3)"
+        Id: UMG512_1181
+        Description: "_FFT_IL3[17] Harmonic I L3"
+        Address: 1181
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 18 (IL3)"
+        Id: UMG512_1183
+        Description: "_FFT_IL3[18] Harmonic I L3"
+        Address: 1183
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 19 (IL3)"
+        Id: UMG512_1185
+        Description: "_FFT_IL3[19] Harmonic I L3"
+        Address: 1185
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 20 (IL3)"
+        Id: UMG512_1187
+        Description: "_FFT_IL3[20] Harmonic I L3"
+        Address: 1187
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 21 (IL3)"
+        Id: UMG512_1189
+        Description: "_FFT_IL3[21] Harmonic I L3"
+        Address: 1189
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 22 (IL3)"
+        Id: UMG512_1191
+        Description: "_FFT_IL3[22] Harmonic I L3"
+        Address: 1191
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 23 (IL3)"
+        Id: UMG512_1193
+        Description: "_FFT_IL3[23] Harmonic I L3"
+        Address: 1193
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 24 (IL3)"
+        Id: UMG512_1195
+        Description: "_FFT_IL3[24] Harmonic I L3"
+        Address: 1195
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 25 (IL3)"
+        Id: UMG512_1197
+        Description: "_FFT_IL3[25] Harmonic I L3"
+        Address: 1197
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 26 (IL3)"
+        Id: UMG512_1199
+        Description: "_FFT_IL3[26] Harmonic I L3"
+        Address: 1199
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 27 (IL3)"
+        Id: UMG512_1201
+        Description: "_FFT_IL3[27] Harmonic I L3"
+        Address: 1201
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 28 (IL3)"
+        Id: UMG512_1203
+        Description: "_FFT_IL3[28] Harmonic I L3"
+        Address: 1203
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 29 (IL3)"
+        Id: UMG512_1205
+        Description: "_FFT_IL3[29] Harmonic I L3"
+        Address: 1205
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 30 (IL3)"
+        Id: UMG512_1207
+        Description: "_FFT_IL3[30] Harmonic I L3"
+        Address: 1207
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 31 (IL3)"
+        Id: UMG512_1209
+        Description: "_FFT_IL3[31] Harmonic I L3"
+        Address: 1209
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 32 (IL3)"
+        Id: UMG512_1211
+        Description: "_FFT_IL3[32] Harmonic I L3"
+        Address: 1211
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 33 (IL3)"
+        Id: UMG512_1213
+        Description: "_FFT_IL3[33] Harmonic I L3"
+        Address: 1213
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 34 (IL3)"
+        Id: UMG512_1215
+        Description: "_FFT_IL3[34] Harmonic I L3"
+        Address: 1215
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 35 (IL3)"
+        Id: UMG512_1217
+        Description: "_FFT_IL3[35] Harmonic I L3"
+        Address: 1217
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 36 (IL3)"
+        Id: UMG512_1219
+        Description: "_FFT_IL3[36] Harmonic I L3"
+        Address: 1219
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 37 (IL3)"
+        Id: UMG512_1221
+        Description: "_FFT_IL3[37] Harmonic I L3"
+        Address: 1221
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 38 (IL3)"
+        Id: UMG512_1223
+        Description: "_FFT_IL3[38] Harmonic I L3"
+        Address: 1223
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 39 (IL3)"
+        Id: UMG512_1225
+        Description: "_FFT_IL3[39] Harmonic I L3"
+        Address: 1225
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 40 (IL3)"
+        Id: UMG512_1227
+        Description: "_FFT_IL3[40] Harmonic I L3"
+        Address: 1227
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 41 (IL3)"
+        Id: UMG512_1229
+        Description: "_FFT_IL3[41] Harmonic I L3"
+        Address: 1229
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 42 (IL3)"
+        Id: UMG512_1231
+        Description: "_FFT_IL3[42] Harmonic I L3"
+        Address: 1231
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 43 (IL3)"
+        Id: UMG512_1233
+        Description: "_FFT_IL3[43] Harmonic I L3"
+        Address: 1233
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 44 (IL3)"
+        Id: UMG512_1235
+        Description: "_FFT_IL3[44] Harmonic I L3"
+        Address: 1235
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 45 (IL3)"
+        Id: UMG512_1237
+        Description: "_FFT_IL3[45] Harmonic I L3"
+        Address: 1237
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 46 (IL3)"
+        Id: UMG512_1239
+        Description: "_FFT_IL3[46] Harmonic I L3"
+        Address: 1239
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 47 (IL3)"
+        Id: UMG512_1241
+        Description: "_FFT_IL3[47] Harmonic I L3"
+        Address: 1241
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 48 (IL3)"
+        Id: UMG512_1243
+        Description: "_FFT_IL3[48] Harmonic I L3"
+        Address: 1243
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 49 (IL3)"
+        Id: UMG512_1245
+        Description: "_FFT_IL3[49] Harmonic I L3"
+        Address: 1245
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 50 (IL3)"
+        Id: UMG512_1247
+        Description: "_FFT_IL3[50] Harmonic I L3"
+        Address: 1247
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 51 (IL3)"
+        Id: UMG512_1249
+        Description: "_FFT_IL3[51] Harmonic I L3"
+        Address: 1249
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 52 (IL3)"
+        Id: UMG512_1251
+        Description: "_FFT_IL3[52] Harmonic I L3"
+        Address: 1251
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 53 (IL3)"
+        Id: UMG512_1253
+        Description: "_FFT_IL3[53] Harmonic I L3"
+        Address: 1253
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 54 (IL3)"
+        Id: UMG512_1255
+        Description: "_FFT_IL3[54] Harmonic I L3"
+        Address: 1255
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 55 (IL3)"
+        Id: UMG512_1257
+        Description: "_FFT_IL3[55] Harmonic I L3"
+        Address: 1257
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 56 (IL3)"
+        Id: UMG512_1259
+        Description: "_FFT_IL3[56] Harmonic I L3"
+        Address: 1259
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 57 (IL3)"
+        Id: UMG512_1261
+        Description: "_FFT_IL3[57] Harmonic I L3"
+        Address: 1261
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 58 (IL3)"
+        Id: UMG512_1263
+        Description: "_FFT_IL3[58] Harmonic I L3"
+        Address: 1263
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 59 (IL3)"
+        Id: UMG512_1265
+        Description: "_FFT_IL3[59] Harmonic I L3"
+        Address: 1265
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 60 (IL3)"
+        Id: UMG512_1267
+        Description: "_FFT_IL3[60] Harmonic I L3"
+        Address: 1267
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 61 (IL3)"
+        Id: UMG512_1269
+        Description: "_FFT_IL3[61] Harmonic I L3"
+        Address: 1269
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "Harmonic I L3 62 (IL3)"
+        Id: UMG512_1271
+        Description: "_FFT_IL3[62] Harmonic I L3"
+        Address: 1271
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Harmonische
+        Name: "1. Harmonic U L1 0 (UL1)"
+        Id: UMG512_391
+        Description: "_FFT_UL1[0] 1. Harmonic U L1"
+        Address: 391
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "2. Harmonic U L1 1 (UL1)"
+        Id: UMG512_393
+        Description: "_FFT_UL1[1] 2. Harmonic U L1"
+        Address: 393
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "3. Harmonic U L1 2 (UL1)"
+        Id: UMG512_395
+        Description: "_FFT_UL1[2] 3. Harmonic U L1"
+        Address: 395
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "4. Harmonic U L1 3 (UL1)"
+        Id: UMG512_397
+        Description: "_FFT_UL1[3] 4. Harmonic U L1"
+        Address: 397
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "5. Harmonic U L1 4 (UL1)"
+        Id: UMG512_399
+        Description: "_FFT_UL1[4] 5. Harmonic U L1"
+        Address: 399
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "6. Harmonic U L1 5 (UL1)"
+        Id: UMG512_401
+        Description: "_FFT_UL1[5] 6. Harmonic U L1"
+        Address: 401
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "7. Harmonic U L1 6 (UL1)"
+        Id: UMG512_403
+        Description: "_FFT_UL1[6] 7. Harmonic U L1"
+        Address: 403
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "8. Harmonic U L1 7 (UL1)"
+        Id: UMG512_405
+        Description: "_FFT_UL1[7] 8. Harmonic U L1"
+        Address: 405
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "9. Harmonic U L1 8 (UL1)"
+        Id: UMG512_407
+        Description: "_FFT_UL1[8] 9. Harmonic U L1"
+        Address: 407
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "10. Harmonic U L1 9 (UL1)"
+        Id: UMG512_409
+        Description: "_FFT_UL1[9] 10. Harmonic U L1"
+        Address: 409
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "11. Harmonic U L1 10 (UL1)"
+        Id: UMG512_411
+        Description: "_FFT_UL1[10] 11. Harmonic U L1"
+        Address: 411
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "12. Harmonic U L1 11 (UL1)"
+        Id: UMG512_413
+        Description: "_FFT_UL1[11] 12. Harmonic U L1"
+        Address: 413
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "13. Harmonic U L1 12 (UL1)"
+        Id: UMG512_415
+        Description: "_FFT_UL1[12] 13. Harmonic U L1"
+        Address: 415
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "14. Harmonic U L1 13 (UL1)"
+        Id: UMG512_417
+        Description: "_FFT_UL1[13] 14. Harmonic U L1"
+        Address: 417
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "15. Harmonic U L1 14 (UL1)"
+        Id: UMG512_419
+        Description: "_FFT_UL1[14] 15. Harmonic U L1"
+        Address: 419
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "16. Harmonic U L1 15 (UL1)"
+        Id: UMG512_421
+        Description: "_FFT_UL1[15] 16. Harmonic U L1"
+        Address: 421
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "17. Harmonic U L1 16 (UL1)"
+        Id: UMG512_423
+        Description: "_FFT_UL1[16] 17. Harmonic U L1"
+        Address: 423
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "18. Harmonic U L1 17 (UL1)"
+        Id: UMG512_425
+        Description: "_FFT_UL1[17] 18. Harmonic U L1"
+        Address: 425
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "19. Harmonic U L1 18 (UL1)"
+        Id: UMG512_427
+        Description: "_FFT_UL1[18] 19. Harmonic U L1"
+        Address: 427
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "20. Harmonic U L1 19 (UL1)"
+        Id: UMG512_429
+        Description: "_FFT_UL1[19] 20. Harmonic U L1"
+        Address: 429
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "21. Harmonic U L1 20 (UL1)"
+        Id: UMG512_431
+        Description: "_FFT_UL1[20] 21. Harmonic U L1"
+        Address: 431
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "22. Harmonic U L1 21 (UL1)"
+        Id: UMG512_433
+        Description: "_FFT_UL1[21] 22. Harmonic U L1"
+        Address: 433
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "23. Harmonic U L1 22 (UL1)"
+        Id: UMG512_435
+        Description: "_FFT_UL1[22] 23. Harmonic U L1"
+        Address: 435
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "24. Harmonic U L1 23 (UL1)"
+        Id: UMG512_437
+        Description: "_FFT_UL1[23] 24. Harmonic U L1"
+        Address: 437
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "25. Harmonic U L1 24 (UL1)"
+        Id: UMG512_439
+        Description: "_FFT_UL1[24] 25. Harmonic U L1"
+        Address: 439
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "26. Harmonic U L1 25 (UL1)"
+        Id: UMG512_441
+        Description: "_FFT_UL1[25] 26. Harmonic U L1"
+        Address: 441
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "27. Harmonic U L1 26 (UL1)"
+        Id: UMG512_443
+        Description: "_FFT_UL1[26] 27. Harmonic U L1"
+        Address: 443
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "28. Harmonic U L1 27 (UL1)"
+        Id: UMG512_445
+        Description: "_FFT_UL1[27] 28. Harmonic U L1"
+        Address: 445
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "29. Harmonic U L1 28 (UL1)"
+        Id: UMG512_447
+        Description: "_FFT_UL1[28] 29. Harmonic U L1"
+        Address: 447
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "30. Harmonic U L1 29 (UL1)"
+        Id: UMG512_449
+        Description: "_FFT_UL1[29] 30. Harmonic U L1"
+        Address: 449
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "31. Harmonic U L1 30 (UL1)"
+        Id: UMG512_451
+        Description: "_FFT_UL1[30] 31. Harmonic U L1"
+        Address: 451
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "32. Harmonic U L1 31 (UL1)"
+        Id: UMG512_453
+        Description: "_FFT_UL1[31] 32. Harmonic U L1"
+        Address: 453
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "33. Harmonic U L1 32 (UL1)"
+        Id: UMG512_455
+        Description: "_FFT_UL1[32] 33. Harmonic U L1"
+        Address: 455
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "34. Harmonic U L1 33 (UL1)"
+        Id: UMG512_457
+        Description: "_FFT_UL1[33] 34. Harmonic U L1"
+        Address: 457
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "35. Harmonic U L1 34 (UL1)"
+        Id: UMG512_459
+        Description: "_FFT_UL1[34] 35. Harmonic U L1"
+        Address: 459
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "36. Harmonic U L1 35 (UL1)"
+        Id: UMG512_461
+        Description: "_FFT_UL1[35] 36. Harmonic U L1"
+        Address: 461
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "37. Harmonic U L1 36 (UL1)"
+        Id: UMG512_463
+        Description: "_FFT_UL1[36] 37. Harmonic U L1"
+        Address: 463
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "38. Harmonic U L1 37 (UL1)"
+        Id: UMG512_465
+        Description: "_FFT_UL1[37] 38. Harmonic U L1"
+        Address: 465
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "39. Harmonic U L1 38 (UL1)"
+        Id: UMG512_467
+        Description: "_FFT_UL1[38] 39. Harmonic U L1"
+        Address: 467
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "40. Harmonic U L1 39 (UL1)"
+        Id: UMG512_469
+        Description: "_FFT_UL1[39] 40. Harmonic U L1"
+        Address: 469
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "41. Harmonic U L1 40 (UL1)"
+        Id: UMG512_471
+        Description: "_FFT_UL1[40] 41. Harmonic U L1"
+        Address: 471
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "42. Harmonic U L1 41 (UL1)"
+        Id: UMG512_473
+        Description: "_FFT_UL1[41] 42. Harmonic U L1"
+        Address: 473
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "43. Harmonic U L1 42 (UL1)"
+        Id: UMG512_475
+        Description: "_FFT_UL1[42] 43. Harmonic U L1"
+        Address: 475
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "44. Harmonic U L1 43 (UL1)"
+        Id: UMG512_477
+        Description: "_FFT_UL1[43] 44. Harmonic U L1"
+        Address: 477
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "45. Harmonic U L1 44 (UL1)"
+        Id: UMG512_479
+        Description: "_FFT_UL1[44] 45. Harmonic U L1"
+        Address: 479
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "46. Harmonic U L1 45 (UL1)"
+        Id: UMG512_481
+        Description: "_FFT_UL1[45] 46. Harmonic U L1"
+        Address: 481
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "47. Harmonic U L1 46 (UL1)"
+        Id: UMG512_483
+        Description: "_FFT_UL1[46] 47. Harmonic U L1"
+        Address: 483
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "48. Harmonic U L1 47 (UL1)"
+        Id: UMG512_485
+        Description: "_FFT_UL1[47] 48. Harmonic U L1"
+        Address: 485
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "49. Harmonic U L1 48 (UL1)"
+        Id: UMG512_487
+        Description: "_FFT_UL1[48] 49. Harmonic U L1"
+        Address: 487
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "50. Harmonic U L1 49 (UL1)"
+        Id: UMG512_489
+        Description: "_FFT_UL1[49] 50. Harmonic U L1"
+        Address: 489
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "51. Harmonic U L1 50 (UL1)"
+        Id: UMG512_491
+        Description: "_FFT_UL1[50] 51. Harmonic U L1"
+        Address: 491
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "52. Harmonic U L1 51 (UL1)"
+        Id: UMG512_493
+        Description: "_FFT_UL1[51] 52. Harmonic U L1"
+        Address: 493
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "53. Harmonic U L1 52 (UL1)"
+        Id: UMG512_495
+        Description: "_FFT_UL1[52] 53. Harmonic U L1"
+        Address: 495
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "54. Harmonic U L1 53 (UL1)"
+        Id: UMG512_497
+        Description: "_FFT_UL1[53] 54. Harmonic U L1"
+        Address: 497
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "55. Harmonic U L1 54 (UL1)"
+        Id: UMG512_499
+        Description: "_FFT_UL1[54] 55. Harmonic U L1"
+        Address: 499
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "56. Harmonic U L1 55 (UL1)"
+        Id: UMG512_501
+        Description: "_FFT_UL1[55] 56. Harmonic U L1"
+        Address: 501
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "57. Harmonic U L1 56 (UL1)"
+        Id: UMG512_503
+        Description: "_FFT_UL1[56] 57. Harmonic U L1"
+        Address: 503
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "58. Harmonic U L1 57 (UL1)"
+        Id: UMG512_505
+        Description: "_FFT_UL1[57] 58. Harmonic U L1"
+        Address: 505
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "59. Harmonic U L1 58 (UL1)"
+        Id: UMG512_507
+        Description: "_FFT_UL1[58] 59. Harmonic U L1"
+        Address: 507
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "60. Harmonic U L1 59 (UL1)"
+        Id: UMG512_509
+        Description: "_FFT_UL1[59] 60. Harmonic U L1"
+        Address: 509
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "61. Harmonic U L1 60 (UL1)"
+        Id: UMG512_511
+        Description: "_FFT_UL1[60] 61. Harmonic U L1"
+        Address: 511
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "62. Harmonic U L1 61 (UL1)"
+        Id: UMG512_513
+        Description: "_FFT_UL1[61] 62. Harmonic U L1"
+        Address: 513
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "63. Harmonic U L1 62 (UL1)"
+        Id: UMG512_515
+        Description: "_FFT_UL1[62] 63. Harmonic U L1"
+        Address: 515
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "1. Harmonic U L2 0 (UL2)"
+        Id: UMG512_517
+        Description: "_FFT_UL2[0] 1. Harmonic U L2"
+        Address: 517
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "2. Harmonic U L2 1 (UL2)"
+        Id: UMG512_519
+        Description: "_FFT_UL2[1] 2. Harmonic U L2"
+        Address: 519
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "3. Harmonic U L2 2 (UL2)"
+        Id: UMG512_521
+        Description: "_FFT_UL2[2] 3. Harmonic U L2"
+        Address: 521
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "4. Harmonic U L2 3 (UL2)"
+        Id: UMG512_523
+        Description: "_FFT_UL2[3] 4. Harmonic U L2"
+        Address: 523
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "5. Harmonic U L2 4 (UL2)"
+        Id: UMG512_525
+        Description: "_FFT_UL2[4] 5. Harmonic U L2"
+        Address: 525
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "6. Harmonic U L2 5 (UL2)"
+        Id: UMG512_527
+        Description: "_FFT_UL2[5] 6. Harmonic U L2"
+        Address: 527
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "7. Harmonic U L2 6 (UL2)"
+        Id: UMG512_529
+        Description: "_FFT_UL2[6] 7. Harmonic U L2"
+        Address: 529
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "8. Harmonic U L2 7 (UL2)"
+        Id: UMG512_531
+        Description: "_FFT_UL2[7] 8. Harmonic U L2"
+        Address: 531
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "9. Harmonic U L2 8 (UL2)"
+        Id: UMG512_533
+        Description: "_FFT_UL2[8] 9. Harmonic U L2"
+        Address: 533
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "10. Harmonic U L2 9 (UL2)"
+        Id: UMG512_535
+        Description: "_FFT_UL2[9] 10. Harmonic U L2"
+        Address: 535
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "11. Harmonic U L2 10 (UL2)"
+        Id: UMG512_537
+        Description: "_FFT_UL2[10] 11. Harmonic U L2"
+        Address: 537
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "12. Harmonic U L2 11 (UL2)"
+        Id: UMG512_539
+        Description: "_FFT_UL2[11] 12. Harmonic U L2"
+        Address: 539
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "13. Harmonic U L2 12 (UL2)"
+        Id: UMG512_541
+        Description: "_FFT_UL2[12] 13. Harmonic U L2"
+        Address: 541
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "14. Harmonic U L2 13 (UL2)"
+        Id: UMG512_543
+        Description: "_FFT_UL2[13] 14. Harmonic U L2"
+        Address: 543
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "15. Harmonic U L2 14 (UL2)"
+        Id: UMG512_545
+        Description: "_FFT_UL2[14] 15. Harmonic U L2"
+        Address: 545
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "16. Harmonic U L2 15 (UL2)"
+        Id: UMG512_547
+        Description: "_FFT_UL2[15] 16. Harmonic U L2"
+        Address: 547
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "17. Harmonic U L2 16 (UL2)"
+        Id: UMG512_549
+        Description: "_FFT_UL2[16] 17. Harmonic U L2"
+        Address: 549
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "18. Harmonic U L2 17 (UL2)"
+        Id: UMG512_551
+        Description: "_FFT_UL2[17] 18. Harmonic U L2"
+        Address: 551
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "19. Harmonic U L2 18 (UL2)"
+        Id: UMG512_553
+        Description: "_FFT_UL2[18] 19. Harmonic U L2"
+        Address: 553
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "20. Harmonic U L2 19 (UL2)"
+        Id: UMG512_555
+        Description: "_FFT_UL2[19] 20. Harmonic U L2"
+        Address: 555
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "21. Harmonic U L2 20 (UL2)"
+        Id: UMG512_557
+        Description: "_FFT_UL2[20] 21. Harmonic U L2"
+        Address: 557
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "22. Harmonic U L2 21 (UL2)"
+        Id: UMG512_559
+        Description: "_FFT_UL2[21] 22. Harmonic U L2"
+        Address: 559
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "23. Harmonic U L2 22 (UL2)"
+        Id: UMG512_561
+        Description: "_FFT_UL2[22] 23. Harmonic U L2"
+        Address: 561
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "24. Harmonic U L2 23 (UL2)"
+        Id: UMG512_563
+        Description: "_FFT_UL2[23] 24. Harmonic U L2"
+        Address: 563
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "25. Harmonic U L2 24 (UL2)"
+        Id: UMG512_565
+        Description: "_FFT_UL2[24] 25. Harmonic U L2"
+        Address: 565
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "26. Harmonic U L2 25 (UL2)"
+        Id: UMG512_567
+        Description: "_FFT_UL2[25] 26. Harmonic U L2"
+        Address: 567
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "27. Harmonic U L2 26 (UL2)"
+        Id: UMG512_569
+        Description: "_FFT_UL2[26] 27. Harmonic U L2"
+        Address: 569
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "28. Harmonic U L2 27 (UL2)"
+        Id: UMG512_571
+        Description: "_FFT_UL2[27] 28. Harmonic U L2"
+        Address: 571
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "29. Harmonic U L2 28 (UL2)"
+        Id: UMG512_573
+        Description: "_FFT_UL2[28] 29. Harmonic U L2"
+        Address: 573
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "30. Harmonic U L2 29 (UL2)"
+        Id: UMG512_575
+        Description: "_FFT_UL2[29] 30. Harmonic U L2"
+        Address: 575
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "31. Harmonic U L2 30 (UL2)"
+        Id: UMG512_577
+        Description: "_FFT_UL2[30] 31. Harmonic U L2"
+        Address: 577
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "32. Harmonic U L2 31 (UL2)"
+        Id: UMG512_579
+        Description: "_FFT_UL2[31] 32. Harmonic U L2"
+        Address: 579
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "33. Harmonic U L2 32 (UL2)"
+        Id: UMG512_581
+        Description: "_FFT_UL2[32] 33. Harmonic U L2"
+        Address: 581
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "34. Harmonic U L2 33 (UL2)"
+        Id: UMG512_583
+        Description: "_FFT_UL2[33] 34. Harmonic U L2"
+        Address: 583
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "35. Harmonic U L2 34 (UL2)"
+        Id: UMG512_585
+        Description: "_FFT_UL2[34] 35. Harmonic U L2"
+        Address: 585
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "36. Harmonic U L2 35 (UL2)"
+        Id: UMG512_587
+        Description: "_FFT_UL2[35] 36. Harmonic U L2"
+        Address: 587
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "37. Harmonic U L2 36 (UL2)"
+        Id: UMG512_589
+        Description: "_FFT_UL2[36] 37. Harmonic U L2"
+        Address: 589
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "38. Harmonic U L2 37 (UL2)"
+        Id: UMG512_591
+        Description: "_FFT_UL2[37] 38. Harmonic U L2"
+        Address: 591
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "39. Harmonic U L2 38 (UL2)"
+        Id: UMG512_593
+        Description: "_FFT_UL2[38] 39. Harmonic U L2"
+        Address: 593
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "40. Harmonic U L2 39 (UL2)"
+        Id: UMG512_595
+        Description: "_FFT_UL2[39] 40. Harmonic U L2"
+        Address: 595
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "41. Harmonic U L2 40 (UL2)"
+        Id: UMG512_597
+        Description: "_FFT_UL2[40] 41. Harmonic U L2"
+        Address: 597
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "42. Harmonic U L2 41 (UL2)"
+        Id: UMG512_599
+        Description: "_FFT_UL2[41] 42. Harmonic U L2"
+        Address: 599
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "43. Harmonic U L2 42 (UL2)"
+        Id: UMG512_601
+        Description: "_FFT_UL2[42] 43. Harmonic U L2"
+        Address: 601
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "44. Harmonic U L2 43 (UL2)"
+        Id: UMG512_603
+        Description: "_FFT_UL2[43] 44. Harmonic U L2"
+        Address: 603
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "45. Harmonic U L2 44 (UL2)"
+        Id: UMG512_605
+        Description: "_FFT_UL2[44] 45. Harmonic U L2"
+        Address: 605
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "46. Harmonic U L2 45 (UL2)"
+        Id: UMG512_607
+        Description: "_FFT_UL2[45] 46. Harmonic U L2"
+        Address: 607
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "47. Harmonic U L2 46 (UL2)"
+        Id: UMG512_609
+        Description: "_FFT_UL2[46] 47. Harmonic U L2"
+        Address: 609
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "48. Harmonic U L2 47 (UL2)"
+        Id: UMG512_611
+        Description: "_FFT_UL2[47] 48. Harmonic U L2"
+        Address: 611
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "49. Harmonic U L2 48 (UL2)"
+        Id: UMG512_613
+        Description: "_FFT_UL2[48] 49. Harmonic U L2"
+        Address: 613
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "50. Harmonic U L2 49 (UL2)"
+        Id: UMG512_615
+        Description: "_FFT_UL2[49] 50. Harmonic U L2"
+        Address: 615
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "51. Harmonic U L2 50 (UL2)"
+        Id: UMG512_617
+        Description: "_FFT_UL2[50] 51. Harmonic U L2"
+        Address: 617
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "52. Harmonic U L2 51 (UL2)"
+        Id: UMG512_619
+        Description: "_FFT_UL2[51] 52. Harmonic U L2"
+        Address: 619
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "53. Harmonic U L2 52 (UL2)"
+        Id: UMG512_621
+        Description: "_FFT_UL2[52] 53. Harmonic U L2"
+        Address: 621
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "54. Harmonic U L2 53 (UL2)"
+        Id: UMG512_623
+        Description: "_FFT_UL2[53] 54. Harmonic U L2"
+        Address: 623
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "55. Harmonic U L2 54 (UL2)"
+        Id: UMG512_625
+        Description: "_FFT_UL2[54] 55. Harmonic U L2"
+        Address: 625
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "56. Harmonic U L2 55 (UL2)"
+        Id: UMG512_627
+        Description: "_FFT_UL2[55] 56. Harmonic U L2"
+        Address: 627
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "57. Harmonic U L2 56 (UL2)"
+        Id: UMG512_629
+        Description: "_FFT_UL2[56] 57. Harmonic U L2"
+        Address: 629
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "58. Harmonic U L2 57 (UL2)"
+        Id: UMG512_631
+        Description: "_FFT_UL2[57] 58. Harmonic U L2"
+        Address: 631
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "59. Harmonic U L2 58 (UL2)"
+        Id: UMG512_633
+        Description: "_FFT_UL2[58] 59. Harmonic U L2"
+        Address: 633
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "60. Harmonic U L2 59 (UL2)"
+        Id: UMG512_635
+        Description: "_FFT_UL2[59] 60. Harmonic U L2"
+        Address: 635
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "61. Harmonic U L2 60 (UL2)"
+        Id: UMG512_637
+        Description: "_FFT_UL2[60] 61. Harmonic U L2"
+        Address: 637
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "62. Harmonic U L2 61 (UL2)"
+        Id: UMG512_639
+        Description: "_FFT_UL2[61] 62. Harmonic U L2"
+        Address: 639
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "63. Harmonic U L2 62 (UL2)"
+        Id: UMG512_641
+        Description: "_FFT_UL2[62] 63. Harmonic U L2"
+        Address: 641
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "1. Harmonic U L3 0 (UL3)"
+        Id: UMG512_643
+        Description: "_FFT_UL3[0] 1. Harmonic U L3"
+        Address: 643
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "2. Harmonic U L3 1 (UL3)"
+        Id: UMG512_645
+        Description: "_FFT_UL3[1] 2. Harmonic U L3"
+        Address: 645
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "3. Harmonic U L3 2 (UL3)"
+        Id: UMG512_647
+        Description: "_FFT_UL3[2] 3. Harmonic U L3"
+        Address: 647
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "4. Harmonic U L3 3 (UL3)"
+        Id: UMG512_649
+        Description: "_FFT_UL3[3] 4. Harmonic U L3"
+        Address: 649
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "5. Harmonic U L3 4 (UL3)"
+        Id: UMG512_651
+        Description: "_FFT_UL3[4] 5. Harmonic U L3"
+        Address: 651
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "6. Harmonic U L3 5 (UL3)"
+        Id: UMG512_653
+        Description: "_FFT_UL3[5] 6. Harmonic U L3"
+        Address: 653
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "7. Harmonic U L3 6 (UL3)"
+        Id: UMG512_655
+        Description: "_FFT_UL3[6] 7. Harmonic U L3"
+        Address: 655
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "8. Harmonic U L3 7 (UL3)"
+        Id: UMG512_657
+        Description: "_FFT_UL3[7] 8. Harmonic U L3"
+        Address: 657
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "9. Harmonic U L3 8 (UL3)"
+        Id: UMG512_659
+        Description: "_FFT_UL3[8] 9. Harmonic U L3"
+        Address: 659
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "10. Harmonic U L3 9 (UL3)"
+        Id: UMG512_661
+        Description: "_FFT_UL3[9] 10. Harmonic U L3"
+        Address: 661
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "11. Harmonic U L3 10 (UL3)"
+        Id: UMG512_663
+        Description: "_FFT_UL3[10] 11. Harmonic U L3"
+        Address: 663
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "12. Harmonic U L3 11 (UL3)"
+        Id: UMG512_665
+        Description: "_FFT_UL3[11] 12. Harmonic U L3"
+        Address: 665
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "13. Harmonic U L3 12 (UL3)"
+        Id: UMG512_667
+        Description: "_FFT_UL3[12] 13. Harmonic U L3"
+        Address: 667
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "14. Harmonic U L3 13 (UL3)"
+        Id: UMG512_669
+        Description: "_FFT_UL3[13] 14. Harmonic U L3"
+        Address: 669
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "15. Harmonic U L3 14 (UL3)"
+        Id: UMG512_671
+        Description: "_FFT_UL3[14] 15. Harmonic U L3"
+        Address: 671
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "16. Harmonic U L3 15 (UL3)"
+        Id: UMG512_673
+        Description: "_FFT_UL3[15] 16. Harmonic U L3"
+        Address: 673
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "17. Harmonic U L3 16 (UL3)"
+        Id: UMG512_675
+        Description: "_FFT_UL3[16] 17. Harmonic U L3"
+        Address: 675
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "18. Harmonic U L3 17 (UL3)"
+        Id: UMG512_677
+        Description: "_FFT_UL3[17] 18. Harmonic U L3"
+        Address: 677
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "19. Harmonic U L3 18 (UL3)"
+        Id: UMG512_679
+        Description: "_FFT_UL3[18] 19. Harmonic U L3"
+        Address: 679
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "20. Harmonic U L3 19 (UL3)"
+        Id: UMG512_681
+        Description: "_FFT_UL3[19] 20. Harmonic U L3"
+        Address: 681
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "21. Harmonic U L3 20 (UL3)"
+        Id: UMG512_683
+        Description: "_FFT_UL3[20] 21. Harmonic U L3"
+        Address: 683
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "22. Harmonic U L3 21 (UL3)"
+        Id: UMG512_685
+        Description: "_FFT_UL3[21] 22. Harmonic U L3"
+        Address: 685
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "23. Harmonic U L3 22 (UL3)"
+        Id: UMG512_687
+        Description: "_FFT_UL3[22] 23. Harmonic U L3"
+        Address: 687
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "24. Harmonic U L3 23 (UL3)"
+        Id: UMG512_689
+        Description: "_FFT_UL3[23] 24. Harmonic U L3"
+        Address: 689
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "25. Harmonic U L3 24 (UL3)"
+        Id: UMG512_691
+        Description: "_FFT_UL3[24] 25. Harmonic U L3"
+        Address: 691
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "26. Harmonic U L3 25 (UL3)"
+        Id: UMG512_693
+        Description: "_FFT_UL3[25] 26. Harmonic U L3"
+        Address: 693
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "27. Harmonic U L3 26 (UL3)"
+        Id: UMG512_695
+        Description: "_FFT_UL3[26] 27. Harmonic U L3"
+        Address: 695
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "28. Harmonic U L3 27 (UL3)"
+        Id: UMG512_697
+        Description: "_FFT_UL3[27] 28. Harmonic U L3"
+        Address: 697
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "29. Harmonic U L3 28 (UL3)"
+        Id: UMG512_699
+        Description: "_FFT_UL3[28] 29. Harmonic U L3"
+        Address: 699
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "30. Harmonic U L3 29 (UL3)"
+        Id: UMG512_701
+        Description: "_FFT_UL3[29] 30. Harmonic U L3"
+        Address: 701
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "31. Harmonic U L3 30 (UL3)"
+        Id: UMG512_703
+        Description: "_FFT_UL3[30] 31. Harmonic U L3"
+        Address: 703
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "32. Harmonic U L3 31 (UL3)"
+        Id: UMG512_705
+        Description: "_FFT_UL3[31] 32. Harmonic U L3"
+        Address: 705
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "33. Harmonic U L3 32 (UL3)"
+        Id: UMG512_707
+        Description: "_FFT_UL3[32] 33. Harmonic U L3"
+        Address: 707
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "34. Harmonic U L3 33 (UL3)"
+        Id: UMG512_709
+        Description: "_FFT_UL3[33] 34. Harmonic U L3"
+        Address: 709
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "35. Harmonic U L3 34 (UL3)"
+        Id: UMG512_711
+        Description: "_FFT_UL3[34] 35. Harmonic U L3"
+        Address: 711
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "36. Harmonic U L3 35 (UL3)"
+        Id: UMG512_713
+        Description: "_FFT_UL3[35] 36. Harmonic U L3"
+        Address: 713
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "37. Harmonic U L3 36 (UL3)"
+        Id: UMG512_715
+        Description: "_FFT_UL3[36] 37. Harmonic U L3"
+        Address: 715
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "38. Harmonic U L3 37 (UL3)"
+        Id: UMG512_717
+        Description: "_FFT_UL3[37] 38. Harmonic U L3"
+        Address: 717
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "39. Harmonic U L3 38 (UL3)"
+        Id: UMG512_719
+        Description: "_FFT_UL3[38] 39. Harmonic U L3"
+        Address: 719
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "40. Harmonic U L3 39 (UL3)"
+        Id: UMG512_721
+        Description: "_FFT_UL3[39] 40. Harmonic U L3"
+        Address: 721
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "41. Harmonic U L3 40 (UL3)"
+        Id: UMG512_723
+        Description: "_FFT_UL3[40] 41. Harmonic U L3"
+        Address: 723
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "42. Harmonic U L3 41 (UL3)"
+        Id: UMG512_725
+        Description: "_FFT_UL3[41] 42. Harmonic U L3"
+        Address: 725
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "43. Harmonic U L3 42 (UL3)"
+        Id: UMG512_727
+        Description: "_FFT_UL3[42] 43. Harmonic U L3"
+        Address: 727
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "44. Harmonic U L3 43 (UL3)"
+        Id: UMG512_729
+        Description: "_FFT_UL3[43] 44. Harmonic U L3"
+        Address: 729
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "45. Harmonic U L3 44 (UL3)"
+        Id: UMG512_731
+        Description: "_FFT_UL3[44] 45. Harmonic U L3"
+        Address: 731
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "46. Harmonic U L3 45 (UL3)"
+        Id: UMG512_733
+        Description: "_FFT_UL3[45] 46. Harmonic U L3"
+        Address: 733
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "47. Harmonic U L3 46 (UL3)"
+        Id: UMG512_735
+        Description: "_FFT_UL3[46] 47. Harmonic U L3"
+        Address: 735
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "48. Harmonic U L3 47 (UL3)"
+        Id: UMG512_737
+        Description: "_FFT_UL3[47] 48. Harmonic U L3"
+        Address: 737
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "49. Harmonic U L3 48 (UL3)"
+        Id: UMG512_739
+        Description: "_FFT_UL3[48] 49. Harmonic U L3"
+        Address: 739
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "50. Harmonic U L3 49 (UL3)"
+        Id: UMG512_741
+        Description: "_FFT_UL3[49] 50. Harmonic U L3"
+        Address: 741
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "51. Harmonic U L3 50 (UL3)"
+        Id: UMG512_743
+        Description: "_FFT_UL3[50] 51. Harmonic U L3"
+        Address: 743
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "52. Harmonic U L3 51 (UL3)"
+        Id: UMG512_745
+        Description: "_FFT_UL3[51] 52. Harmonic U L3"
+        Address: 745
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "53. Harmonic U L3 52 (UL3)"
+        Id: UMG512_747
+        Description: "_FFT_UL3[52] 53. Harmonic U L3"
+        Address: 747
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "54. Harmonic U L3 53 (UL3)"
+        Id: UMG512_749
+        Description: "_FFT_UL3[53] 54. Harmonic U L3"
+        Address: 749
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "55. Harmonic U L3 54 (UL3)"
+        Id: UMG512_751
+        Description: "_FFT_UL3[54] 55. Harmonic U L3"
+        Address: 751
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "56. Harmonic U L3 55 (UL3)"
+        Id: UMG512_753
+        Description: "_FFT_UL3[55] 56. Harmonic U L3"
+        Address: 753
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "57. Harmonic U L3 56 (UL3)"
+        Id: UMG512_755
+        Description: "_FFT_UL3[56] 57. Harmonic U L3"
+        Address: 755
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "58. Harmonic U L3 57 (UL3)"
+        Id: UMG512_757
+        Description: "_FFT_UL3[57] 58. Harmonic U L3"
+        Address: 757
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "59. Harmonic U L3 58 (UL3)"
+        Id: UMG512_759
+        Description: "_FFT_UL3[58] 59. Harmonic U L3"
+        Address: 759
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "60. Harmonic U L3 59 (UL3)"
+        Id: UMG512_761
+        Description: "_FFT_UL3[59] 60. Harmonic U L3"
+        Address: 761
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "61. Harmonic U L3 60 (UL3)"
+        Id: UMG512_763
+        Description: "_FFT_UL3[60] 61. Harmonic U L3"
+        Address: 763
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "62. Harmonic U L3 61 (UL3)"
+        Id: UMG512_765
+        Description: "_FFT_UL3[61] 62. Harmonic U L3"
+        Address: 765
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Harmonische
+        Name: "63. Harmonic U L3 62 (UL3)"
+        Id: UMG512_767
+        Description: "_FFT_UL3[62] 63. Harmonic U L3"
+        Address: 767
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V

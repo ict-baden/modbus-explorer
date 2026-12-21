@@ -1,0 +1,41 @@
+Name: Comet T3610
+ProductUrl: "https://www.cometsystem.com"
+OrderNumber: T3610
+Version: Modbus Holding Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Umgebung
+        Name: Temperatur
+        Id: TEMPERATURE
+        Description: Temperaturmesswert.
+        Address: 49
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Umgebung
+        Name: Luftfeuchte
+        Id: AIR_HUMIDITY
+        Description: Relative Luftfeuchtigkeit.
+        Address: 50
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: "%"
+      - Group: Umgebung
+        Name: Druck
+        Id: PRESSURE
+        Description: Luftdruck bzw. Systemdruck.
+        Address: 52
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX4
+        Access: RO
+        Unit: hPa

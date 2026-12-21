@@ -1,0 +1,301 @@
+Name: Janitza UMG 96S
+ProductUrl: "https://www.janitza.com"
+OrderNumber: UMG 96S
+Version: Modbus Integer-Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 200
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 201
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 202
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 206
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 207
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 208
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1.
+        Address: 209
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2.
+        Address: 210
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3.
+        Address: 211
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: Blindleistung Phase L1.
+        Address: 212
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: Blindleistung Phase L2.
+        Address: 213
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: Blindleistung Phase L3.
+        Address: 214
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: Scheinleistung Phase L1.
+        Address: 215
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: Scheinleistung Phase L2.
+        Address: 216
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: Scheinleistung Phase L3.
+        Address: 217
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Cos Phi L1
+        Id: L1_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L1.
+        Address: 218
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+      - Group: Leistung
+        Name: Cos Phi L2
+        Id: L2_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L2.
+        Address: 219
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+      - Group: Leistung
+        Name: Cos Phi L3
+        Id: L3_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L3.
+        Address: 220
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 275
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: Leistung
+        Name: Cos Phi gesamt
+        Id: COSPHI
+        Description: Verschiebungsfaktor Cos Phi der Gesamtanlage.
+        Address: 276
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 279
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen.
+        Address: 280
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen.
+        Address: 281
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie.
+        Address: 422
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie.
+        Address: 424
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie.
+        Address: 418
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie.
+        Address: 428
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh

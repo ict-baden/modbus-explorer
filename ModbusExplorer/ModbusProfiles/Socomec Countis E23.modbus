@@ -1,0 +1,180 @@
+Name: Socomec COUNTIS E23
+ProductUrl: "https://www.socomec.com"
+OrderNumber: COUNTIS E23
+Version: Modbus Holding Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 50528
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 50530
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 50532
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1. ENIT-Skalierungsfaktor 10.
+        Address: 50544
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2. ENIT-Skalierungsfaktor 10.
+        Address: 50546
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3. ENIT-Skalierungsfaktor 10.
+        Address: 50548
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 50542
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L1
+        Id: L1_LAMBDA
+        Description: Leistungsfaktor Phase L1.
+        Address: 50562
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L2
+        Id: L2_LAMBDA
+        Description: Leistungsfaktor Phase L2.
+        Address: 50564
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L3
+        Id: L3_LAMBDA
+        Description: Leistungsfaktor Phase L3.
+        Address: 50566
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen. ENIT-Skalierungsfaktor 10.
+        Address: 50536
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen. ENIT-Skalierungsfaktor 10.
+        Address: 50540
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: VA
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 50770
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 50776
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 50772
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie. ENIT-Skalierungsfaktor 1000.
+        Address: 50778
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: varh

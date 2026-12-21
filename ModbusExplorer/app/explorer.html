@@ -4,8 +4,8 @@
      @keyup.46.shift="NewDeviceDlg.Visible || NewServerDlg.Visible || !CanRemove || Remove()"
      @keyup.F5="NewDeviceDlg.Visible || NewServerDlg.Visible || UpdateData()">
 
-    <div>
-        <button class="btn btn-sm btn-secondary" title="Add new client device      [Shift+INS]" @click="NewDevice()">
+    <div class="mx-toolbar">
+        <button class="btn btn-sm btn-secondary mx-primary" title="Add new client device      [Shift+INS]" @click="NewDevice()">
             <i class="fab fa-elementor"></i>&nbsp;&nbsp;New Client Device
         </button>
         &nbsp;
@@ -46,7 +46,7 @@
 
     <div style="height: 100%; display: flex; flex-direction: row;">
 
-        <div :style="'width:' + WidthLeft + '%;'" style="overflow-x: hidden; overflow-y: auto; border: 1px solid gray;  float: left; padding: 1em;">
+        <div class="mx-pane mx-tree" :style="'width:' + WidthLeft + '%;'" style="overflow-x: hidden; overflow-y: auto; border: 1px solid gray;  float: left; padding: 1em;">
             <st-tree-view :treeView="DeviceTree"
                           @select="TreeSelect($event)"
                           @toggle="TreeToggle($event)">
@@ -55,7 +55,7 @@
 
         <st-splitter :model="Splitter"></st-splitter>
 
-        <div :style="'width:' + WidthRight + '%;'" style="overflow: hidden; border: 1px solid gray; float: right; padding: 1em;">
+        <div class="mx-pane mx-data" :style="'width:' + WidthRight + '%;'" style="overflow: hidden; border: 1px solid gray; float: right; padding: 1em;">
             <h4 v-if="SelectedContent?.Title">
                 {{SelectedContent.Title}}
                 <set-refresh :text="UpdateDataText" title="Update data from device      [F5]" :disabled="!CanUpdateData"
@@ -64,12 +64,12 @@
             </h4>
             <div v-if="SelectedContent?.Message">{{SelectedContent.Message}}</div>
             <div v-if="SelectedData != null && SelectedData.length > 0">
-                <div style="display: inline-block;">{{SelectedContent.Timestamp}} ({{SelectedContent.Duration}})</div>
+                <div class="mx-stamp" style="display: inline-block;">{{SelectedContent.Timestamp}} ({{SelectedContent.Duration}})</div>
                 <hr>
             </div>
             <div v-if="SelectedData != null && SelectedData.length > 0"
                  style="height: calc(-16em + 100vh); overflow: auto; ">
-                <table style="width: 100%;">
+                <table class="mx-registers" style="width: 100%;">
                     <tr>
                         <th>Group&nbsp;&nbsp;</th>
                         <th>Symbol&nbsp;&nbsp;</th>
@@ -83,15 +83,15 @@
                         <th style="width: 50%;"></th>
                     </tr>
                     <tr v-for="d in SelectedData" style="vertical-align: top;" :class="d.CssClass" @click="SelectData(d.Id)">
-                        <td style="white-space: nowrap;">{{d.Group}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap; user-select: text;" :title="d.Description">{{d.Symbol}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap; user-select: text;" :title="d.Description">{{d.Name}}&nbsp;&nbsp;</td>
-                        <td style="text-align: right;" :title="d.FunctionName" >{{d.FunctionCode}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap; text-align: right;" :title="'+ ' + d.ModelOffset">{{d.Address}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap;">{{d.Access}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap;">{{d.DataType}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap;">{{d.Format}}&nbsp;&nbsp;</td>
-                        <td style="white-space: nowrap;" :class="d.ValueClass" :title="d.ValueDescription">
+                        <td class="c-group" style="white-space: nowrap;">{{d.Group}}&nbsp;&nbsp;</td>
+                        <td class="c-symbol" style="white-space: nowrap; user-select: text;" :title="d.Description">{{d.Symbol}}&nbsp;&nbsp;</td>
+                        <td class="c-name" style="white-space: nowrap; user-select: text;" :title="d.Description">{{d.Name}}&nbsp;&nbsp;</td>
+                        <td class="c-fn" style="text-align: right;" :title="d.FunctionName">{{d.FunctionCode}}&nbsp;&nbsp;</td>
+                        <td class="c-addr" style="white-space: nowrap; text-align: right;" :title="'+ ' + d.ModelOffset">{{d.Address}}&nbsp;&nbsp;</td>
+                        <td class="c-access" :class="{ 'is-rw': d.CanWrite }" style="white-space: nowrap;">{{d.Access}}&nbsp;&nbsp;</td>
+                        <td class="c-type" style="white-space: nowrap;">{{d.DataType}}&nbsp;&nbsp;</td>
+                        <td class="c-format" style="white-space: nowrap;">{{d.Format}}&nbsp;&nbsp;</td>
+                        <td class="c-value" style="white-space: nowrap;" :class="d.ValueClass" :title="d.ValueDescription">
                             <template v-if="d.IsException">
                             <span style="color: yellow">
                                 <i class="fa-solid fa-triangle-exclamation"></i>
@@ -105,7 +105,7 @@
                                 </label>
                                 <span v-if="d.Unit">&nbsp;{{d.Unit}}</span>
                                 &nbsp;
-                                <button class="btn btn-sm btn-secondary" style="line-height: 1em; margin-top: -.25em;"
+                                <button class="btn btn-sm btn-secondary mx-set" style="line-height: 1em; margin-top: -.25em;"
                                         @click="SetValue(d.Id, d.Value)">
                                     SET
                                 </button>
@@ -117,7 +117,7 @@
                                     </select>
                                 </label>
                                 &nbsp;
-                                <button class="btn btn-sm btn-secondary" style="line-height: 1em; margin-top: -.25em;"
+                                <button class="btn btn-sm btn-secondary mx-set" style="line-height: 1em; margin-top: -.25em;"
                                         @click="SetValue(d.Id, d.Value)">
                                     SET
                                 </button>
@@ -128,7 +128,7 @@
                                            style="margin-left: 0.5em; transform: scale(1.5);"  @click.stop="" @keyup.enter="SetValue(d.Id, d.Value)">
                                 </label>
                                 &nbsp;
-                                <button class="btn btn-sm btn-secondary" style="line-height: 1em; margin-top: -.25em;"
+                                <button class="btn btn-sm btn-secondary mx-set" style="line-height: 1em; margin-top: -.25em;"
                                         @click="SetValue(d.Id, d.BitValue)">
                                     SET
                                 </button>
@@ -150,7 +150,7 @@
                                         <label :for="d.Id" style="cursor: pointer;"><i
                                                 class="fa-solid fa-square-caret-down"></i>
                                             &nbsp;&nbsp;
-                                            <button class="btn btn-sm btn-secondary" style="line-height: 1em; height: fit-content; vertical-align: bottom;"
+                                            <button class="btn btn-sm btn-secondary mx-set" style="line-height: 1em; height: fit-content; vertical-align: bottom;"
                                                     @click="SetValue(d.Id, d.RawValue)">
                                                 SET
                                             </button>

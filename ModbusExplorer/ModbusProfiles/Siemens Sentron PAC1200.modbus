@@ -1,0 +1,128 @@
+Name: Siemens SENTRON PAC1200
+ProductUrl: "https://support.industry.siemens.com/cs/attachments/109483442/MAN_2514374102-04_de_de-DE.pdf"
+OrderNumber: 7KT PAC1200
+Version: Modbus Holding Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen.
+        Address: 0
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen.
+        Address: 4
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen.
+        Address: 16
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 24
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie.
+        Address: 512
+        Size: 4
+        Function: 3
+        DataType: S64
+        DataFormat: FIX1
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie.
+        Address: 516
+        Size: 4
+        Function: 3
+        DataType: S64
+        DataFormat: FIX1
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie.
+        Address: 520
+        Size: 4
+        Function: 3
+        DataType: S64
+        DataFormat: FIX1
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie.
+        Address: 524
+        Size: 4
+        Function: 3
+        DataType: S64
+        DataFormat: FIX1
+        Access: RO
+        Unit: varh
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 60
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 100
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 140
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A

@@ -1,0 +1,291 @@
+Name: Beluk EMM54
+ProductUrl: "https://www.beluk.de"
+OrderNumber: EMM54
+Version: Modbus FLOAT CDAB
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 30
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 36
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 42
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 6
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 12
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 18
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom Neutralleiter
+        Id: N_I
+        Description: Strom im Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 24
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Cos Phi L1
+        Id: L1_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 204
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Leistung
+        Name: Cos Phi L2
+        Id: L2_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 210
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Leistung
+        Name: Cos Phi L3
+        Id: L3_COSPHI
+        Description: Verschiebungsfaktor Cos Phi Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 216
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 132
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 156
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 108
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: Scheinleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 96
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: Scheinleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 102
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: Scheinleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 108
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 114
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 120
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 126
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: Blindleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 138
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: Blindleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 144
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: Blindleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 150
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: var
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 2054
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 2062
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 2070
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 2078
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: varh

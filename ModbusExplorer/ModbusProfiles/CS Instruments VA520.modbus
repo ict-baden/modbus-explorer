@@ -1,0 +1,52 @@
+Name: CS Instruments VA520
+ProductUrl: "https://www.cs-instruments.com/cs-data/Bedienungsanleitungen/Instruction%20manuals_EN_new/Instruction_Manual_VA5xx_Modbus_RTU_Slave_Installation.pdf"
+OrderNumber: VA520
+Version: VA5xx Modbus RTU
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Durchfluss
+        Name: Volumenstrom
+        Id: VOLUME_FLOW
+        Description: Aktueller Volumenstrom.
+        Address: 1100
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: m³/h
+      - Group: Durchfluss
+        Name: Gasvolumen
+        Id: GAS_IMPORT
+        Description: Kumuliertes Gasvolumen.
+        Address: 1268
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: m³
+      - Group: Durchfluss
+        Name: Normvolumen Gas
+        Id: GAS_NORM_VOLUME
+        Description: Kumuliertes Normvolumen.
+        Address: 1274
+        Size: 2
+        Function: 3
+        DataType: U32
+        DataFormat: FIX0
+        Access: RO
+        Unit: Nm³
+      - Group: Umgebung
+        Name: Gastemperatur
+        Id: TEMPERATURE
+        Description: Temperaturmesswert.
+        Address: 1418
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: °C

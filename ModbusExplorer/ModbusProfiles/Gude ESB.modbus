@@ -1,0 +1,41 @@
+Name: Gude Expert Sensor Box
+ProductUrl: "https://www.gude.info"
+OrderNumber: ESB
+Version: Modbus Input Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Umgebung
+        Name: Temperatur
+        Id: TEMPERATURE
+        Description: Temperaturmesswert.
+        Address: 256
+        Size: 1
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: °C
+      - Group: Umgebung
+        Name: Luftfeuchte
+        Id: AIR_HUMIDITY
+        Description: Relative Luftfeuchtigkeit.
+        Address: 257
+        Size: 1
+        Function: 4
+        DataType: U16
+        DataFormat: FIX1
+        Access: RO
+        Unit: "%"
+      - Group: Umgebung
+        Name: Druck
+        Id: PRESSURE
+        Description: Luftdruck bzw. Systemdruck.
+        Address: 259
+        Size: 1
+        Function: 4
+        DataType: U16
+        DataFormat: FIX3
+        Access: RO
+        Unit: hPa

@@ -1,0 +1,249 @@
+Name: Schneider Electric PM710
+ProductUrl: "https://www.se.com"
+OrderNumber: PM710
+Version: Modbus Holding Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: "Summe der Wirkleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1005
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: "Summe der Blindleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1009
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: "Summe der Scheinleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1007
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 1011
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: "Bezogene Wirkenergie. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 999
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kWh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: "Bezogene Blindenergie. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1003
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kvarh
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 1019
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: Hz
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: "Scheinleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1071
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: "Scheinleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1073
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: "Scheinleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1075
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: "Wirkleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1065
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: "Wirkleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1067
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: "Wirkleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1069
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: "Blindleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1077
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: "Blindleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1079
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: "Blindleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1081
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: kvar
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 1059
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 1061
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 1063
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 1033
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 1035
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 1037
+        Size: 2
+        Function: 3
+        DataType: FLOAT
+        DataFormat: FLOAT
+        Access: RO
+        Unit: A

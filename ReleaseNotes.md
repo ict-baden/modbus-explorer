@@ -1,4 +1,5 @@
 
+* 10.3.0 - 21.12.2026 Updated packages, new UI style
 * 10.2.0 - 23.09.2026 Updated packages, Server support, YAML models
 
 * 10.1.1 - 31.08.2026 Updated packages

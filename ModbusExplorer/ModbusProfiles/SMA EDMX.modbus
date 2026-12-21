@@ -1,0 +1,63 @@
+Name: SMA Data Manager EDMx
+ProductUrl: "https://files.sma.de/downloads/EDMx-Modbus-TI-en-16.pdf"
+OrderNumber: EDMM-10 / EDML-10
+Version: EDMx-Modbus-TI-en-16
+Units:
+  - Id: 2
+    Name: Anlage
+    Items:
+      - Group: Leistung
+        Name: PV-Einspeisewirkleistung
+        Id: P
+        Description: Aktuelle PV-Einspeisewirkleistung ueber alle Aussenleiter.
+        Address: 30775
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung
+        Id: Q
+        Description: Blindleistung ueber alle Aussenleiter.
+        Address: 30805
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: FIX0
+        Access: RO
+        Unit: var
+      - Group: Energie
+        Name: Eingespeiste Energie
+        Id: E_EXPORT
+        Description: Gesamte eingespeiste Energie. SMA-Energiezaehler als 64-Bit-Wert.
+        Address: 30513
+        Size: 4
+        Function: 3
+        DataType: U64
+        DataFormat: FIX0
+        Access: RO
+        Unit: Wh
+      - Group: Umgebung
+        Name: Umgebungstemperatur
+        Id: TEMPERATURE
+        Description: "Umgebungstemperatur, SMA-Format TEMP. ENIT-Skalierungsfaktor 0.001."
+        Address: 34609
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °C
+      - Group: Umgebung
+        Name: PV-Modultemperatur
+        Id: TEMPERATURE
+        Description: "PV-Modultemperatur, SMA-Format TEMP. ENIT-Skalierungsfaktor 0.001."
+        Address: 34621
+        Size: 2
+        Function: 3
+        DataType: S32
+        DataFormat: TEMP
+        Access: RO
+        Unit: °C

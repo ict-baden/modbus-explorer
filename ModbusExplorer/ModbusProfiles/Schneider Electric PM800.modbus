@@ -1,0 +1,301 @@
+Name: Schneider Electric PM800
+ProductUrl: "https://www.se.com/us/en/download/document/PM800_Register_List_v12_7xx/"
+OrderNumber: PM800
+Version: Register List v12.7xx
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: "Summe der Wirkleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1142
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: "Summe der Blindleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1146
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: "Summe der Scheinleistung aller Phasen. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1150
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 1162
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: "Bezogene Wirkenergie. Schneider Mod10: vier Register je 0..9999, niederwertig zuerst."
+        Address: 1699
+        Size: 4
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: "Gelieferte Wirkenergie. Schneider Mod10: vier Register je 0..9999, niederwertig zuerst."
+        Address: 1707
+        Size: 4
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: "Bezogene Blindenergie. Schneider Mod10: vier Register je 0..9999, niederwertig zuerst."
+        Address: 1703
+        Size: 4
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: "Gelieferte Blindenergie. Schneider Mod10: vier Register je 0..9999, niederwertig zuerst."
+        Address: 1711
+        Size: 4
+        Function: 3
+        DataType: U64
+        DataFormat: RAW
+        Access: RO
+        Unit: varh
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 1179
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX2
+        Access: RO
+        Unit: Hz
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: "Scheinleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1147
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: "Scheinleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1148
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: "Scheinleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1149
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kVA
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: "Wirkleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1139
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: "Wirkleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1140
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: "Wirkleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1141
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kW
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: "Blindleistung Phase L1. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1143
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: "Blindleistung Phase L2. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1144
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kvar
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: "Blindleistung Phase L3. Registerwert in kilo-Einheit, ENIT-Skalierung 1000. ENIT-Skalierungsfaktor 1000."
+        Address: 1145
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: kvar
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter.
+        Address: 1123
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter.
+        Address: 1124
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter.
+        Address: 1125
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1.
+        Address: 1099
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2.
+        Address: 1100
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3.
+        Address: 1101
+        Size: 1
+        Function: 3
+        DataType: U16
+        DataFormat: FIX0
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Leistungsfaktor L1
+        Id: L1_LAMBDA
+        Description: Leistungsfaktor Phase L1.
+        Address: 1189
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L2
+        Id: L2_LAMBDA
+        Description: Leistungsfaktor Phase L2.
+        Address: 1190
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L3
+        Id: L3_LAMBDA
+        Description: Leistungsfaktor Phase L3.
+        Address: 1191
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO

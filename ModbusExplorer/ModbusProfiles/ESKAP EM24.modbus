@@ -1,0 +1,301 @@
+Name: ESKAP / Carlo Gavazzi EM24
+ProductUrl: "https://media.distrelec.com/Web/Downloads/_m/an/EM24DINAV53DISX_eng_man.pdf"
+OrderNumber: EM24
+Version: "Communication Protocol V4R0, INTEGER CDAB"
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Leistung
+        Name: Wirkleistung gesamt
+        Id: P
+        Description: Summe der Wirkleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 40
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Scheinleistung gesamt
+        Id: S
+        Description: Summe der Scheinleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 42
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Blindleistung gesamt
+        Id: Q
+        Description: Summe der Blindleistung aller Phasen. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 44
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Leistungsfaktor gesamt
+        Id: LAMBDA
+        Description: Leistungsfaktor bzw. Lambda der Gesamtanlage.
+        Address: 53
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Energie
+        Name: Wirkenergie Bezug
+        Id: E_IMPORT
+        Description: Bezogene Wirkenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 62
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Wirkenergie Lieferung
+        Id: E_EXPORT
+        Description: Gelieferte Wirkenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 64
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: Wh
+      - Group: Energie
+        Name: Blindenergie Bezug
+        Id: Q_IMPORT
+        Description: Bezogene Blindenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 92
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: varh
+      - Group: Energie
+        Name: Blindenergie Lieferung
+        Id: Q_EXPORT
+        Description: Gelieferte Blindenergie. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 94
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: varh
+      - Group: Netz
+        Name: Frequenz
+        Id: F
+        Description: Netzfrequenz.
+        Address: 55
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX1
+        Access: RO
+        Unit: Hz
+      - Group: Leistung
+        Name: Scheinleistung L1
+        Id: L1_S
+        Description: Scheinleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 24
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L2
+        Id: L2_S
+        Description: Scheinleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 26
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Scheinleistung L3
+        Id: L3_S
+        Description: Scheinleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 28
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: VA
+      - Group: Leistung
+        Name: Wirkleistung L1
+        Id: L1_P
+        Description: Wirkleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 18
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L2
+        Id: L2_P
+        Description: Wirkleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 20
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Wirkleistung L3
+        Id: L3_P
+        Description: Wirkleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 22
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: W
+      - Group: Leistung
+        Name: Blindleistung L1
+        Id: L1_Q
+        Description: Blindleistung Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 30
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L2
+        Id: L2_Q
+        Description: Blindleistung Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 32
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Leistung
+        Name: Blindleistung L3
+        Id: L3_Q
+        Description: Blindleistung Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 34
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: var
+      - Group: Spannung
+        Name: Spannung L1-N
+        Id: L1_UN
+        Description: Effektivspannung L1 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 0
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L2-N
+        Id: L2_UN
+        Description: Effektivspannung L2 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 2
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Spannung
+        Name: Spannung L3-N
+        Id: L3_UN
+        Description: Effektivspannung L3 gegen Neutralleiter. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 4
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX1
+        Access: RO
+        Unit: V
+      - Group: Strom
+        Name: Strom L1
+        Id: L1_I
+        Description: Strom in Phase L1. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 12
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L2
+        Id: L2_I
+        Description: Strom in Phase L2. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 14
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Strom
+        Name: Strom L3
+        Id: L3_I
+        Description: Strom in Phase L3. Wortreihenfolge CDAB (Low-Word zuerst).
+        Address: 16
+        Size: 2
+        Function: 3
+        DataType: leS32
+        DataFormat: FIX3
+        Access: RO
+        Unit: A
+      - Group: Leistung
+        Name: Leistungsfaktor L1
+        Id: L1_LAMBDA
+        Description: Leistungsfaktor Phase L1.
+        Address: 50
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L2
+        Id: L2_LAMBDA
+        Description: Leistungsfaktor Phase L2.
+        Address: 51
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO
+      - Group: Leistung
+        Name: Leistungsfaktor L3
+        Id: L3_LAMBDA
+        Description: Leistungsfaktor Phase L3.
+        Address: 52
+        Size: 1
+        Function: 3
+        DataType: S16
+        DataFormat: FIX3
+        Access: RO

@@ -14,7 +14,6 @@ public class InfoController : ControllerBase
     // ReSharper disable once NotAccessedField.Local
     private readonly ILogger _logger;
 
-    /// <inheritdoc />
     public InfoController(ILogger logger)
     {
         _logger = logger;

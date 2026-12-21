@@ -1,0 +1,30 @@
+Name: egnite querx
+ProductUrl: "https://www.egnite.de/products/querx/"
+OrderNumber: querx
+Version: Modbus Input Register
+Units:
+  - Id: 1
+    Name: Messwerte
+    Items:
+      - Group: Umgebung
+        Name: Temperatur
+        Id: TEMPERATURE
+        Description: Temperaturmesswert.
+        Address: 10
+        Size: 1
+        Function: 4
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: °C
+      - Group: Umgebung
+        Name: Luftfeuchte
+        Id: AIR_HUMIDITY
+        Description: Relative Luftfeuchtigkeit.
+        Address: 11
+        Size: 1
+        Function: 4
+        DataType: S16
+        DataFormat: FIX0
+        Access: RO
+        Unit: "%"

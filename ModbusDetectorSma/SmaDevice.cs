@@ -102,7 +102,7 @@ public sealed class SmaDevice : IDisposable
                 if (json == null) return string.Empty;
 
                 var device = json.RootElement.GetProperty(tag).ToString();
-                return string.IsNullOrEmpty(device) ? string.Empty : device.ToUpper();
+                return string.IsNullOrEmpty(device) ? string.Empty : device.ToUpperInvariant();
             }
         }
         catch (Exception ex)
